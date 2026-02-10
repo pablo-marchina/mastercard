@@ -20,9 +20,12 @@ function preload() {
     this.load.image('branco', 'assets/branco-2.jpg');
     this.load.image('lista', 'assets/list.png');
     this.load.image('botao', 'assets/Rectangle 1.png');
+    this.load.image('fundo', 'assets/fundo-azul1.png');
+
 }
 
 function create() {
+    this.add.image(182.5, 300, 'fundo').setScale(1);
     this.add.image(182.5, 300, 'branco').setScale(3);
     this.add.image(182.5, 220, 'logo').setScale(0.8);
     this.add.image(182.5, 310, 'masterclass').setScale(0.8);
@@ -30,9 +33,9 @@ function create() {
     this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1)
     this.add.image(50, 55, 'lista').setScale(0.8);
     this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive().on('pointerdown', () => {
-        window.location.href = 'http://127.0.0.1:5500/Sprint%2001/Tela-2-carregamento/index-tela-2.html';
+        window.location.href = 'http://127.0.0.1:5500/g04/Sprint%2001/Tela%20dificuldades/index-tela-dif.html';
     });
-    this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
+    this.add.text(182.5, 480, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
 }
 
 function update() {}
