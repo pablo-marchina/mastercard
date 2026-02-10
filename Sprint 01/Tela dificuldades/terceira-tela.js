@@ -38,11 +38,14 @@ function preload() {
     this.load.image('lista', 'assets/list.png');
     this.load.image('accout', 'assets/account_circle.png');
     this.load.image('return', 'assets/keyboard_return.png');
+    this.load.image('retangulo', 'assets/Rectangle 6.png');
 }
 
 function create() {
 
     this.add.image(182.5, 300, 'branco');
+
+    this.add.image(182.5, 53, 'retangulo');
 
     elipseTopo = this.physics.add.image(300, 100, 'elipse')
         .setScale(0.8)
@@ -59,10 +62,10 @@ function create() {
     this.add.image(120, 295, 'cartao-facil').setScale(0.25);
 
     this.add.image(290, 420, 'lock').setScale(0.7);
-    this.add.image(165, 520, 'lock-branco').setScale(0.7);
+    this.add.image(165, 525, 'lock-branco').setScale(0.7);
 
-    this.add.image(50, 80, 'lista').setScale(0.8);
-    this.add.image(315, 80, 'accout').setScale(0.8);
+    this.add.image(50, 55, 'lista').setScale(0.8);
+    this.add.image(315, 55, 'accout').setScale(0.8);
     this.add.image(315, 560, 'return').setScale(0.8);
 
     texto1 = this.add.text(50, 102, 'Trilha', {
