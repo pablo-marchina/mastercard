@@ -27,7 +27,11 @@ function create() {
     this.add.image(300, 530, 'elipse').setScale(0.8);
     this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
     this.add.text(182.5, 380, 'Carregando...', { font: '24px Arial Black', fill: '#000' }).setOrigin(0.5);
-   
+    // Redirecionar para a tela de dificuldades após 1.5 segundos
+    this.time.delayedCall(1500, () => {
+        window.location.href = 'http://127.0.0.1:5500/g04/Sprint%2001/Tela%20do%20jogador/index.html';
+    });
 }
+
 
 function update() {}
