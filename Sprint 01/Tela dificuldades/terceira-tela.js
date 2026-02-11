@@ -50,49 +50,61 @@ function create() {
     elipseTopo = this.physics.add.image(300, 100, 'elipse')
         .setScale(0.8)
         .setFlip(false, true)
-        .setCollideWorldBounds(true)
+        .setCollideWorldBounds(true);
 
     elipseBaixo = this.physics.add.image(65, 530, 'elipse')
         .setScale(0.8)
         .setFlip(true, false)
-        .setCollideWorldBounds(true)
+        .setCollideWorldBounds(true);
 
-    this.add.image(120, 505, 'cartao-dificil').setScale(0.25);
-    this.add.image(245, 400, 'cartao-medio').setScale(0.25);
-    this.add.image(120, 295, 'cartao-facil').setScale(0.25);
+    this.add.image(110, 505, 'cartao-dificil').setScale(0.3);
+    this.add.image(255, 400, 'cartao-medio').setScale(0.3);
+    this.add.image(110, 295, 'cartao-facil').setScale(0.3);
 
-    this.add.image(290, 420, 'lock').setScale(0.7);
-    this.add.image(165, 525, 'lock-branco').setScale(0.7);
+    this.add.text(215, 280, 'Débito', {
+        fontFamily: 'Arial',
+        fontSize: '28px',
+        color: '#6a6969',
+        resolution: 2
+    });
+     this.add.text(45, 385, 'Pré-pago', {
+        fontFamily: 'Arial',
+        fontSize: '28px',
+        color: '#a17f5e',
+        resolution: 2
+    });
+     this.add.text(215, 490, 'Crédito', {
+        fontFamily: 'Arial',
+        fontSize: '28px',
+        color: '#000000',
+        resolution: 2
+    });
+
+
+    this.add.image(310, 430, 'lock').setScale(0.7);
+    this.add.image(165, 535, 'lock-branco').setScale(0.7);
 
     this.add.image(50, 55, 'lista').setScale(0.8);
     this.add.image(315, 55, 'accout').setScale(0.8);
-    this.add.image(315, 560, 'return').setScale(0.8);
+    this.add.image(315, 560, 'return').setScale(0.8).setInteractive().on('pointerdown', () => {
+        window.location.href = 'http://127.0.0.1:5500/Tela%20do%20jogador/index.html'
+    });
 
-    texto1 = this.add.text(50, 102, 'Trilha', {
+    texto1 = this.add.text(30, 120, 'Olá, ', {
         fontFamily: 'Arial',
         fontSize: '35px',
         color: '#000000',
         resolution: 2
     });
 
-    texto2 = this.add.text(50, 142, 'CRÉDITO', {
-        fontFamily: 'Arial',
-        fontSize: '35px',
-        color: '#007d7d',
-        fontStyle: 'bold',
-        resolution: 2
-    });
+    
 
-    texto3 = this.add.text(
-        50,
-        182,
-        'Na trilha do crédito, o usuário aprenderia a usar o cartão de forma consciente e estratégica, entendendo como suas decisões impactam diretamente a fatura, o limite disponível e sua saúde financeira no longo prazo.',
-        {
-            fontFamily: 'Arial',
-            fontSize: '12px',
-            color: '#000000',
-            wordWrap: { width: 300 },
-            resolution: 2
+    texto3 = this.add.text(33, 172, 'Qual trilha deseja seguir?', {
+        fontFamily: 'Arial',
+        fontSize: '20px',
+        color: '#207E7E',
+        wordWrap: { width: 300 },
+        resolution: 2
         }
     );
 }
