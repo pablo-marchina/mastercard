@@ -27,7 +27,7 @@ function create() {
     this.add.text(24, 240, 'Esta pronto(a) para\niniciar uma nova\njornada de\naprendizado?', { font: '28px Arial', fill: '#207E7E' }).setResolution(2);
     this.add.text(24, 420, 'Insira seu nome:', { font: '27px Arial', fill: '#000' }).setResolution(2);
     this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
-        window.location.href = 'http://127.0.0.1:5500/Tela%20dificuldades/index-tela-dif.html';
+        window.location.href = 'http://127.0.0.1:5500/g04/Sprint%2001/Tela%20dificuldades/index-tela-dif.html';
     });
      this.add.text(79, 547, 'Continuar', { font: '20px Arial', fill: '#000' }).setOrigin(0.5);
 }
@@ -38,8 +38,8 @@ function create() {
     input.placeholder = "Digite aqui";
 
     input.style.position = "absolute";
-    input.style.top = "520px";
-    input.style.left = "583px";
+    input.style.top = "535px";
+    input.style.left = "552px";
     input.style.width = "240px";
     input.style.height = "45px";
     input.style.border = "none";

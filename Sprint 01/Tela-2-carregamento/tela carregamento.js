@@ -29,7 +29,7 @@ function create() {
     this.add.text(182.5, 380, 'Carregando...', { font: '24px Arial Black', fill: '#000' }).setOrigin(0.5);
     // Redirecionar para a tela de dificuldades após 1.5 segundos
     this.time.delayedCall(1500, () => {
-        window.location.href = 'http://127.0.0.1:5500/Tela%20do%20jogador/index.html';
+        window.location.href = 'http://127.0.0.1:5500/g04/Sprint%2001/Tela%20do%20jogador/index.html';
     });
 }
 
