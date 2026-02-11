@@ -39,12 +39,4 @@ function create() {
     this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
 }
 
-<<<<<<< HEAD
 function update() {}
-=======
-function update() {
-
-}
-
-//teste
->>>>>>> 61d4d4e01846ebf48ddc0c7fd7241efdbfa7ce47
