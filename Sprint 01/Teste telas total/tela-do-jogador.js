@@ -20,13 +20,11 @@ class JogadorScene extends Phaser.Scene {
         
         this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
 
-            var nome = this.imputNome.value;
-
             if (this.imputNome) {
                 this.imputNome.remove();
             }
 
-            this.scene.start('diffScene', { nome : nome });
+            this.scene.start('diffScene');
         });
         
         this.add.text(79, 547, 'Continuar', { font: '20px Arial', fill: '#000' }).setOrigin(0.5);

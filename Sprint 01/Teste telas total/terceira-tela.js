@@ -31,7 +31,7 @@ class DiffScene extends Phaser.Scene {
         var texto3;
         var elipseTopo;
         var elipseBaixo;
-        
+
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 53, 'retangulo');
         
