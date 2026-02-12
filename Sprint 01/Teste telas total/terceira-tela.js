@@ -26,7 +26,7 @@ class DiffScene extends Phaser.Scene {
     }
 
     create() {
-
+        
         var texto1;
         var texto3;
         var elipseTopo;

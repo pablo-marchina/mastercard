@@ -30,8 +30,8 @@ class JogadorScene extends Phaser.Scene {
         input.placeholder = "Digite aqui";
 
         input.style.position = "absolute";
-        input.style.top = "535px";
-        input.style.left = "552px";
+        input.style.top = "510px";
+        input.style.left = "580px";
         input.style.width = "240px";
         input.style.height = "45px";
         input.style.border = "none";
@@ -40,10 +40,8 @@ class JogadorScene extends Phaser.Scene {
         input.style.fontSize = "18px";
         input.style.background = "#d9d9d9";
 
-        document.body.appendChild(input);
-    }
-
-     
+        document.body.appendChild(input);  
+    } 
 }
 
 
