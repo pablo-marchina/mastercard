@@ -5,40 +5,39 @@ class InicialScene extends Phaser.Scene {
         super({ key: 'inicialScene' });
     }
 
+    preload() {
+        this.load.image('logo', 'assets/image 1.png');
+        this.load.image('masterclass', 'assets/masterclass.png');
+        this.load.image('elipse', 'assets/Ellipse 4.png');
+        this.load.image('branco', 'assets/branco-2.jpg');
+        this.load.image('lista', 'assets/list.png');
+        this.load.image('botao', 'assets/Rectangle 1.png');
+        this.load.image('fundo', 'assets/fundo-azul1.png');
+
+    }
+
     create() {
         let botao = this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive()
             .setInteractive()
 
         .on('pointerdown', () => {
-            this.scene.start('CarregamentoScene');
+            this.scene.start('carregamentoScene');
         });
+
+        this.add.image(182.5, 300, 'fundo').setScale(1);
+        this.add.image(182.5, 300, 'branco').setScale(3);
+        this.add.image(182.5, 220, 'logo').setScale(0.8);
+        this.add.image(182.5, 310, 'masterclass').setScale(0.8);
+        this.add.image(300, 530, 'elipse').setScale(0.8);
+        this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
+        this.add.image(50, 55, 'lista').setScale(0.8);
+        // Botão "Jogar", e abrir a tela de carregamento ao clicar
+        this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive().on('pointerdown', () => {
+        this.scene.start('carregamentoScene');
+        });
+        this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
+    
+    
     }
 }
 
-function preload() {
-    this.load.image('logo', 'assets/image 1.png');
-    this.load.image('masterclass', 'assets/masterclass.png');
-    this.load.image('elipse', 'assets/Ellipse 4.png');
-    this.load.image('branco', 'assets/branco-2.jpg');
-    this.load.image('lista', 'assets/list.png');
-    this.load.image('botao', 'assets/Rectangle 1.png');
-    this.load.image('fundo', 'assets/fundo-azul1.png');
-
-}
-
-function create() {
-    this.add.image(182.5, 300, 'fundo').setScale(1);
-    this.add.image(182.5, 300, 'branco').setScale(3);
-    this.add.image(182.5, 220, 'logo').setScale(0.8);
-    this.add.image(182.5, 310, 'masterclass').setScale(0.8);
-    this.add.image(300, 530, 'elipse').setScale(0.8);
-    this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1)
-    this.add.image(50, 55, 'lista').setScale(0.8);
-    // Botão "Jogar", e abrir a tela de carregamento ao clicar
-    this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive().on('pointerdown', () => {
-        this.scene.start('CarregamentoScene');
-    });
-    this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
-}
-
-function update() {}
