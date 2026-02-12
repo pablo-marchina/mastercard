@@ -85,7 +85,7 @@
 - Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
 - Desenvolver o jogo para mobile
 - Criar um menu de início
-    *Nome do jogo
+    Nome do jogo
     Logo
     Botão de “Jogar”
 - Criar tela de carregamento
