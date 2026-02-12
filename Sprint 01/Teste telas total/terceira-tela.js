@@ -86,9 +86,7 @@ function create() {
 
     this.add.image(50, 55, 'lista').setScale(0.8);
     this.add.image(315, 55, 'accout').setScale(0.8);
-    this.add.image(315, 560, 'return').setScale(0.8).setInteractive().on('pointerdown', () => {
-        window.location.href = 'http://127.0.0.1:5500/g04/Sprint%2001/Tela%20do%20jogador/index.html'
-    });
+    this.add.image(315, 560, 'return').setScale(0.8).setInteractive().on
 
     texto1 = this.add.text(30, 120, 'Olá, ', {
         fontFamily: 'Arial',

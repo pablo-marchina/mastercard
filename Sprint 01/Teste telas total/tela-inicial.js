@@ -1,19 +1,19 @@
-var config = {
-    type: Phaser.AUTO,
-    width: 365,
-    height: 600,
+var texto1;
 
-    scene: {
-        preload: preload,
-        create: create,
-        update: update
+class InicialScene extends Phaser.Scene {
+    constructor() {
+        super({ key: 'inicialScene' });
+    }
+
+    create() {
+        let botao = this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive()
+            .setInteractive()
+
+        .on('pointerdown', () => {
+            this.scene.start('CarregamentoScene');
+        });
     }
 }
-
-
-
-var game = new Phaser.Game(config);
-var texto1;
 
 function preload() {
     this.load.image('logo', 'assets/image 1.png');
@@ -36,7 +36,7 @@ function create() {
     this.add.image(50, 55, 'lista').setScale(0.8);
     // Botão "Jogar", e abrir a tela de carregamento ao clicar
     this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive().on('pointerdown', () => {
-        this.scene.start('tela carregamento.js');
+        this.scene.start('CarregamentoScene');
     });
     this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
 }
