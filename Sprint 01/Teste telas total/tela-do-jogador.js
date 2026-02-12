@@ -19,28 +19,35 @@ class JogadorScene extends Phaser.Scene {
         this.add.text(24, 420, 'Insira seu nome:', { font: '27px Arial', fill: '#000' }).setResolution(2);
         
         this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
-            this.scene.start('diffScene');
+
+            var nome = this.imputNome.value;
+
+            if (this.imputNome) {
+                this.imputNome.remove();
+            }
+
+            this.scene.start('diffScene', { nome : nome });
         });
         
         this.add.text(79, 547, 'Continuar', { font: '20px Arial', fill: '#000' }).setOrigin(0.5);
 
-        let input = document.createElement("input");
+        this.imputNome = document.createElement("input");
 
-        input.type = "text";
-        input.placeholder = "Digite aqui";
+        this.imputNome.type = "text";
+        this.imputNome.placeholder = "Digite aqui";
 
-        input.style.position = "absolute";
-        input.style.top = "510px";
-        input.style.left = "580px";
-        input.style.width = "240px";
-        input.style.height = "45px";
-        input.style.border = "none";
-        input.style.borderRadius = "8px";
-        input.style.paddingLeft = "15px";
-        input.style.fontSize = "18px";
-        input.style.background = "#d9d9d9";
+        this.imputNome.style.position = "absolute";
+        this.imputNome.style.top = "510px";
+        this.imputNome.style.left = "580px";
+        this.imputNome.style.width = "240px";
+        this.imputNome.style.height = "45px";
+        this.imputNome.style.border = "none";
+        this.imputNome.style.borderRadius = "8px";
+        this.imputNome.style.paddingLeft = "15px";
+        this.imputNome.style.fontSize = "18px";
+        this.imputNome.style.background = "#d9d9d9";
 
-        document.body.appendChild(input);  
+        document.body.appendChild(this.imputNome);  
     } 
 }
 
