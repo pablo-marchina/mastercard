@@ -70,18 +70,61 @@
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
-*Posicione aqui a lista de requisitos levantados para o projeto, sejam pedidos do parceiro ou invenções do grupo. Descreva-os de forma objetiva, de modo que seja possível entender claramente como implementá-los tecnicamente.*
+- Usar a logo do parceiro e identidade visual condizente
+- Criar um menu de início com nome do jogo, elementos visuais e botão de “Jogar”
+- Fazer um menu de seleção de trilhas: “Débito”, “Crédito” e “Pré-pago”
+- Criar um menu de seleção de dificuldade em cada trilha, com as dificuldades “fácil”, “médio” e “difícil”.
+- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
+- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
+- Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
+- Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
+- Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
+- Fazer com que, após terminar cada pergunta, ele aponte verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
+- Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
+- Criar um sistema de pontuação representado em reais, com acertos verdes valendo muitos pontos, acertos amarelos valendo poucos e erros perdendo pontos.
+- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
+- Desenvolver o jogo para mobile
+- Criar um menu de início
+>     Nome do jogo
+>     Logo
+>     Botão de “Jogar”
+- Criar tela de carregamento
+>     Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
+>     Programar para passar para a tela de Nome após um tempo
+- Criar a tela de nome
+>     Texto na parte de cima da tela
+>     Caixa para o jogador adicionar o nome
+- Fazer um menu de seleção de trilhas
+>     Texto na parte de cima da tela
+>     Crédito (botão)
+>     Débito (botão)
+>     Pré-pago (botão)
+- Criar um menu de seleção de dificuldade em cada trilha
+>     Conectá-lo com cada um dos botões das trilhas separadamente
+>     Texto na parte de cima da tela
+>     Iniciante (botão)
+>     Intermediário (botão)
+>     Expert (botão)
 
-*ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
+- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
+>     Criar os elementos visuais que serão usados
+>     Criar um botão para cada uma das fases
+>     Definir se o tema das fases terá uma sequência lógica ou se não terão ligação ( Se começa criança e vai até o fim da vida)
+- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
+>     Modelar como será o design do questionário
+>     Criar os botões necessários
+>     Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
+>     Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
+>     Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
+>     Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
+>     Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
+>     Criar um botão para continuar para a próxima pergunta
 
-*Exemplo de tabela de requisitos*
-\# | Requisito  
---- | ---
-1 | O controle do personagem será realizado usando as teclas WASD para navegação pelas fases
-2 | O personagem perde uma vida toda vez que tocar em um inimigo ou em algum projétil inimigo
-3 | O jogo deve possuir uma tela de abertura para o jogador selecionar se quer jogar sozinho ou em dupla
-4 | ...
-
+- Criar um sistema de pontuação
+>     Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
+- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
+- Criar uma parte de conquistas
+>     Fazer com que, quando a pessoa passe uma trilha em certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão mastercard)
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
