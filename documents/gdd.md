@@ -280,7 +280,7 @@ Em termos de jogo, a primeira versão entrega uma estrutura funcional composta p
 
 A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
-![Texto Alternativo](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/54dcd101fb1f4ae94fc30fb92d07c382ed21783e/documents/tela_jogo.jpeg)
+<img src="https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/54dcd101fb1f4ae94fc30fb92d07c382ed21783e/documents/tela_jogo.jpeg">
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
