@@ -273,8 +273,11 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
 A versão 1.0 do jogo Masterclass foi desenvolvida com o objetivo de criar uma experiência interativa e acessível de educação financeira, suprindo lacunas identificadas em jogos já existentes no mercado. Desde o início, o foco esteve na construção de uma jornada intuitiva, visualmente atrativa e pedagógica, capaz de guiar o jogador desde conceitos básicos até decisões financeiras mais complexas. 
+
 O processo de criação começou com uma concept art simples, que definiu a identidade visual do projeto, a paleta de cores e a estrutura das telas. Nessa fase inicial, também foi concebido o personagem “Wink”, o “robôzinho” com a identidade visual inspirada na marca Mastercard, que atua como guia do jogador ao longo da experiência. O Wink foi pensado como um facilitador do aprendizado, oferecendo dicas, explicações e feedbacks após cada decisão tomada, reforçando o caráter educativo do jogo. 
+
 Em termos de jogo, a primeira versão entrega uma estrutura funcional composta por: tela inicial, seleção de modo de jogo e progressão por níveis de dificuldade. Na tela principal, o usuário pode escolher entre três modos representados por cartões visuais: “crédito”, “pré-pago” e “débito”. Essa escolha define o contexto das situações apresentadas ao longo da jornada. Após selecionar o modo, o jogador inicia obrigatoriamente no nível “iniciante”, sendo necessário concluir esse estágio para desbloquear os níveis “intermediário” e “expert”. Essa progressão foi implementada para garantir a construção gradual do conhecimento. 
+
 A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
