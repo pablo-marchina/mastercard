@@ -17,11 +17,12 @@ class InicialScene extends Phaser.Scene {
     }
 
     create() {
+        // Botão "Jogar", e abrir a tela de carregamento ao clicar
         let botao = this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive()
             .setInteractive()
 
         .on('pointerdown', () => {
-            this.scene.start('carregamentoScene');
+            this.scene.start('carregamentoScene');// Redireciona para a tela de carregamento
         });
 
         this.add.image(182.5, 300, 'fundo').setScale(1);

@@ -1,5 +1,5 @@
 
-
+//Variáveis globais para os elementos de texto e elipses
 var texto1;
 var texto2;
 var texto3;
@@ -26,12 +26,7 @@ class DiffScene extends Phaser.Scene {
     }
 
     create() {
-        
-        var texto1;
-        var texto3;
-        var elipseTopo;
-        var elipseBaixo;
-
+        // Toda função create é separada para adicionar os canvas, imagens, textos e interações.
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 53, 'retangulo');
         
@@ -67,6 +62,7 @@ class DiffScene extends Phaser.Scene {
         this.add.image(165, 535, 'lock-branco').setScale(0.7);
         this.add.image(50, 55, 'lista').setScale(0.8);
         this.add.image(315, 55, 'accout').setScale(0.8);
+        // Botão "Voltar", e abrir a tela do jogador ao clicar
         this.add.image(315, 560, 'return').setScale(0.8).setInteractive().on('pointerdown', () => {
             this.scene.start('jogadorScene');
         });

@@ -1,5 +1,5 @@
-
-window.onload = function () {   // Inicializa o jogo quando a janela é carregada
+//Execultado quando a página for carregada
+window.onload = function () {  
     const config = {
     type: Phaser.AUTO,
     width: 365,
@@ -15,6 +15,7 @@ game.scene.add('carregamentoScene', CarregamentoScene);
 game.scene.add('jogadorScene', JogadorScene);
 game.scene.add('diffScene', DiffScene);
 
+//Definindo que o jogo deve iniciar pela 'inicialScene'
 game.scene.start('inicialScene');
 
 }

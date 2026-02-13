@@ -1,3 +1,4 @@
+//Define a classe da cena do jogador
 class JogadorScene extends Phaser.Scene {
     constructor() {
         super({ key:'jogadorScene' });
@@ -18,22 +19,24 @@ class JogadorScene extends Phaser.Scene {
         this.add.text(24, 240, 'Esta pronto(a) para\niniciar uma nova\njornada de\naprendizado?', { font: '28px Arial', fill: '#207E7E' }).setResolution(2);
         this.add.text(24, 420, 'Insira seu nome:', { font: '27px Arial', fill: '#000' }).setResolution(2);
         
+        // Adiciona o botão "Continuar" e define a ação de clique
         this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
 
             if (this.imputNome) {
                 this.imputNome.remove();
             }
-
+            //Redireciona para a tela de dificuldades
             this.scene.start('diffScene');
         });
         
         this.add.text(79, 547, 'Continuar', { font: '20px Arial', fill: '#000' }).setOrigin(0.5);
 
+        // Cria o campo de entrada para o nome do jogador
         this.imputNome = document.createElement("input");
 
         this.imputNome.type = "text";
         this.imputNome.placeholder = "Digite aqui";
-
+        //Estiliza o campo de entrada
         this.imputNome.style.position = "absolute";
         this.imputNome.style.top = "510px";
         this.imputNome.style.left = "580px";
@@ -44,7 +47,7 @@ class JogadorScene extends Phaser.Scene {
         this.imputNome.style.paddingLeft = "15px";
         this.imputNome.style.fontSize = "18px";
         this.imputNome.style.background = "#d9d9d9";
-
+        // Adiciona o campo de entrada ao corpo do documento
         document.body.appendChild(this.imputNome);  
     } 
 }
