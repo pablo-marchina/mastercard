@@ -280,6 +280,8 @@ Em termos de jogo, a primeira versão entrega uma estrutura funcional composta p
 
 A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
+![Texto Alternativo](file:///C:/Users/Inteli/Pictures/tela_jogo.jpeg)
+
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
 *Descreva e ilustre aqui o desenvolvimento da versão básica do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
