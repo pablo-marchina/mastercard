@@ -165,9 +165,9 @@
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
+O Masterclass utiliza uma abordagem UI-driven (orientada por interface), na qual a experiência é centrada na interação com menus, botões e elementos visuais, sem a necessidade de movimentação 3D ou controle direto de avatares.
 
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+Embora não apresente uma narrativa linear clássica (com início, meio e fim cinematográficos), o jogo utiliza o conceito de cenários contextuais. A progressão do jogador ocorre através das "Ilhas da Vida": representações visuais de fases que agrupam cards de perguntas baseadas em situações reais do cotidiano financeiro. Essa estrutura garante que, embora a jogabilidade seja focada em interface, exista uma sensação de jornada e evolução conforme o jogador navega pelos desafios de complexidade crescente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
