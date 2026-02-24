@@ -177,17 +177,15 @@ Assim, o jogador avança e conclui o jogo ao completar todos os níveis disponí
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-*simulação, RPG, corrida, estratégia, esportes, ação, aventura etc.*  
+Jogo de trívia narrativo.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-*quanto ao dispositivo: desktop, smartphones, tablets, TV etc.*
-
-*quanto ao sistema: navegadores compatíveis*
+Mobile(Smartphones e Tablets).
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-*1 jogador, 2 jogadores versus, 2 jogadores cooperação, multiplayer etc.*
+1 jogador
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
@@ -201,9 +199,7 @@ Em conjunto, essas referências contribuem para três pilares do Masterclass: (1
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
-
-*Ex. cada partida dura até 15 minutos*
+O jogo todo demora entre 2 e 3 horas, com cada fase durando entre 30m e 45m
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
