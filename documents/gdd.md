@@ -133,7 +133,11 @@
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-*Descreva o que o jogador deve cumprir para avançar ou concluir o jogo*
+No jogo Masterclass, o avanço do jogador ocorre por meio de uma progressão estruturada que combina escolha de trilha, conclusão de níveis e desempenho nas situações propostas. Ao iniciar o jogo, o usuário seleciona uma das três trilhas disponíveis (crédito, débito ou pré-pago) que determinam o contexto das situações financeiras apresentadas ao longo da experiência. Essa escolha define o tipo de desafios que serão enfrentados, sempre baseados em exemplos práticos do dia a dia.
+
+Após selecionar a trilha, o jogador inicia obrigatoriamente no nível iniciante. A progressão foi pensada de forma pedagógica, garantindo a construção gradual do conhecimento. Para avançar, é necessário concluir todas as perguntas desse nível e alcançar desempenho suficiente por meio do sistema de pontuação. Somente após finalizar o iniciante é que o nível intermediário é desbloqueado, e, da mesma forma, o nível expert só é liberado após a conclusão do intermediário.
+
+Assim, o jogador avança e conclui o jogo ao completar todos os níveis disponíveis dentro da trilha escolhida (iniciante, intermediário e expert) demonstrando evolução no entendimento dos conceitos financeiros trabalhados. A conclusão representa não apenas o término das fases, mas a consolidação do aprendizado construído ao longo da experiência.
 
 ## 2.2. Características do Jogo (sprint 2)
 
@@ -153,7 +157,13 @@
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-*Liste e descreva títulos semelhantes e jogos que inspiram e são usados como referência do projeto*
+A construção do Masterclass foi inspirada por diferentes jogos que combinam progressão visual por fases, tomadas de decisão com consequências e simulação de situações reais, elementos fundamentais para a proposta do projeto. Entre as principais referências visuais está o Candy Crush Saga. O jogo utiliza um mapa em formato de trilha com fases representadas por "ilhas" ou pontos sequenciais, criando uma sensação de progresso. Essa estrutura inspira diretamente a ideia de organizar as fases do Masterclass em um “caminho da vida”, no qual cada etapa representa um momento da jornada financeira do jogador. Além disso, a lógica de desbloqueio progressivo e botão individual para cada fase serve como base paA construção do Masterclass foi inspirada por diferentes jogos que combinam progressão por fases, tomada de ra o design de navegação e progressão por dificuldade (iniciante, intermediário e expert).
+
+Outra referência essencial é o BitLife, que trabalha a progressão da vida do personagem por meio de decisões sequenciais. No BitLife, o jogador vivencia diferentes fases da vida (infância, juventude, vida adulta) tomando decisões que impactam indicadores como dinheiro, felicidade e carreira. Essa estrutura inspira o conceito do Masterclass de criar fases que possam seguir uma sequência lógica (por exemplo, da infância à vida adulta financeira) ou apresentar situações independentes, sempre baseadas em escolhas e consequências mensuráveis.
+
+No campo da educação financeira com simulação realista, destaca-se o SPENT. O jogo simula a experiência de viver com um orçamento extremamente limitado, obrigando o jogador a tomar decisões financeiras difíceis em contextos de vulnerabilidade. A cada escolha, o impacto é imediato e pode levar a consequências severas, como perda de moradia ou dificuldades básicas. Essa mecânica de simulação realista inspira o Masterclass a demonstrar, de forma prática, como o uso inadequado do crédito ou a falta de planejamento financeiro pode gerar consequências negativas. A lógica de decisão com impacto direto no saldo do jogador (ganho ou perda de dinheiro simbólico) dialoga fortemente com essa proposta.
+
+Em conjunto, essas referências contribuem para três pilares do Masterclass: (1) progressão visual organizada em mapa de fases, como em Candy Crush; (2) jornada de vida estruturada por decisões sequenciais, como em BitLife; e (3) simulação financeira realista com consequências claras, como em SPENT. A combinação desses elementos permite criar uma experiência que une narrativa, desafio, aprendizado prático e impacto direto das escolhas, alinhada à proposta educativa e interativa do projeto.
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
