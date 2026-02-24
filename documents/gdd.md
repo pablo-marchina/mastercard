@@ -44,7 +44,11 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-*Posicione aqui o texto que explica o contexto da indústria/mercado do qual o parceiro de projeto faz parte. Contextualize o segmento de atuação do parceiro (pode ser indústria, comércio ou serviço). Caracterize as atividades executadas pelo negócio do parceiro e a abrangência de suas atividades (âmbito internacional, nacional ou regional).*
+A Mastercard é uma empresa que atua no setor de serviços financeiros e meios de pagamento. Inserida na indústria financeira global, a organização opera principalmente como bandeira de cartões, estabelecendo parcerias B2B com outras instituições financeiras que utilizam sua tecnologia para processar pagamentos.
+
+Além disso, a Mastercard desenvolve soluções digitais voltadas para consumidores finais e empresas, oferecendo serviços relacionados a crédito, débito, pré-pago, pagamentos digitais e inclusão financeira. Sua atuação vai além da simples intermediação de transações, envolvendo também análise de dados, cibersegurança e desenvolvimento de tecnologias para o ecossistema financeiro.
+
+A abrangência de suas atividades é internacional, com presença global em diversos países, conectando consumidores, instituições financeiras, e empresas por meio de uma ampla rede de pagamentos digitais.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
