@@ -69,62 +69,83 @@
 *Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
+-Requisitos necessários para o desenvolvimento do jogo.
 
-- Usar a logo do parceiro e identidade visual condizente
-- Criar um menu de início com nome do jogo, elementos visuais e botão de “Jogar”
-- Fazer um menu de seleção de trilhas: “Débito”, “Crédito” e “Pré-pago”
-- Criar um menu de seleção de dificuldade em cada trilha, com as dificuldades “fácil”, “médio” e “difícil”.
-- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
-- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
-- Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
-- Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
-- Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
-- Fazer com que, após terminar cada pergunta, ele aponte verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
-- Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
-- Criar um sistema de pontuação representado em reais, com acertos verdes valendo muitos pontos, acertos amarelos valendo poucos e erros perdendo pontos.
-- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
-- Desenvolver o jogo para mobile
-- Criar um menu de início
->     Nome do jogo
->     Logo
->     Botão de “Jogar”
-- Criar tela de carregamento
->     Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
->     Programar para passar para a tela de Nome após um tempo
-- Criar a tela de nome
->     Texto na parte de cima da tela
->     Caixa para o jogador adicionar o nome
-- Fazer um menu de seleção de trilhas
->     Texto na parte de cima da tela
->     Crédito (botão)
->     Débito (botão)
->     Pré-pago (botão)
-- Criar um menu de seleção de dificuldade em cada trilha
->     Conectá-lo com cada um dos botões das trilhas separadamente
->     Texto na parte de cima da tela
->     Iniciante (botão)
->     Intermediário (botão)
->     Expert (botão)
-
-- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
->     Criar os elementos visuais que serão usados
->     Criar um botão para cada uma das fases
->     Definir se o tema das fases terá uma sequência lógica ou se não terão ligação ( Se começa criança e vai até o fim da vida)
-- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
->     Modelar como será o design do questionário
->     Criar os botões necessários
->     Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
->     Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
->     Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
->     Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
->     Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
->     Criar um botão para continuar para a próxima pergunta
-
-- Criar um sistema de pontuação
->     Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
-- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
-- Criar uma parte de conquistas
->     Fazer com que, quando a pessoa passe uma trilha em certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão mastercard)
+    - Desenvolver o jogo para mobile
+    
+    - Criar um menu de início
+        - Nome do jogo
+        - Logo
+        - Botão de “Jogar”
+    
+    - Criar tela de carregamento
+        - Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
+        - Programar para passar para a tela de Nome após um tempo
+    
+    - Criar a tela de nome
+        - Texto na parte de cima da tela
+        - Caixa para o jogador adicionar o nome
+        
+    - Criar um menu de seleção de dificuldade para o jogo
+        - Texto na parte de cima da tela
+        - Iniciante (botão)
+        - Intermediário (botão)
+        - Expert (botão)
+        - Os botões são os cartões da Mastercard
+    
+    - Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
+        - Criar os elementos visuais que serão usados
+        - Criar um botão para cada uma das fases
+        - Criar as questões e a tela com um tema de vida, começando com a pessoa nova até chegar na aposentadoria
+        - Separar as fases ou perguntas por cores
+            - Pré-pago
+            - Débito
+            - Crédito
+            - Mesclado
+            - talvez perguntas sobre conceitos financeiros
+        - Fases:
+            - 1 fase: Pré-adolescente
+                - 12 a 14 anos
+                - Pré-pago
+                - 3 a 5 questões
+            - 2 fase: Final adolescência
+                - 16 a 19 anos
+                - Débito
+                - Última pergunta sobre ter ou não cartão de crédito sem ter renda
+                - 5 questões
+            - 3 fase: Jovem adulto
+                - 20 a 40 anos
+                - Crédito e perguntas mescladas
+                - Começar com noções de dívidas para aprofundar na próxima fase
+                - 6+ questões
+            - 4 fase: Final da fase adulta
+                - 40 a 65 anos
+                - Mesclado e endividamento
+                - 6 + questões
+            - 5 fase: Final: Pré-aposentadoria e aposentadoria
+                - 65+ anos
+                - Mesclado e foco forte em endividamento e projeto de vida
+                - 5+ questões
+    
+    - Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
+        - Modelar como será o design do questionário
+        - Criar os botões necessários
+        - Criar perguntas para cada fase, que sejam condizentes com a dificuldade escolhida, utilizando exemplos reais do dia-a-dia.
+        - Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
+        - Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
+        - Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
+        - Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
+        - Programar de modo que, quando a pessoa erre, ela receba a explicação e tenha que responder novamente a pergunta até acertar.
+        - Criar um botão para continuar para a próxima pergunta
+    
+    - Criar um sistema de pontuação
+        - Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
+    
+    - Implementar sistema de avanço entre as fases
+        - Decidir se será baseado na pontuação do Jogador ou em completar as fases anteriores
+    
+    - Criar uma parte de conquistas
+        - Fazer com que, quando a pessoa termine certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão Mastercard)
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
