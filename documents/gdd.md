@@ -84,9 +84,9 @@ A abrangência de suas atividades é internacional, com presença global em dive
     - Desenvolver o jogo para mobile
     
     - Criar um menu de início
-        - Nome do jogo
-        - Logo
-        - Botão de “Jogar”
+        - Inserir nome do jogo
+        - Inserir logo
+        - Inserir botão de “Jogar”
     
     - Criar tela de carregamento
         - Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
