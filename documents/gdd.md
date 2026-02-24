@@ -345,9 +345,11 @@ A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cen
 *Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | posicionar o jogo na tela de abertura | iniciar o jogo desde seu início | o jogo deve iniciar da fase 1
-2 | posicionar o personagem em local seguro de inimigos | aguardar o tempo passar até o final da contagem | o personagem deve perder uma vida e reiniciar a fase
-3 | ...
+1 | Posicionar o jogo na tela inicial (inicialScene) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (carregamentoScene)
+2 | Posicionar o jogador na tela de carregamento (carregamentoScene) | Esperar 1,5 segundos | O jogo deve redirecionar para a tela do jogador (jogadorScene)
+3 | Posicionar o jogo na tela do jogador (jogadorScene) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exbido corretamente na caixa de inserção
+4 | Estar na tela do jogador (jogadorScene) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (diffScene)
+5 | Posicionar o jogo na tela das dificuldades (diffScene) | Clicar no botão de retorno "Seta de retorno" | O jogo deve redirecionar para a tela do jogador (jogadorscene)
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
