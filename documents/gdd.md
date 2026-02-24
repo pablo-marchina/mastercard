@@ -173,13 +173,11 @@ Embora não apresente uma narrativa linear clássica (com início, meio e fim ci
 
 ### 3.2.1. Controláveis
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
+Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais, e entregar feedbacks imediatos sobre acertos e erros.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
