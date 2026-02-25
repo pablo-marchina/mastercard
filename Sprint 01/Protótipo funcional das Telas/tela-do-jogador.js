@@ -18,7 +18,7 @@ class JogadorScene extends Phaser.Scene {
         this.add.text(
             this.cameras.main.centerX,
             120,
-            'O Masterclass é um jogo de educação financeira.\nEsta pronto(a) para\niniciar uma nova\njornada de\naprendizado?',
+            'O Masterclass é um jogo de educação financeira.\nEsta pronto(a) para\niniciar uma nova\njornada de\naprendizado?\nInsira seu nome:',
             {               
             font: '30px Inclusive Sans',
             fill: '#000',
@@ -27,12 +27,9 @@ class JogadorScene extends Phaser.Scene {
         }   
         )
         .setOrigin(0.5, 0);        
-
-        this.add.text(24, 240, 'Esta pronto(a) para\niniciar uma nova\njornada de\naprendizado?', { font: '28px Inclusive Sans', fill: '#207E7E' }).setResolution(2);
-        this.add.text(24, 420, 'Insira seu nome:', { font: '27px Inclusive Sans', fill: '#000' }).setResolution(2);
         
         // Adiciona o botão "Continuar" e define a ação de clique
-        this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
+        this.add.image(182.5, 565, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
 
             if (this.inputNome) {
                 this.inputNome.remove();
@@ -41,8 +38,19 @@ class JogadorScene extends Phaser.Scene {
             this.scene.start('diffScene');
         });
         
-        this.add.text(79, 547, 'Continuar', { font: '20px Inclusive Sans', fill: '#000' }).setOrigin(0.5);
-
+        this.add.text(
+            this.cameras.main.centerX,
+            550,
+            'Continuar',
+            {               
+            font: '24px Inclusive Sans',
+            fill: '#000',
+            align: 'center',
+            wordWrap: { width: 300 }
+        }   
+        )
+        .setOrigin(0.5, 0);        
+        
         // Cria o campo de entrada para o nome do jogador
         this.inputNome = document.createElement("input");
 
