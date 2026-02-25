@@ -13,7 +13,7 @@ class JogadorScene extends Phaser.Scene {
 
     create() {
         this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 53, 'retangulo');
+        this.add.image(182.5, 5, 'retangulo').setScale(4);
         this.add.image(50, 55, 'lista').setScale(0.8);
         this.add.text(
             this.cameras.main.centerX,
@@ -36,7 +36,7 @@ class JogadorScene extends Phaser.Scene {
             {               
             fontFamily: 'Inclusive Sans',
             fontSize: '27px',
-            color: 'rgba(32, 126, 126, 1)',
+            color: '#0400FF',
             align: 'center',
             wordWrap: { width: 320 }
         }
@@ -61,7 +61,7 @@ class JogadorScene extends Phaser.Scene {
         let botaoTexto = this.add.text(0, 0, 'Continuar', {
             fontFamily: 'Inclusive Sans',
             fontSize: '18px',
-            color: '#ffffff'
+            color: '#FBFF00'
         }).setOrigin(0.5);
 
         let botao = this.add.container(182.5, 565, [botaoImg, botaoTexto]);

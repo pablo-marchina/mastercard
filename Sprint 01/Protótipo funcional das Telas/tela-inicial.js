@@ -84,7 +84,7 @@ class InicialScene extends Phaser.Scene {
         let botaoTexto = this.add.text(0, -3, 'Jogar', {
             fontFamily: 'Inclusive Sans',
             fontSize: '24px',
-            color: '#ffffff',
+            color: '#FBFF00',
         }).setOrigin(0.5);
 
         // Cria um container centralizado
