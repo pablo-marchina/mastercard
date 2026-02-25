@@ -6,10 +6,16 @@
 **_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
 
 ## Nome do Grupo
+**Masterminds**
 
 #### Nomes dos integrantes do grupo
-
-
+- Raissa Guimarães  
+- Lucas D'Addazio  
+- Pietra Feitoza  
+- Davi Lopes  
+- Enzo Faria  
+- Pablo Marchina  
+- Rafael Botelho 
 
 ## Sumário
 
@@ -38,11 +44,51 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-*Posicione aqui o texto que explica o contexto da indústria/mercado do qual o parceiro de projeto faz parte. Contextualize o segmento de atuação do parceiro (pode ser indústria, comércio ou serviço). Caracterize as atividades executadas pelo negócio do parceiro e a abrangência de suas atividades (âmbito internacional, nacional ou regional).*
+A Mastercard é uma empresa que atua no setor de serviços financeiros e meios de pagamento. Inserida na indústria financeira global, a organização opera principalmente como bandeira de cartões, estabelecendo parcerias B2B com outras instituições financeiras que utilizam sua tecnologia para processar pagamentos.
+
+Além disso, a Mastercard desenvolve soluções digitais voltadas para consumidores finais e empresas, oferecendo serviços relacionados a crédito, débito, pré-pago, pagamentos digitais e inclusão financeira. Sua atuação vai além da simples intermediação de transações, envolvendo também análise de dados, cibersegurança e desenvolvimento de tecnologias para o ecossistema financeiro.
+
+A abrangência de suas atividades é internacional, com presença global em diversos países, conectando consumidores, instituições financeiras, e empresas por meio de uma ampla rede de pagamentos digitais.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-*Posicione aqui o modelo de 5 Forças de Porter para sustentar o contexto da indústria.*
+**1.1.1.1.1. Análise da Ameaça de Novos Entrantes: Baixa**
+
+A ameaça de novos entrantes no setor de bandeiras é relativamente baixa, principalmente devido às elevadas barreiras de entrada estruturais, econômicas e regulatórias. A Mastercard opera em escala global (220 países) e possui uma rede consolidada de bancos emissores, adquirentes, estabelecimentos comerciais e parceiros tecnológicos. 
+
+A entrada nesse mercado exige investimentos massivos em infraestrutura tecnológica, segurança cibernética, sistemas antifraude, compliance regulatório internacional (incluindo normas como PCI-DSS e exigências de bancos centrais) e construção de marca. O efeito de rede também é um dos principais obstáculos: quanto mais instituições utilizam uma bandeira, mais valiosa ela se torna.
+
+Em 2025, o valor da marca da Mastercard ultrapassou $22.495 bilhões segundo a Brand Finance (Janeiro, 2026). Esse tipo de reconhecimento é construído por décadas, portanto em um mercado já consolidado com gigantes como o Mastercard, Visa e Elo, novos entrantes se tornam menos prováveis de suceder. 
+
+**1.1.1.1.2. Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
+
+A ameaça de substitutos é moderada a alta, impulsionada principalmente pela evolução tecnológica no setor financeiro. Sistemas de pagamentos instantâneos (RTP), como o Pix no Brasil e o UPI na Índia, permitem transferências diretas e, muitas vezes, com custo reduzido, contornando completamente as redes tradicionais de cartões. 
+
+Além disso, o rápido avanço do Open Banking viabiliza pagamentos account-to-account (A2A), permitindo transferências entre contas sem intermediação de bandeiras. Stablecoins e integrações com criptomoedas também representam uma ameaça crescente, especialmente em pagamentos internacionais, ao oferecer liquidação rápida e custos potencialmente menores. 
+
+Embora esses substitutos ampliem a concorrência e pressionem o volume transacionado em cartões, a Mastercard e outras bandeiras ainda mantêm forte relevância devido à sua ampla aceitação global, segurança e padronização mundial. 
+
+**1.1.1.1.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
+
+O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Entretanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
+
+Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
+
+**1.1.1.1.4. Análise do Poder de Barganha dos Clientes: Moderado**
+
+Os principais clientes da Mastercard Incorporated não são os consumidores finais, mas sim bancos emissores, instituições financeiras e grandes adquirentes. Essas organizações movimentam altos volumes financeiros e, portanto, possuem poder de negociação sobre taxas, contratos e condições comerciais. 
+
+Esse poder tende a se ampliar diante de propostas legislativas como o Credit Card Competition Act, que prevê que bancos com mais de US$100 bilhões em ativos ofereçam aos comerciantes alternativas de redes além das tradicionais (The Credit Card Competition Act 2023, Durbin). Caso implementada, tal medida pode reduzir parcialmente o poder estrutural exercido pela Mastercard e pela Visa, ao aumentar as opções disponíveis no mercado. 
+
+Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As taxas pagas às redes de pagamento atingiram aproximadamente US$187,2 bilhões no último ano (Statista, Dezembro 2025), configurando-se como o segundo maior custo operacional do varejo. Considerando que as taxas de intercâmbio normalmente variam entre 2% e 3% do valor da transação (Banco Central do Brasil, Janeiro 2026), mesmo reduções aparentemente pequenas produzem impactos financeiros relevantes quando aplicadas a grandes volumes de vendas.
+
+A substituição completa da bandeira para os clientes da Mastercard implicaria elevados custos operacionais, riscos tecnológicos e possíveis perdas de aceitação no mercado global. Dessa forma, embora o poder de barganha dos clientes esteja em ascensão, ele permanece moderado, dada a escala e a relevância estratégica da rede Mastercard.
+
+**1.1.1.1.5. Análise da Rivalidade entre os Concorrentes Existentes: Alta**
+
+A rivalidade no setor é alta e intensa. No Brasil, a Mastercard domina aproximadamente 60% do mercado de bandeiras, com a Visa em segundo lugar e o Elo em terceiro (NORBR). A disputa ocorre principalmente em inovação tecnológica, segurança de dados, expansão internacional, parcerias estratégicas e taxas cobradas. 
+
+Como o setor financeiro está em constante transformação digital, as empresas precisam investir continuamente em novas soluções, como pagamentos por aproximação, tokenização e inteligência artificial. A alta rivalidade exige diferenciação estratégica constante e forte investimento em tecnologia para manter participação de mercado.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
@@ -69,117 +115,145 @@
 *Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
+-Requisitos necessários para o desenvolvimento do jogo.
 
-- Usar a logo do parceiro e identidade visual condizente
-- Criar um menu de início com nome do jogo, elementos visuais e botão de “Jogar”
-- Fazer um menu de seleção de trilhas: “Débito”, “Crédito” e “Pré-pago”
-- Criar um menu de seleção de dificuldade em cada trilha, com as dificuldades “fácil”, “médio” e “difícil”.
-- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
-- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
-- Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
-- Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
-- Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
-- Fazer com que, após terminar cada pergunta, ele aponte verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
-- Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
-- Criar um sistema de pontuação representado em reais, com acertos verdes valendo muitos pontos, acertos amarelos valendo poucos e erros perdendo pontos.
-- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
-- Desenvolver o jogo para mobile
-- Criar um menu de início
->     Nome do jogo
->     Logo
->     Botão de “Jogar”
-- Criar tela de carregamento
->     Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
->     Programar para passar para a tela de Nome após um tempo
-- Criar a tela de nome
->     Texto na parte de cima da tela
->     Caixa para o jogador adicionar o nome
-- Fazer um menu de seleção de trilhas
->     Texto na parte de cima da tela
->     Crédito (botão)
->     Débito (botão)
->     Pré-pago (botão)
-- Criar um menu de seleção de dificuldade em cada trilha
->     Conectá-lo com cada um dos botões das trilhas separadamente
->     Texto na parte de cima da tela
->     Iniciante (botão)
->     Intermediário (botão)
->     Expert (botão)
+    - Desenvolver o jogo para mobile
+    
+    - Criar um menu de início
+        - Inserir nome do jogo
+        - Inserir logo
+        - Inserir botão de “Jogar”
+    
+    - Criar tela de carregamento
+        - Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
+        - Programar para passar para a tela de Nome após um tempo
+    
+    - Criar a tela de nome
+        - Texto na parte de cima da tela
+        - Caixa para o jogador adicionar o nome
+        
+    - Criar um menu de seleção de dificuldade para o jogo
+        - Texto na parte de cima da tela
+        - Iniciante (botão)
+        - Intermediário (botão)
+        - Expert (botão)
+        - Os botões são os cartões da Mastercard
+    
+    - Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
+        - Criar os elementos visuais que serão usados
+        - Criar um botão para cada uma das fases
+        - Criar as questões e a tela com um tema de vida, começando com a pessoa nova até chegar na aposentadoria
+        - Separar as fases ou perguntas por cores
+            - Pré-pago
+            - Débito
+            - Crédito
+            - Mesclado
+            - talvez perguntas sobre conceitos financeiros
+        - Fases:
+            - 1 fase: Pré-adolescente
+                - 12 a 14 anos
+                - Pré-pago
+                - 3 a 5 questões
+            - 2 fase: Final adolescência
+                - 16 a 19 anos
+                - Débito
+                - Última pergunta sobre ter ou não cartão de crédito sem ter renda
+                - 5 questões
+            - 3 fase: Jovem adulto
+                - 20 a 40 anos
+                - Crédito e perguntas mescladas
+                - Começar com noções de dívidas para aprofundar na próxima fase
+                - 6+ questões
+            - 4 fase: Final da fase adulta
+                - 40 a 65 anos
+                - Mesclado e endividamento
+                - 6 + questões
+            - 5 fase: Final: Pré-aposentadoria e aposentadoria
+                - 65+ anos
+                - Mesclado e foco forte em endividamento e projeto de vida
+                - 5+ questões
+    
+    - Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
+        - Modelar como será o design do questionário
+        - Criar os botões necessários
+        - Criar perguntas para cada fase, que sejam condizentes com a dificuldade escolhida, utilizando exemplos reais do dia-a-dia.
+        - Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
+        - Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
+        - Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
+        - Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
+        - Programar de modo que, quando a pessoa erre, ela receba a explicação e tenha que responder novamente a pergunta até acertar.
+        - Criar um botão para continuar para a próxima pergunta
+    
+    - Criar um sistema de pontuação
+        - Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
+    
+    - Implementar sistema de avanço entre as fases
+        - Decidir se será baseado na pontuação do Jogador ou em completar as fases anteriores
+    
+    - Criar uma parte de conquistas
+        - Fazer com que, quando a pessoa termine certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão Mastercard)
 
-- Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
->     Criar os elementos visuais que serão usados
->     Criar um botão para cada uma das fases
->     Definir se o tema das fases terá uma sequência lógica ou se não terão ligação ( Se começa criança e vai até o fim da vida)
-- Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
->     Modelar como será o design do questionário
->     Criar os botões necessários
->     Criar perguntas para cada fase, que sejam condizentes com a trilha e dificuldades escolhidas, utilizando exemplos reais do dia-a-dia.
->     Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
->     Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
->     Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
->     Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
->     Criar um botão para continuar para a próxima pergunta
-
-- Criar um sistema de pontuação
->     Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
-- Ligar a pontuação da pessoa em cada fase com passar ou não para a próxima.
-- Criar uma parte de conquistas
->     Fazer com que, quando a pessoa passe uma trilha em certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão mastercard)
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
-*Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
+O jogo é direcionado a pessoas de diferentes faixas etárias que buscam desenvolver ou aprofundar seus conhecimentos em educação financeira. Abrange jovens em fase escolar, adultos em início ou consolidação de carreira e até indivíduos que desejam reorganizar sua vida financeira. O público pode estar localizado em qualquer região do Brasil ou em outros países de língua portuguesa, uma vez que a plataforma está disponível exclusivamente em português.
+
+Em termos de perfil comportamental, o jogo atende usuários que valorizam aprendizado aplicado ao cotidiano. São pessoas interessadas em melhorar sua relação com o planejamento estratégico e consumo consciente. O formato é especialmente atrativo para quem aprecia jogos baseados em quizzes e desafios de conhecimento, priorizando raciocínio em vez de mecânicas de arcade.
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-*Descreva o que o jogador deve cumprir para avançar ou concluir o jogo*
+No jogo Masterclass, o avanço do jogador ocorre por meio de uma progressão estruturada que combina escolha de trilha, conclusão de níveis e desempenho nas situações propostas. Ao iniciar o jogo, o usuário seleciona uma das três trilhas disponíveis (crédito, débito ou pré-pago) que determinam o contexto das situações financeiras apresentadas ao longo da experiência. Essa escolha define o tipo de desafios que serão enfrentados, sempre baseados em exemplos práticos do dia a dia.
+
+Após selecionar a trilha, o jogador inicia obrigatoriamente no nível iniciante. A progressão foi pensada de forma pedagógica, garantindo a construção gradual do conhecimento. Para avançar, é necessário concluir todas as perguntas desse nível e alcançar desempenho suficiente por meio do sistema de pontuação. Somente após finalizar o iniciante é que o nível intermediário é desbloqueado, e, da mesma forma, o nível expert só é liberado após a conclusão do intermediário.
+
+Assim, o jogador avança e conclui o jogo ao completar todos os níveis disponíveis dentro da trilha escolhida (iniciante, intermediário e expert) demonstrando evolução no entendimento dos conceitos financeiros trabalhados. A conclusão representa não apenas o término das fases, mas a consolidação do aprendizado construído ao longo da experiência.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-*simulação, RPG, corrida, estratégia, esportes, ação, aventura etc.*  
+Jogo de trívia narrativo.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-*quanto ao dispositivo: desktop, smartphones, tablets, TV etc.*
-
-*quanto ao sistema: navegadores compatíveis*
+Mobile(Smartphones e Tablets).
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-*1 jogador, 2 jogadores versus, 2 jogadores cooperação, multiplayer etc.*
+1 jogador
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-*Liste e descreva títulos semelhantes e jogos que inspiram e são usados como referência do projeto*
+A construção do Masterclass foi inspirada por diferentes jogos que combinam progressão visual por fases, tomadas de decisão com consequências e simulação de situações reais, elementos fundamentais para a proposta do projeto. Entre as principais referências visuais está o Candy Crush Saga. O jogo utiliza um mapa em formato de trilha com fases representadas por "ilhas" ou pontos sequenciais, criando uma sensação de progresso. Essa estrutura inspira diretamente a ideia de organizar as fases do Masterclass em um “caminho da vida”, no qual cada etapa representa um momento da jornada financeira do jogador. Além disso, a lógica de desbloqueio progressivo e botão individual para cada fase serve como base paA construção do Masterclass foi inspirada por diferentes jogos que combinam progressão por fases, tomada de ra o design de navegação e progressão por dificuldade (iniciante, intermediário e expert).
+
+Outra referência essencial é o BitLife, que trabalha a progressão da vida do personagem por meio de decisões sequenciais. No BitLife, o jogador vivencia diferentes fases da vida (infância, juventude, vida adulta) tomando decisões que impactam indicadores como dinheiro, felicidade e carreira. Essa estrutura inspira o conceito do Masterclass de criar fases que possam seguir uma sequência lógica (por exemplo, da infância à vida adulta financeira) ou apresentar situações independentes, sempre baseadas em escolhas e consequências mensuráveis.
+
+No campo da educação financeira com simulação realista, destaca-se o SPENT. O jogo simula a experiência de viver com um orçamento extremamente limitado, obrigando o jogador a tomar decisões financeiras difíceis em contextos de vulnerabilidade. A cada escolha, o impacto é imediato e pode levar a consequências severas, como perda de moradia ou dificuldades básicas. Essa mecânica de simulação realista inspira o Masterclass a demonstrar, de forma prática, como o uso inadequado do crédito ou a falta de planejamento financeiro pode gerar consequências negativas. A lógica de decisão com impacto direto no saldo do jogador (ganho ou perda de dinheiro simbólico) dialoga fortemente com essa proposta.
+
+Em conjunto, essas referências contribuem para três pilares do Masterclass: (1) progressão visual organizada em mapa de fases, como em Candy Crush; (2) jornada de vida estruturada por decisões sequenciais, como em BitLife; e (3) simulação financeira realista com consequências claras, como em SPENT. A combinação desses elementos permite criar uma experiência que une narrativa, desafio, aprendizado prático e impacto direto das escolhas, alinhada à proposta educativa e interativa do projeto.
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
-
-*Ex. cada partida dura até 15 minutos*
+O jogo todo demora entre 2 e 3 horas, com cada fase durando entre 30m e 45m
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
+O Masterclass utiliza uma abordagem UI-driven (orientada por interface), na qual a experiência é centrada na interação com menus, botões e elementos visuais, sem a necessidade de movimentação 3D ou controle direto de avatares.
 
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+Embora não apresente uma narrativa linear clássica (com início, meio e fim cinematográficos), o jogo utiliza o conceito de cenários contextuais. A progressão do jogador ocorre através das "Ilhas da Vida": representações visuais de fases que agrupam cards de perguntas baseadas em situações reais do cotidiano financeiro. Essa estrutura garante que, embora a jogabilidade seja focada em interface, exista uma sensação de jornada e evolução conforme o jogador navega pelos desafios de complexidade crescente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
+Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais, e entregar feedbacks imediatos sobre acertos e erros.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
@@ -307,9 +381,11 @@ A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cen
 *Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | posicionar o jogo na tela de abertura | iniciar o jogo desde seu início | o jogo deve iniciar da fase 1
-2 | posicionar o personagem em local seguro de inimigos | aguardar o tempo passar até o final da contagem | o personagem deve perder uma vida e reiniciar a fase
-3 | ...
+1 | Posicionar o jogo na tela inicial (inicialScene) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (carregamentoScene)
+2 | Posicionar o jogador na tela de carregamento (carregamentoScene) | Esperar 1,5 segundos | O jogo deve redirecionar para a tela do jogador (jogadorScene)
+3 | Posicionar o jogo na tela do jogador (jogadorScene) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exbido corretamente na caixa de inserção
+4 | Estar na tela do jogador (jogadorScene) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (diffScene)
+5 | Posicionar o jogo na tela das dificuldades (diffScene) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela do jogador (jogadorscene)
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
