@@ -288,23 +288,23 @@ Abaixo estão detalhadas as fases presentes no mapa, que representam os diferent
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e não possui um personagem controlável (avatar), a "movimentação" pelo mundo do jogo ocorre inteiramente por meio da interação com menus, botões e elementos visuais no mapa. 
+Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e não possui um personagem controlável, a "movimentação" pelo mundo do jogo ocorre inteiramente por meio da interação com menus, botões e elementos visuais no mapa. 
 
-A navegação e o desbloqueio das áreas (fases) seguem um fluxo linear e condicional, estruturado da seguinte forma:
+A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, estruturado da seguinte forma:
 
 * **Acesso Inicial e Escolha de Trilha:**
     * A partir do menu inicial, o jogador passa por uma tela de carregamento e insere seu nome.
-    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Crédito, Débito ou Pré-pago) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações (fases) que serão apresentadas.
+    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Crédito, Débito ou Pré-pago) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
 
 * **Progressão e Desbloqueio de Dificuldades (O Mapa):**
     A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
     * **Nível Iniciante:** Desbloqueado por padrão. É o ponto de partida obrigatório para qualquer trilha escolhida.
     * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante e alcançar um desempenho suficiente por meio do sistema de pontuação.
-    * **Nível Expert:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário com a pontuação necessária.
+    * **Nível Díficil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário com a pontuação necessária.
 
 * **Navegação Dentro das Fases (Ilhas):**
     * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da fase Pré-adolescente até a Aposentadoria).
-    * Dentro da fase, a navegação ocorre card a card (pergunta a pergunta). Após responder, o jogador deve usar o botão de "continuar" para ir à próxima questão.
+    * Dentro da fase, a navegação ocorre card a card. Após responder, o jogador deve usar o botão de "continuar" para ir à próxima questão.
     * **Condição de avanço na pergunta:** Se o jogador errar uma questão, ele recebe uma explicação e é obrigado a responder a mesma pergunta novamente até acertar, sendo este um requisito para prosseguir na fase.
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
