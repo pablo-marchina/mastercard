@@ -13,6 +13,9 @@ class InicialScene extends Phaser.Scene {
         this.load.image('lista', 'assets/list.png');
         this.load.image('botao', 'assets/Rectangle 1.png');
         this.load.image('fundo', 'assets/fundo-azul1.png');
+        this.load.audio('sound', 'assets/musica.mp3');
+        this.load.image('volume', 'assets/volume.png');
+        this.load.image('sound-off', 'assets/soundoff.png');
 
     }
 
@@ -66,6 +69,27 @@ class InicialScene extends Phaser.Scene {
         botao.on('pointerout', () => {
             tweenPulso.pause(); // para o pulso
         botao.setScale(1); // volta tamanho original
+        });
+
+        this.bgMusic = this.sound.add('sound', { loop: true });
+        this.bgMusic.play();
+        this.bgMusic.setVolume(0.2);
+
+        this.soundOn = true;
+
+        this.soundButton = this.add.image(150, 70, 'volume').setScale(0.8);
+        this.soundButton.setInteractive();
+
+        this.soundButton.on('pointerdown', () => {
+            if (this.soundOn) {
+                this.bgMusic.pause();
+                this.soundButton.setTexture('sound-off').setScale(0.1);
+                this.soundOn = false;
+            } else {
+                this.bgMusic.resume();
+                this.soundButton.setTexture('volume').setScale(0.2);
+                this.soundOn = true;
+            }
         });
 
     }

@@ -36,10 +36,19 @@ class JogadorScene extends Phaser.Scene {
 
         this.inputNome.type = "text";
         this.inputNome.placeholder = "Digite aqui";
+
+        // posição dentro do jogo 
+        const gameX = 182.5;  // centro horizontal do seu jogo
+        const gameY = 460;    // altura desejada
+
+        // pega posição real do canvas na página
+        const canvasBounds = this.game.canvas.getBoundingClientRect();
+
+
         //Estiliza o campo de entrada
         this.inputNome.style.position = "absolute";
-        this.inputNome.style.top = "510px";
-        this.inputNome.style.left = "580px";
+        this.inputNome.style.left = canvasBounds.left + gameX - 120 + "px";
+        this.inputNome.style.top = canvasBounds.top + gameY + "px";
         this.inputNome.style.width = "240px";
         this.inputNome.style.height = "45px";
         this.inputNome.style.border = "none";
@@ -47,17 +56,15 @@ class JogadorScene extends Phaser.Scene {
         this.inputNome.style.paddingLeft = "15px";
         this.inputNome.style.fontSize = "18px";
         this.inputNome.style.background = "#d9d9d9";
+
+        this.scale.on('resize', () => {
+            const canvasBounds = this.game.canvas.getBoundingClientRect();
+            this.inputNome.style.left = canvasBounds.left + gameX - 120 + "px";
+            this.inputNome.style.top = canvasBounds.top + gameY + "px";
+        });
         // Adiciona o campo de entrada ao corpo do documento
         document.body.appendChild(this.inputNome);  
     } 
 }
-
-
-
-
-
-
-   
-
 
 function update() { }
