@@ -15,6 +15,8 @@ class JogadorScene extends Phaser.Scene {
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 5, 'retangulo').setScale(4);
         this.add.image(50, 55, 'lista').setScale(0.8);
+
+        const titulo = 
         this.add.text(
             this.cameras.main.centerX,
             120,
@@ -27,8 +29,17 @@ class JogadorScene extends Phaser.Scene {
             wordWrap: { width: 320 }
         } 
         )
-        .setOrigin(0.5, 0);
-        
+        .setOrigin(0.5, 0).setAlpha(0);
+
+        this.tweens.add({
+            targets: titulo,
+            alpha: 1,
+            y: 120,
+            duration: 600,
+            delay: 500
+        });
+
+        const meio = 
         this.add.text(
             this.cameras.main.centerX,
             235,
@@ -41,9 +52,18 @@ class JogadorScene extends Phaser.Scene {
             wordWrap: { width: 320 }
         }
         )
-        .setOrigin(0.5, 0);    
+        .setOrigin(0.5, 0).setAlpha(0); 
+
+        this.tweens.add({
+            targets: meio,
+            alpha: 1,
+            y: 235,
+            duration: 600,
+            delay: 1300
+        });
         
-            this.add.text(
+        const final = 
+        this.add.text(
             this.cameras.main.centerX,
             400,
             'Insira seu nome:',
@@ -55,7 +75,15 @@ class JogadorScene extends Phaser.Scene {
             wordWrap: { width: 320 }
         }   
         )
-        .setOrigin(0.5, 0);   
+        .setOrigin(0.5, 0).setAlpha(0); 
+        
+        this.tweens.add({
+            targets: final,
+            alpha: 1,
+            y: 400,
+            duration: 600,
+            delay: 2100
+        });
         
         let botaoImg = this.add.image(0, 0, 'botao').setScale(1.1);
         let botaoTexto = this.add.text(0, 0, 'Continuar', {
@@ -67,21 +95,38 @@ class JogadorScene extends Phaser.Scene {
         let botao = this.add.container(182.5, 565, [botaoImg, botaoTexto]);
         botao.setSize(botaoImg.width, botaoImg.height);
         botao.setInteractive({ useHandCursor: true });
-        
-        botao.on('pointerover', () => {
-            botao.setScale(1.1);
-        });
 
-        botao.on('pointerout', () => {
-            botao.setScale(1);
+        this.events.on('shutdown', () => {
+            if (this.inputNome) {
+                this.inputNome.remove();
+                this.inputNome = null;
+            }
         });
 
         botao.on('pointerdown', () => {
-            if (this.inputNome) {
-                this.inputNome.remove();
-            }
-            this.scene.start('diffScene');
-        });       
+            this.tweens.add({
+                targets: botao,
+                scale: 0.95,
+                duration: 100,
+                yoyo: true,
+                onComplete: () => {
+
+                    // remove o input
+                    if (this.inputNome) {
+                        this.inputNome.remove();
+                        this.inputNome = null;
+                    }
+
+                    // inicia fade
+                    this.cameras.main.fadeOut(700);
+
+                    // quando o fade terminar, troca de cena
+                    this.cameras.main.once('camerafadeoutcomplete', () => {
+                        this.scene.start('diffScene');
+                    });
+                }
+            });
+        });
         
         // Cria o campo de entrada para o nome do jogador
         this.inputNome = document.createElement("input");

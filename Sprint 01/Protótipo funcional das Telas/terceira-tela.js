@@ -20,38 +20,34 @@ class DiffScene extends Phaser.Scene {
     create() {
         // Toda função create é separada para adicionar os canvas, imagens, textos e interações.
         this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 53, 'retangulo');
+        this.add.image(182.5, 5, 'retangulo').setScale(4);
+        this.add.image(140, 505, 'cartao-dificil').setScale(0.3);
+        this.add.image(230, 400, 'cartao-medio').setScale(0.3);
+        this.add.image(140, 295, 'cartao-facil').setScale(0.3);
         
-        
-
-        this.add.image(110, 505, 'cartao-dificil').setScale(0.3);
-        this.add.image(255, 400, 'cartao-medio').setScale(0.3);
-        this.add.image(110, 295, 'cartao-facil').setScale(0.3);
-        
-        this.add.text(215, 280, 'Débito', {
-            fontFamily: 'Arial',
-            fontSize: '28px',
-            color: '#6a6969',
-            resolution: 2
+        this.add.text(110, 275, 'Iniciante', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#000000',
         });
         
-        this.add.text(45, 385, 'Pré-pago', {
-            fontFamily: 'Arial',
-            fontSize: '28px',
-            color: '#a17f5e',
-            resolution: 2
-        });
-        
-        this.add.text(215, 490, 'Crédito', {
-            fontFamily: 'Arial',
-            fontSize: '28px',
+        this.add.text(200, 380, 'Intermediário', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
             color: '#000000',
             resolution: 2
         });
+        
+        this.add.text(110, 485, 'Avançado', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#ffffff',
+            resolution: 2
+        });
 
 
-        this.add.image(310, 430, 'lock').setScale(0.7);
-        this.add.image(165, 535, 'lock-branco').setScale(0.7);
+        this.add.image(290, 430, 'lock').setScale(0.7);
+        this.add.image(200, 535, 'lock-branco').setScale(0.7);
         this.add.image(50, 55, 'lista').setScale(0.8);
         this.add.image(315, 55, 'accout').setScale(0.8);
         // Botão "Voltar", e abrir a tela do jogador ao clicar
