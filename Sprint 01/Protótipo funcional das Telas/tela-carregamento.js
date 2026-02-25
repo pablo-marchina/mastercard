@@ -20,7 +20,7 @@ class CarregamentoScene extends Phaser.Scene {
         this.add.image(182.5, 310, 'masterclass').setScale(0.8);
         this.add.image(300, 530, 'elipse').setScale(0.8);
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
-        this.add.text(182.5, 380, 'Carregando...', { font: '24px arial', fill: '#000' }).setOrigin(0.5);
+        this.add.text(182.5, 380, 'Carregando...', { font: '24px Inclusive Sans', fill: '#000' }).setOrigin(0.5);
         // Redirecionar para a tela de dificuldades após 1.5 segundos
         this.time.delayedCall(1500, () => {
             this.scene.start('jogadorScene');

@@ -15,40 +15,40 @@ class JogadorScene extends Phaser.Scene {
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 53, 'retangulo');
         this.add.image(50, 55, 'lista').setScale(0.8);
-        this.add.text(24, 120, 'O Masterclass é um\njogo de educação\nfincanceira.', { font: '30px Arial', fill: '#000' }).setResolution(2);
-        this.add.text(24, 240, 'Esta pronto(a) para\niniciar uma nova\njornada de\naprendizado?', { font: '28px Arial', fill: '#207E7E' }).setResolution(2);
-        this.add.text(24, 420, 'Insira seu nome:', { font: '27px Arial', fill: '#000' }).setResolution(2);
+        this.add.text(24, 120, 'O Masterclass é um\njogo de educação\nfincanceira.', { font: '30px Inclusive Sans', fill: '#000' }).setResolution(2);
+        this.add.text(24, 240, 'Esta pronto(a) para\niniciar uma nova\njornada de\naprendizado?', { font: '28px Inclusive Sans', fill: '#207E7E' }).setResolution(2);
+        this.add.text(24, 420, 'Insira seu nome:', { font: '27px Inclusive Sans', fill: '#000' }).setResolution(2);
         
         // Adiciona o botão "Continuar" e define a ação de clique
         this.add.image(79, 550, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
 
-            if (this.imputNome) {
-                this.imputNome.remove();
+            if (this.inputNome) {
+                this.inputNome.remove();
             }
             //Redireciona para a tela de dificuldades
             this.scene.start('diffScene');
         });
         
-        this.add.text(79, 547, 'Continuar', { font: '20px Arial', fill: '#000' }).setOrigin(0.5);
+        this.add.text(79, 547, 'Continuar', { font: '20px Inclusive Sans', fill: '#000' }).setOrigin(0.5);
 
         // Cria o campo de entrada para o nome do jogador
-        this.imputNome = document.createElement("input");
+        this.inputNome = document.createElement("input");
 
-        this.imputNome.type = "text";
-        this.imputNome.placeholder = "Digite aqui";
+        this.inputNome.type = "text";
+        this.inputNome.placeholder = "Digite aqui";
         //Estiliza o campo de entrada
-        this.imputNome.style.position = "absolute";
-        this.imputNome.style.top = "510px";
-        this.imputNome.style.left = "580px";
-        this.imputNome.style.width = "240px";
-        this.imputNome.style.height = "45px";
-        this.imputNome.style.border = "none";
-        this.imputNome.style.borderRadius = "8px";
-        this.imputNome.style.paddingLeft = "15px";
-        this.imputNome.style.fontSize = "18px";
-        this.imputNome.style.background = "#d9d9d9";
+        this.inputNome.style.position = "absolute";
+        this.inputNome.style.top = "510px";
+        this.inputNome.style.left = "580px";
+        this.inputNome.style.width = "240px";
+        this.inputNome.style.height = "45px";
+        this.inputNome.style.border = "none";
+        this.inputNome.style.borderRadius = "8px";
+        this.inputNome.style.paddingLeft = "15px";
+        this.inputNome.style.fontSize = "18px";
+        this.inputNome.style.background = "#d9d9d9";
         // Adiciona o campo de entrada ao corpo do documento
-        document.body.appendChild(this.imputNome);  
+        document.body.appendChild(this.inputNome);  
     } 
 }
 
