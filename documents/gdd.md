@@ -157,7 +157,7 @@ Como o setor financeiro está em constante transformação digital, as empresas 
             - talvez perguntas sobre conceitos financeiros
         - Fases:
             - 1 fase: Pré-adolescente
-                - 12 a 14 anos
+                - 14 a 16 anos
                 - Pré-pago
                 - 3 a 5 questões
             - 2 fase: Final adolescência
@@ -279,7 +279,7 @@ Abaixo estão detalhadas as fases presentes no mapa, que representam os diferent
 
 | Fase | Etapa da Vida | Faixa Etária | Tema das Perguntas e Foco Financeiro | Quantidade de Questões |
 | :--- | :--- | :--- | :--- | :--- |
-| **Fase 1** | Pré-adolescente | 12 a 14 anos | **Pré-pago.** | 3 a 5 questões |
+| **Fase 1** | Pré-adolescente | 14 a 16 anos | **Pré-pago.** | 3 a 5 questões |
 | **Fase 2** | Final da adolescência | 16 a 19 anos | **Débito.** A última pergunta aborda o dilema de ter ou não cartão de crédito sem ter renda. | 5 questões |
 | **Fase 3** | Jovem adulto | 20 a 40 anos | **Crédito e Mesclado.** Inicia com noções de dívidas para aprofundamento na fase seguinte. | 6+ questões |
 | **Fase 4** | Final da fase adulta | 40 a 65 anos | **Mesclado.** Foco em endividamento. | 6+ questões |
