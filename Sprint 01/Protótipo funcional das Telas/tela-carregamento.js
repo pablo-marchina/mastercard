@@ -1,6 +1,3 @@
-
-var texto1;
-
 //Define a classe da cena de carregamento
 class CarregamentoScene extends Phaser.Scene {
     constructor() {

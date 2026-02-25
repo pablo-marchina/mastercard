@@ -1,10 +1,3 @@
-//Variáveis globais para os elementos de texto e elipses
-var texto1;
-var texto2;
-var texto3;
-var elipseTopo;
-var elipseBaixo;
-
 class DiffScene extends Phaser.Scene {
     constructor() {
         super({ key: 'diffScene' });

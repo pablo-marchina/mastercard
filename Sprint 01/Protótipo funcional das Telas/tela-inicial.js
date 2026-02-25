@@ -1,5 +1,3 @@
-var texto1;
-
 class InicialScene extends Phaser.Scene {
     constructor() {
         super({ key: 'inicialScene' });
