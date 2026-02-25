@@ -269,25 +269,43 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-O Masterclass é um jogo orientado por interface (UI-driven), o que significa que não possui um mundo 3D explorável livremente. Em vez disso, o ambiente principal do jogo é o Mapa da Vida, uma interface de navegação em formato de trilha, fortemente inspirada na progressão visual de jogos como Candy Crush.
+O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A experiência é centrada na interação com menus, botões e elementos visuais, sem a necessidade de movimentação 3D ou controle direto de avatares.
 
-O mapa é composto pelas "Ilhas da Vida", arquipélagos conectados por um caminho pontilhado. Cada ilha ou grupo de ilhas possui um design temático que reflete visualmente a faixa etária e o momento financeiro daquela fase. O jogador avança linearmente por este mapa à medida que responde aos questionários e toma decisões financeiras
+O ambiente principal do jogo é um mapa em formato de trilha, inspirado na progressão visual de *Candy Crush*. As fases são representadas por "Ilhas da Vida" ou pontos sequenciais interconectados. Estas ilhas possuem designs diferentes e condizentes com a temática de "caminho da vida", agrupando cards de perguntas baseadas em situações reais do cotidiano financeiro.
 
-*VOU COLOCAR A TELA DAS ILHAS 
+*VOU COLOCAR A IMAGEM DAS ILHAS
 
-Abaixo, detalhamos as áreas (fases) que compõem o Mapa da Vida, organizadas cronologicamente de acordo com o enredo de desenvolvimento pessoal e financeiro do jogador:
+Abaixo estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
 
-| Fase | Etapa da Vida | Faixa Etária | Ambiente Visual da Ilha (Sugestão) | Foco Financeiro Principal |
+| Fase | Etapa da Vida | Faixa Etária | Tema das Perguntas e Foco Financeiro | Quantidade de Questões |
 | :--- | :--- | :--- | :--- | :--- |
-| **Fase 1** | Pré-adolescente | 12 a 14 anos | Cenário escolar, parque de diversões ou quarto jovem. Tons vibrantes e enérgicos. | **Pré-pago.** Conceitos iniciais de mesada e gastos pequenos. (3 a 5 questões) |
-| **Fase 2** | Final da adolescência | 16 a 19 anos | Ambiente de cursinho, universidade ou primeiro emprego (lojas/cafés). | **Débito.** Controle de saldo, primeiros gastos independentes e reflexão sobre cartão de crédito sem renda. (5 questões) |
-| **Fase 3** | Jovem adulto | 20 a 40 anos | Cenário urbano, escritório de trabalho, apartamentos modernos ou compra do primeiro carro. | **Crédito e Mesclado.** Noções de dívidas, parcelamentos e planejamento de médio prazo. (6+ questões) |
-| **Fase 4** | Final da fase adulta | 40 a 65 anos | Casa familiar estruturada, cenário de viagens ou negócios próprios. | **Mesclado.** Gestão de orçamento familiar, prevenção de endividamento e investimentos. (6+ questões) |
-| **Fase 5** | Pré-aposentadoria e Aposentadoria | 65+ anos | Cenário tranquilo, como uma casa no campo, praia ou locais de lazer e descanso. | **Mesclado.** Foco forte em projeto de vida, colheita de investimentos e estabilidade. (5+ questões) |
+| **Fase 1** | Pré-adolescente | 12 a 14 anos | **Pré-pago.** | 3 a 5 questões |
+| **Fase 2** | Final da adolescência | 16 a 19 anos | **Débito.** A última pergunta aborda o dilema de ter ou não cartão de crédito sem ter renda. | 5 questões |
+| **Fase 3** | Jovem adulto | 20 a 40 anos | **Crédito e Mesclado.** Inicia com noções de dívidas para aprofundamento na fase seguinte. | 6+ questões |
+| **Fase 4** | Final da fase adulta | 40 a 65 anos | **Mesclado.** Foco em endividamento. | 6+ questões |
+| **Fase 5** | Pré-aposentadoria e aposentadoria | 65+ anos | **Mesclado.** Foco forte em endividamento e projeto de vida. | 5+ questões |
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e não possui um personagem controlável, a "movimentação" pelo mundo do jogo ocorre inteiramente por meio da interação com menus, botões e elementos visuais no mapa. 
+
+A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, estruturado da seguinte forma:
+
+* **Acesso Inicial e Escolha de Trilha:**
+    * A partir do menu inicial, o jogador passa por uma tela de carregamento e insere seu nome.
+    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Crédito, Débito ou Pré-pago) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
+
+* **Progressão e Desbloqueio de Dificuldades (O Mapa):**
+    A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
+    * **Nível Iniciante:** Desbloqueado por padrão. É o ponto de partida obrigatório para qualquer trilha escolhida.
+    * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante e alcançar um desempenho suficiente por meio do sistema de pontuação.
+    * **Nível Díficil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário com a pontuação necessária.
+
+* **Navegação Dentro das Fases (Ilhas):**
+    * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da fase Pré-adolescente até a Aposentadoria).
+    * Dentro da fase, a navegação ocorre card a card. Após responder, o jogador deve usar o botão de "continuar" para ir à próxima questão.
+    * **Condição de avanço na pergunta:** Se o jogador errar uma questão, ele recebe uma explicação e é obrigado a responder a mesma pergunta novamente até acertar, sendo este um requisito para prosseguir na fase.
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
