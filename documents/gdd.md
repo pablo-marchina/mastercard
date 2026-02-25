@@ -60,6 +60,7 @@ A entrada nesse mercado exige investimentos massivos em infraestrutura tecnológ
 
 Em 2025, o valor da marca da Mastercard ultrapassou $22.495 bilhões segundo a Brand Finance (Janeiro, 2026). Esse tipo de reconhecimento é construído por décadas, portanto em um mercado já consolidado com gigantes como o Mastercard, Visa e Elo, novos entrantes se tornam menos prováveis de suceder. 
 
+
 **1.1.1.1.2. Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
 
 A ameaça de substitutos é moderada a alta, impulsionada principalmente pela evolução tecnológica no setor financeiro. Sistemas de pagamentos instantâneos (RTP), como o Pix no Brasil e o UPI na Índia, permitem transferências diretas e, muitas vezes, com custo reduzido, contornando completamente as redes tradicionais de cartões. 
@@ -92,7 +93,12 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-*Posicione aqui a análise SWOT relacionada ao parceiro de projeto. Utilize a análise SWOT para fazer uma análise ambiental do parceiro no âmbito estratégico. Leve em consideração o contexto da indústria, concorrência e as características do ambiente interno (forças e fraquezas) e externo (oportunidades e ameaças) do parceiro.*
+\# | titulo | ocorrência | autoria
+--- | --- | --- | ---
+1 | tema de abertura | tela de início | própria
+2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
+3 | ... 
+
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
@@ -263,7 +269,21 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+O Masterclass é um jogo orientado por interface (UI-driven), o que significa que não possui um mundo 3D explorável livremente. Em vez disso, o ambiente principal do jogo é o Mapa da Vida, uma interface de navegação em formato de trilha, fortemente inspirada na progressão visual de jogos como Candy Crush.
+
+O mapa é composto pelas "Ilhas da Vida", arquipélagos conectados por um caminho pontilhado. Cada ilha ou grupo de ilhas possui um design temático que reflete visualmente a faixa etária e o momento financeiro daquela fase. O jogador avança linearmente por este mapa à medida que responde aos questionários e toma decisões financeiras
+
+*VOU COLOCAR A TELA DAS ILHAS 
+
+Abaixo, detalhamos as áreas (fases) que compõem o Mapa da Vida, organizadas cronologicamente de acordo com o enredo de desenvolvimento pessoal e financeiro do jogador:
+
+| Fase | Etapa da Vida | Faixa Etária | Ambiente Visual da Ilha (Sugestão) | Foco Financeiro Principal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Fase 1** | Pré-adolescente | 12 a 14 anos | Cenário escolar, parque de diversões ou quarto jovem. Tons vibrantes e enérgicos. | **Pré-pago.** Conceitos iniciais de mesada e gastos pequenos. (3 a 5 questões) |
+| **Fase 2** | Final da adolescência | 16 a 19 anos | Ambiente de cursinho, universidade ou primeiro emprego (lojas/cafés). | **Débito.** Controle de saldo, primeiros gastos independentes e reflexão sobre cartão de crédito sem renda. (5 questões) |
+| **Fase 3** | Jovem adulto | 20 a 40 anos | Cenário urbano, escritório de trabalho, apartamentos modernos ou compra do primeiro carro. | **Crédito e Mesclado.** Noções de dívidas, parcelamentos e planejamento de médio prazo. (6+ questões) |
+| **Fase 4** | Final da fase adulta | 40 a 65 anos | Casa familiar estruturada, cenário de viagens ou negócios próprios. | **Mesclado.** Gestão de orçamento familiar, prevenção de endividamento e investimentos. (6+ questões) |
+| **Fase 5** | Pré-aposentadoria e Aposentadoria | 65+ anos | Cenário tranquilo, como uma casa no campo, praia ou locais de lazer e descanso. | **Mesclado.** Foco forte em projeto de vida, colheita de investimentos e estabilidade. (5+ questões) |
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
