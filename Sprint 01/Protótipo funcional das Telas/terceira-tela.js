@@ -1,4 +1,3 @@
-
 //Variáveis globais para os elementos de texto e elipses
 var texto1;
 var texto2;
