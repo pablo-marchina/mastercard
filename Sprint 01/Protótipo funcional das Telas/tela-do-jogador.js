@@ -55,30 +55,33 @@ class JogadorScene extends Phaser.Scene {
             wordWrap: { width: 320 }
         }   
         )
-        .setOrigin(0.5, 0);     
+        .setOrigin(0.5, 0);   
         
-        // Adiciona o botão "Continuar" e define a ação de clique
-        this.add.image(182.5, 565, 'botao').setScale(1.1).setInteractive().on('pointerdown', () => {
+        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.1);
+        let botaoTexto = this.add.text(0, 0, 'Continuar', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '18px',
+            color: '#ffffff'
+        }).setOrigin(0.5);
 
+        let botao = this.add.container(182.5, 565, [botaoImg, botaoTexto]);
+        botao.setSize(botaoImg.width, botaoImg.height);
+        botao.setInteractive({ useHandCursor: true });
+        
+        botao.on('pointerover', () => {
+            botao.setScale(1.1);
+        });
+
+        botao.on('pointerout', () => {
+            botao.setScale(1);
+        });
+
+        botao.on('pointerdown', () => {
             if (this.inputNome) {
                 this.inputNome.remove();
             }
-            //Redireciona para a tela de dificuldades
             this.scene.start('diffScene');
-        });
-        
-        this.add.text(
-            this.cameras.main.centerX,
-            552,
-            'Continuar',
-            {               
-            fontFamily: 'Inclusive Sans',
-            fontSize: '18px',
-            color: '#ffffff',
-            align: 'center',
-        }   
-        )
-        .setOrigin(0.5, 0);        
+        });       
         
         // Cria o campo de entrada para o nome do jogador
         this.inputNome = document.createElement("input");
