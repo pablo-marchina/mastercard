@@ -41,5 +41,32 @@ class InicialScene extends Phaser.Scene {
         // Ativa interação no container
         botao.setSize(botaoImg.width, botaoImg.height);
         botao.setInteractive({ useHandCursor: true });
+
+        botao.on('pointerdown', () => {
+            this.scene.start('carregamentoScene');
+        });
+
+        let tweenPulso = this.tweens.add({
+            targets: botao,
+            scale: 1.4,          // tamanho máximo do pulso
+            duration: 800,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
+
+        tweenPulso.pause();
+
+        // quando o mouse passa em cima
+        botao.on('pointerover', () => {
+            tweenPulso.resume(); // começa a pulsar
+        });
+
+        // quando sai o mouse de cima
+        botao.on('pointerout', () => {
+            tweenPulso.pause(); // para o pulso
+        botao.setScale(1); // volta tamanho original
+        });
+
     }
 }
