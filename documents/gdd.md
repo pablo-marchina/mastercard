@@ -323,14 +323,13 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
-
-*Exemplo de tabela*
 \# | titulo | ocorrência | autoria
 --- | --- | --- | ---
 1 | tema de abertura | tela de início | própria
 2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+3 | audio background | Plano de fundo do jogo | WormwoodMusic
+4 | audio erro | erro 05 | Universfield 
+5 | audio acerto | correct | chrisiex1
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
