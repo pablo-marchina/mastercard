@@ -20,8 +20,32 @@ class InicialScene extends Phaser.Scene {
 
         this.add.image(182.5, 300, 'fundo').setScale(1);
         this.add.image(182.5, 300, 'branco').setScale(3);
-        this.add.image(300, 530, 'elipse').setScale(0.8);
-        this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
+
+        this.elipseBaixo = this.add.image(275, 500, 'elipse').setScale(0.7);
+
+        this.tweens.add({
+            targets: this.elipseBaixo,
+            y: this.elipseBaixo.y + 10,
+            scaleX: 1.03,
+            scaleY: 1.03,
+            duration: 1500,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
+
+        this.elipseTopo = this.add.image(30, 70, 'elipse').setScale(0.7).setFlip(1, 1);
+
+        this.tweens.add({
+            targets: this.elipseTopo,
+            y: this.elipseTopo.y + 20,
+            scaleX: 1.03,
+            scaleY: 1.03,
+            duration: 1500,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
 
         const { width, height } = this.scale;
 
@@ -97,7 +121,6 @@ class InicialScene extends Phaser.Scene {
         this.bgMusic.setVolume(0.2);
 
         this.soundOn = true;
-        this.bgMusic.resume();
 
         this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
         this.soundButton.setInteractive();
