@@ -8,12 +8,11 @@ class InicialScene extends Phaser.Scene {
         this.load.image('masterclass', 'assets/masterclass.png');
         this.load.image('elipse', 'assets/Ellipse 4.png');
         this.load.image('branco', 'assets/branco-2.jpg');
-        this.load.image('lista', 'assets/list.png');
         this.load.image('botao', 'assets/Rectangle 1.png');
         this.load.image('fundo', 'assets/fundo-azul1.png');
-        this.load.audio('sound', 'assets/musica.mp3');
+        this.load.audio('sound', 'assets/sound.mp3');
         this.load.image('volume', 'assets/volume.png');
-        this.load.image('sound-off', 'assets/soundoff.png');
+        this.load.image('sound-off', 'assets/sound-off.png');
 
     }
 
@@ -25,19 +24,18 @@ class InicialScene extends Phaser.Scene {
         this.add.image(182.5, 310, 'masterclass').setScale(0.8);
         this.add.image(300, 530, 'elipse').setScale(0.8);
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
-        this.add.image(50, 55, 'lista').setScale(0.8);
 
         // cria imagem do botão
-        let botaoImg = this.add.image(0, 0, 'botao').setScale(0.8);
+        let botaoImg = this.add.image(0, 0, 'botao').setScale(1);
 
         // cria texto
         let botaoTexto = this.add.text(0, -3, 'Jogar', {
-            font: '24px Inclusive Sans',
-            fill: '#000000'
+            font: '27px Poppins',
+            fill: '#ffffff'
         }).setOrigin(0.5);
 
         // Cria um container centralizado
-        let botao = this.add.container(182.5, 480, [botaoImg, botaoTexto]);
+        let botao = this.add.container(182.5, 420, [botaoImg, botaoTexto]);
 
         // Ativa interação no container
         botao.setSize(botaoImg.width, botaoImg.height);
@@ -45,11 +43,12 @@ class InicialScene extends Phaser.Scene {
 
         botao.on('pointerdown', () => {
             this.scene.start('carregamentoScene');
+            this.bgMusic.pause();
         });
 
         let tweenPulso = this.tweens.add({
             targets: botao,
-            scale: 1.4,          // tamanho máximo do pulso
+            scale: 1.3,          // tamanho máximo do pulso
             duration: 800,
             yoyo: true,
             repeat: -1,
@@ -75,17 +74,17 @@ class InicialScene extends Phaser.Scene {
 
         this.soundOn = true;
 
-        this.soundButton = this.add.image(150, 70, 'volume').setScale(0.8);
+        this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
         this.soundButton.setInteractive();
 
         this.soundButton.on('pointerdown', () => {
             if (this.soundOn) {
                 this.bgMusic.pause();
-                this.soundButton.setTexture('sound-off').setScale(0.1);
+                this.soundButton.setTexture('sound-off').setScale(0.04);
                 this.soundOn = false;
             } else {
                 this.bgMusic.resume();
-                this.soundButton.setTexture('volume').setScale(0.2);
+                this.soundButton.setTexture('volume').setScale(0.04);
                 this.soundOn = true;
             }
         });

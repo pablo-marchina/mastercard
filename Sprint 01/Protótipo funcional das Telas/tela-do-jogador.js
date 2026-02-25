@@ -18,12 +18,12 @@ class JogadorScene extends Phaser.Scene {
         this.add.text(
             this.cameras.main.centerX,
             120,
-            'O Masterclass é um jogo de educação financeira.\nEsta pronto(a) para\niniciar uma nova\njornada de\naprendizado?\nInsira seu nome:',
+            'O Masterclass é um jogo de educação financeira.\n\nEsta pronto(a) para\niniciar uma nova\njornada de\naprendizado?\n\nInsira seu nome:',
             {               
-            font: '30px Inclusive Sans',
+            font: '30px Georgina',
             fill: '#000',
             align: 'center',
-            wordWrap: { width: 300 }
+            wordWrap: { width: 400 }
         }   
         )
         .setOrigin(0.5, 0);        
@@ -46,7 +46,6 @@ class JogadorScene extends Phaser.Scene {
             font: '24px Inclusive Sans',
             fill: '#000',
             align: 'center',
-            wordWrap: { width: 300 }
         }   
         )
         .setOrigin(0.5, 0);        

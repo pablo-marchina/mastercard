@@ -23,5 +23,14 @@ class CarregamentoScene extends Phaser.Scene {
             this.scene.start('jogadorScene');
         });
 
+        let barraBg = this.add.rectangle(182.5, 420, 250, 20, 0xcccccc);
+        let barra = this.add.rectangle(60, 420, 0, 20, 0x207E7E).setOrigin(0, 0.5);
+
+        this.tweens.add({
+            targets: barra,
+            width: 250,
+            duration: 1500,
+            ease: 'Linear'
+        });
     }
 }
