@@ -18,18 +18,47 @@ class JogadorScene extends Phaser.Scene {
         this.add.text(
             this.cameras.main.centerX,
             120,
-            'O Masterclass é um jogo de educação financeira.\n\nEsta pronto(a) para\niniciar uma nova\njornada de\naprendizado?\n\nInsira seu nome:',
+            'O Masterclass é um jogo de educação financeira.',
             {               
-            font: '30px Georgina',
-            fill: '#000',
+            fontFamily: 'Inclusive Sans',
+            fontSize: '27px',
+            color: '#000000',
             align: 'center',
-            wordWrap: { width: 400 }
+            wordWrap: { width: 320 }
+        } 
+        )
+        .setOrigin(0.5, 0);
+        
+        this.add.text(
+            this.cameras.main.centerX,
+            235,
+            'Esta pronto(a) para iniciar uma nova jornada de aprendizado?',
+            {               
+            fontFamily: 'Inclusive Sans',
+            fontSize: '27px',
+            color: 'rgba(32, 126, 126, 1)',
+            align: 'center',
+            wordWrap: { width: 320 }
+        }
+        )
+        .setOrigin(0.5, 0);    
+        
+            this.add.text(
+            this.cameras.main.centerX,
+            400,
+            'Insira seu nome:',
+            {               
+            fontFamily: 'Inclusive Sans',
+            fontSize: '27px',
+            color: '#000000e7',
+            align: 'center',
+            wordWrap: { width: 320 }
         }   
         )
-        .setOrigin(0.5, 0);        
+        .setOrigin(0.5, 0);     
         
         // Adiciona o botão "Continuar" e define a ação de clique
-        this.add.image(182.5, 565, 'botao').setScale(0.9).setInteractive().on('pointerdown', () => {
+        this.add.image(182.5, 565, 'botao').setScale(1.1).setInteractive().on('pointerdown', () => {
 
             if (this.inputNome) {
                 this.inputNome.remove();
@@ -40,11 +69,12 @@ class JogadorScene extends Phaser.Scene {
         
         this.add.text(
             this.cameras.main.centerX,
-            550,
+            552,
             'Continuar',
             {               
-            font: '24px Inclusive Sans',
-            fill: '#000',
+            fontFamily: 'Inclusive Sans',
+            fontSize: '18px',
+            color: '#ffffff',
             align: 'center',
         }   
         )
@@ -58,7 +88,7 @@ class JogadorScene extends Phaser.Scene {
 
         // posição dentro do jogo 
         const gameX = 182.5;  // centro horizontal do seu jogo
-        const gameY = 460;    // altura desejada
+        const gameY = 450;    // altura desejada
 
         // pega posição real do canvas na página
         const canvasBounds = this.game.canvas.getBoundingClientRect();

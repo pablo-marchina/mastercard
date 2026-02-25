@@ -26,12 +26,13 @@ class InicialScene extends Phaser.Scene {
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
 
         // cria imagem do botão
-        let botaoImg = this.add.image(0, 0, 'botao').setScale(1);
+        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
 
         // cria texto
         let botaoTexto = this.add.text(0, -3, 'Jogar', {
-            font: '27px Poppins',
-            fill: '#ffffff'
+            fontFamily: 'Inclusive Sans',
+            fontSize: '24px',
+            color: '#ffffff',
         }).setOrigin(0.5);
 
         // Cria um container centralizado
@@ -48,7 +49,7 @@ class InicialScene extends Phaser.Scene {
 
         let tweenPulso = this.tweens.add({
             targets: botao,
-            scale: 1.3,          // tamanho máximo do pulso
+            scale: 1.2,          // tamanho máximo do pulso
             duration: 800,
             yoyo: true,
             repeat: -1,
