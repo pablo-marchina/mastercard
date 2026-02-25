@@ -269,7 +269,7 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-O Masterclass é um jogo orientado por interface (UI-driven), o que significa que não possui um mundo 3D explorável livremente. Em vez disso, o ambiente principal do jogo é o Mapa da Vida, uma interface de navegação em formato de trilha, fortemente inspirada na progressão visual de jogos como Candy Crush.
+O Masterclass é um jogo orientado por interface (UI-driven), o que significa que não possui um mundo 3D explorável livremente. Em vez disso, o ambiente principal do jogo é o "Mapa da Vida", uma interface de navegação em formato de trilha, fortemente inspirada na progressão visual de jogos como Candy Crush.
 
 O mapa é composto pelas "Ilhas da Vida", arquipélagos conectados por um caminho pontilhado. Cada ilha ou grupo de ilhas possui um design temático que reflete visualmente a faixa etária e o momento financeiro daquela fase. O jogador avança linearmente por este mapa à medida que responde aos questionários e toma decisões financeiras
 
@@ -279,11 +279,15 @@ Abaixo, detalhamos as áreas (fases) que compõem o Mapa da Vida, organizadas cr
 
 | Fase | Etapa da Vida | Faixa Etária | Ambiente Visual da Ilha (Sugestão) | Foco Financeiro Principal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Fase 1** | Pré-adolescente | 12 a 14 anos | Cenário escolar, parque de diversões ou quarto jovem. Tons vibrantes e enérgicos. | **Pré-pago.** Conceitos iniciais de mesada e gastos pequenos. (3 a 5 questões) |
-| **Fase 2** | Final da adolescência | 16 a 19 anos | Ambiente de cursinho, universidade ou primeiro emprego (lojas/cafés). | **Débito.** Controle de saldo, primeiros gastos independentes e reflexão sobre cartão de crédito sem renda. (5 questões) |
+| **Fase 1** | Pré-adolescente | 12 a 14 anos | Cenário escolar, parque de diversões ou quarto jovem. | **Pré-pago.** Conceitos iniciais de mesada e gastos pequenos. (3 a 5 questões) |
+| **Fase 2** | Final da adolescência | 16 a 19 anos | Ambiente de cursinho, universidade ou primeiro emprego. | **Débito.** Controle de saldo, primeiros gastos independentes e reflexão sobre cartão de crédito sem renda. (5 questões) |
 | **Fase 3** | Jovem adulto | 20 a 40 anos | Cenário urbano, escritório de trabalho, apartamentos modernos ou compra do primeiro carro. | **Crédito e Mesclado.** Noções de dívidas, parcelamentos e planejamento de médio prazo. (6+ questões) |
 | **Fase 4** | Final da fase adulta | 40 a 65 anos | Casa familiar estruturada, cenário de viagens ou negócios próprios. | **Mesclado.** Gestão de orçamento familiar, prevenção de endividamento e investimentos. (6+ questões) |
 | **Fase 5** | Pré-aposentadoria e Aposentadoria | 65+ anos | Cenário tranquilo, como uma casa no campo, praia ou locais de lazer e descanso. | **Mesclado.** Foco forte em projeto de vida, colheita de investimentos e estabilidade. (5+ questões) |
+
+Ambiente de Gameplay (Tela de Quiz):
+Quando o jogador clica em um ponto no Mapa da Vida, ele é levado para a "Tela de Situação". O ambiente de fundo desta tela fica levemente desfocado (trazendo elementos da ilha atual), com o foco central em um "Card de Situação" que apresenta o dilema financeiro. O robô Wink (NPC) flutua em um dos cantos da tela, pronto para interagir e fornecer dicas quando solicitado.
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
