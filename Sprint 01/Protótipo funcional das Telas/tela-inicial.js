@@ -17,13 +17,6 @@ class InicialScene extends Phaser.Scene {
     }
 
     create() {
-        // Botão "Jogar", e abrir a tela de carregamento ao clicar
-        let botao = this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive()
-            .setInteractive()
-
-        .on('pointerdown', () => {
-            this.scene.start('carregamentoScene');// Redireciona para a tela de carregamento
-        });
 
         this.add.image(182.5, 300, 'fundo').setScale(1);
         this.add.image(182.5, 300, 'branco').setScale(3);
@@ -32,13 +25,47 @@ class InicialScene extends Phaser.Scene {
         this.add.image(300, 530, 'elipse').setScale(0.8);
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
         this.add.image(50, 55, 'lista').setScale(0.8);
-        // Botão "Jogar", e abrir a tela de carregamento ao clicar
-        this.add.image(182.5, 480, 'botao').setScale(0.8).setInteractive().on('pointerdown', () => {
-        this.scene.start('carregamentoScene');
+
+        // cria imagem do botão
+        let botaoImg = this.add.image(0, 0, 'botao').setScale(0.8);
+
+        // cria texto
+        let botaoTexto = this.add.text(0, -3, 'Jogar', {
+            font: '24px Inclusive Sans',
+            fill: '#000000'
+        }).setOrigin(0.5);
+
+        // Cria um container centralizado
+        let botao = this.add.container(182.5, 480, [botaoImg, botaoTexto]);
+
+        // Ativa interação no container
+        botao.setSize(botaoImg.width, botaoImg.height);
+        botao.setInteractive({ useHandCursor: true });
+
+        botao.on('pointerdown', () => {
+            this.scene.start('carregamentoScene');
         });
-        this.add.text(182.5, 477, 'Jogar', { font: '24px Arial', fill: '#000' }).setOrigin(0.5);
-    
-    
+
+        let tweenPulso = this.tweens.add({
+            targets: botao,
+            scale: 1.4,          // tamanho máximo do pulso
+            duration: 800,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
+
+        tweenPulso.pause();
+
+        // quando o mouse passa em cima
+        botao.on('pointerover', () => {
+            tweenPulso.resume(); // começa a pulsar
+        });
+
+        // quando sai o mouse de cima
+        botao.on('pointerout', () => {
+            tweenPulso.pause(); // para o pulso
+        botao.setScale(1); // volta tamanho original
+        });
     }
 }
-
