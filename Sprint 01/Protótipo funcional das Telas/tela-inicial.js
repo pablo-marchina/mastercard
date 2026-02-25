@@ -36,7 +36,7 @@ class InicialScene extends Phaser.Scene {
             y: logo.y - 50,
             alpha: 1,
             duration: 2000,
-            ease: 'Power2'
+            ease: 'Power1'
         });
 
         // Logo começa mais embaixo e invisível
@@ -50,7 +50,7 @@ class InicialScene extends Phaser.Scene {
             y: logo.y - 50,
             alpha: 1,
             duration: 2000,
-            ease: 'Power2'
+            ease: 'Power1'
         });
 
         // cria imagem do botão
@@ -64,37 +64,32 @@ class InicialScene extends Phaser.Scene {
         }).setOrigin(0.5);
 
         // Cria um container centralizado
-        let botao = this.add.container(182.5, 420, [botaoImg, botaoTexto]);
+        let botao = this.add.container(width / 2, height / 2 + 100, [botaoImg, botaoTexto]);
 
         // Ativa interação no container
         botao.setSize(botaoImg.width, botaoImg.height);
         botao.setInteractive({ useHandCursor: true });
 
-        botao.on('pointerdown', () => {
-            this.scene.start('carregamentoScene');
-            this.bgMusic.pause();
-        });
-
-        let tweenPulso = this.tweens.add({
+        this.tweens.add({
             targets: botao,
-            scale: 1.2,          // tamanho máximo do pulso
+            scale: 1.05,
             duration: 800,
             yoyo: true,
             repeat: -1,
             ease: 'Sine.easeInOut'
         });
 
-        tweenPulso.pause();
+        botao.on('pointerdown', () => {
 
-        // quando o mouse passa em cima
-        botao.on('pointerover', () => {
-            tweenPulso.resume(); // começa a pulsar
-        });
-
-        // quando sai o mouse de cima
-        botao.on('pointerout', () => {
-            tweenPulso.pause(); // para o pulso
-        botao.setScale(1); // volta tamanho original
+            this.tweens.add({
+                targets: botao,
+                scale: 0.9,
+                duration: 100,
+                yoyo: true,
+                onComplete: () => {
+                    this.scene.start('carregamentoScene');
+                 }
+            });
         });
 
         this.bgMusic = this.sound.add('sound', { loop: true });
@@ -102,6 +97,7 @@ class InicialScene extends Phaser.Scene {
         this.bgMusic.setVolume(0.2);
 
         this.soundOn = true;
+        this.bgMusic.resume();
 
         this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
         this.soundButton.setInteractive();
