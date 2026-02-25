@@ -14,18 +14,20 @@ window.onload = function () {
     scene: []
 };
 
-const game = new Phaser.Game(config);
+ document.fonts.load("16px 'Inclusive Sans'").then(() => {
 
-// Adiciona as cenas ao jogo
-game.scene.add('inicialScene', InicialScene);   
-game.scene.add('carregamentoScene', CarregamentoScene);
-game.scene.add('jogadorScene', JogadorScene);
-game.scene.add('diffScene', DiffScene);
+        const game = new Phaser.Game(config);
 
-//Definindo que o jogo deve iniciar pela 'inicialScene'
-game.scene.start('inicialScene');
+        // Adiciona as cenas ao jogo
+        game.scene.add('inicialScene', InicialScene);   
+        game.scene.add('carregamentoScene', CarregamentoScene);
+        game.scene.add('jogadorScene', JogadorScene);
+        game.scene.add('diffScene', DiffScene);
 
-}
+        // Inicia pela inicialScene
+        game.scene.start('inicialScene');
+    });
+};
 
 
 

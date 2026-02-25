@@ -20,10 +20,38 @@ class InicialScene extends Phaser.Scene {
 
         this.add.image(182.5, 300, 'fundo').setScale(1);
         this.add.image(182.5, 300, 'branco').setScale(3);
-        this.add.image(182.5, 220, 'logo').setScale(0.8);
-        this.add.image(182.5, 310, 'masterclass').setScale(0.8);
         this.add.image(300, 530, 'elipse').setScale(0.8);
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
+
+        const { width, height } = this.scale;
+
+        // Logo começa mais embaixo e invisível
+        const logo = this.add.image(width / 2, height / 2 - 100, 'logo');
+        logo.setAlpha(0);
+        logo.y += 50;
+
+        // Tween de entrada
+        this.tweens.add({
+            targets: logo,
+            y: logo.y - 50,
+            alpha: 1,
+            duration: 2000,
+            ease: 'Power2'
+        });
+
+        // Logo começa mais embaixo e invisível
+        const masterclass = this.add.image(width / 2, height / 2 + 100, 'masterclass').setScale(0.8);
+        logo.setAlpha(0);
+        logo.y += 110;
+
+        // Tween de entrada
+        this.tweens.add({
+            targets: masterclass,
+            y: logo.y - 50,
+            alpha: 1,
+            duration: 2000,
+            ease: 'Power2'
+        });
 
         // cria imagem do botão
         let botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
