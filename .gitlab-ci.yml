@@ -1,7 +1,7 @@
 pages:
   stage: deploy
   script:
-    - echo "public/..."
+    - echo "public/index.html"
   artifacts:
     paths:
       - public
