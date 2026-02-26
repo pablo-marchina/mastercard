@@ -121,7 +121,16 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-*Posicione aqui a Missão, Visão e Valores do seu projeto.*
+**Missão:** Democratizar o acesso à educação financeira por meio de uma plataforma gamificada que ensina, na prática, como usar cartões de crédito, débito e pré-pago e constrói costumes financeiros sustentáveis.
+
+**Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
+
+**Valores:** 
+- Educação como motor de mudança social
+- Inclusão financeira
+- Confiança e segurança
+- Conhecimento aplicado
+- Ensino acessível
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
