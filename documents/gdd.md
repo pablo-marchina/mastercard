@@ -310,8 +310,8 @@ Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e n
 A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, estruturado da seguinte forma:
 
 * **Acesso Inicial e Escolha de Trilha:**
-    * A partir do menu inicial, o jogador passa por uma tela de carregamento e insere seu nome.
-    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Crédito, Débito ou Pré-pago) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
+    * A partir do menu inicial, o jogador aperta "jogar", passa por uma tela de carregamento e insere seu nome.
+    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Iniciante, Intermediário ou Avançado) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
 
 * **Progressão e Desbloqueio de Dificuldades (O Mapa):**
     A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
