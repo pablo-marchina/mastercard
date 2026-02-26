@@ -118,15 +118,5 @@ class InicialScene extends Phaser.Scene {
         this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
         this.soundButton.setInteractive();
 
-        this.soundButton.on('pointerdown', () => {
-            if (this.soundOn) {
-                this.soundButton.setTexture('sound-off').setScale(0.04);
-                this.soundOn = false;
-            } else {
-                this.soundButton.setTexture('volume').setScale(0.04);
-                this.soundOn = true;
-            }
-        });
-
     }
 }
