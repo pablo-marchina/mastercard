@@ -47,7 +47,7 @@ class JogadorScene extends Phaser.Scene {
             {               
             fontFamily: 'Inclusive Sans',
             fontSize: '27px',
-            color: '#0400FF',
+            color: '#0400ff',
             align: 'center',
             wordWrap: { width: 320 }
         }
@@ -110,6 +110,12 @@ class JogadorScene extends Phaser.Scene {
                 duration: 100,
                 yoyo: true,
                 onComplete: () => {
+
+                    const nomeJogador = this.inputNome.value.trim();
+
+                    if (nomeJogador !== "") {
+                        this.registry.set('nomeJogador', nomeJogador);
+                    }
 
                     // remove o input
                     if (this.inputNome) {

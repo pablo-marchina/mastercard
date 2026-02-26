@@ -18,36 +18,61 @@ class DiffScene extends Phaser.Scene {
     }
 
     create() {
+
+        const nome = this.registry.get('nomeJogador');
+                
         // Toda função create é separada para adicionar os canvas, imagens, textos e interações.
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 5, 'retangulo').setScale(4);
-        this.add.image(140, 505, 'cartao-dificil').setScale(0.3);
-        this.add.image(230, 400, 'cartao-medio').setScale(0.3);
-        this.add.image(140, 295, 'cartao-facil').setScale(0.3);
-        
-        this.add.text(110, 275, 'Iniciante', {
-            fontFamily: 'Inclusive Sans',
+
+        let cardInter = this.add.container(230, 400);
+
+        let bg = this.add.image(0, 0, 'cartao-medio').setScale(0.3);
+        let text = this.add.text(12, -8, 'Intermediário', {fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-        });
+            resolution: 2}).setOrigin(0.5);
+        let lock = this.add.image(60, 30, 'lock').setScale(0.7);
+
+        cardInter.add([bg, text, lock]);
+
+        cardInter.setSize(200, 120);
+        cardInter.setInteractive({ useHandCursor: true });
+
+        let cardAvan = this.add.container(140, 500);        
         
-        this.add.text(200, 380, 'Intermediário', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '15px',
-            color: '#000000',
-            resolution: 2
-        });
-        
-        this.add.text(110, 485, 'Avançado', {
-            fontFamily: 'Inclusive Sans',
+        let bg2 = this.add.image(0, 0, 'cartao-dificil').setScale(0.3);
+        let text2 = this.add.text(0, -8, 'Avançado', {fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#ffffff',
-            resolution: 2
+            resolution: 2}).setOrigin(0.5);
+        let lock2 = this.add.image(60, 30, 'lock-branco').setScale(0.7);
+
+        cardAvan.add([bg2, text2, lock2]);
+
+        cardAvan.setSize(200, 120);
+        cardAvan.setInteractive({ useHandCursor: true });
+
+        cardAvan.on('pointerdown', () => {
+            this.tweens.add({
+                targets: cardAvan,
+                x: '+=10',
+                yoyo: true,
+                repeat: 4,
+                duration: 50
+            });
         });
 
+        cardInter.on('pointerdown', () => {
+            this.tweens.add({
+                targets: cardInter,
+                x: '+=10',
+                yoyo: true,
+                repeat: 4,
+                duration: 50
+            });
+        });
 
-        this.add.image(290, 430, 'lock').setScale(0.7);
-        this.add.image(200, 535, 'lock-branco').setScale(0.7);
         this.add.image(50, 55, 'lista').setScale(0.8);
         this.add.image(315, 55, 'accout').setScale(0.8);
         // Botão "Voltar", e abrir a tela do jogador ao clicar
@@ -55,23 +80,54 @@ class DiffScene extends Phaser.Scene {
             this.scene.start('jogadorScene');
         });
 
-        texto1 = this.add.text(30, 120, 'Olá, ', {
-            fontFamily: 'Arial',
-            fontSize: '35px',
-            color: '#000000',
-            resolution: 2
+        let cartao = this.add.image(140, 295, 'cartao-facil').setScale(0.3);
+        cartao.setInteractive({ useHandCursor: true });
+
+        cartao.on('pointerdown', () => {
+            cartao.setScale(0.2);
         });
 
-    
+        cartao.on('pointerup', () => {
+            this.tweens.add({
+                targets: cartao,
+                scale: 0.4,
+                duration: 100,
+                yoyo: true,
+            });
+        });
 
-        texto3 = this.add.text(33, 172, 'Qual trilha deseja seguir?', {
-            fontFamily: 'Arial',
+        this.add.text(110, 277, 'Iniciante', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#000000',
+            resolution: 2,
+        });
+
+
+        const texto1 = this.add.text(
+            this.cameras.main.centerX,
+            120, 
+            `Olá, ${nome}!`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '35px',
+            color: '#000000',
+            resolution: 2,
+            align: 'center',
+            wordWrap: { width: 320 }
+        }).setOrigin(0.5, 0);
+
+        const texto3 = this.add.text(
+            this.cameras.main.centerX,
+            172, 
+            'Qual trilha deseja seguir?', {
+            fontFamily: 'Inclusive Sans',
             fontSize: '20px',
-            color: '#207E7E',
-            wordWrap: { width: 300 },
-            resolution: 2
+            color: '#0400ff',
+            resolution: 2,
+            align: 'center',
+            wordWrap: { width: 320 }
             }
-        );
+        ).setOrigin(0.5, 0);
     }
 }
 
