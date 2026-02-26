@@ -71,7 +71,7 @@ Embora esses substitutos ampliem a concorrência e pressionem o volume transacio
 
 **1.1.1.1.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
 
-O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Entretanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
+O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Portanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
 
 Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
 
@@ -121,7 +121,16 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-*Posicione aqui a Missão, Visão e Valores do seu projeto.*
+**Missão:** Democratizar o acesso à educação financeira por meio de uma plataforma gamificada que ensina, na prática, como usar cartões de crédito, débito e pré-pago e constrói costumes financeiros sustentáveis.
+
+**Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
+
+**Valores:** 
+- Educação como motor de mudança social
+- Inclusão financeira
+- Confiança e segurança
+- Conhecimento aplicado
+- Ensino acessível
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
@@ -310,8 +319,8 @@ Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e n
 A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, estruturado da seguinte forma:
 
 * **Acesso Inicial e Escolha de Trilha:**
-    * A partir do menu inicial, o jogador passa por uma tela de carregamento e insere seu nome.
-    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Crédito, Débito ou Pré-pago) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
+    * A partir do menu inicial, o jogador aperta "jogar", passa por uma tela de carregamento e insere seu nome.
+    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Iniciante, Intermediário ou Avançado) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
 
 * **Progressão e Desbloqueio de Dificuldades (O Mapa):**
     A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
