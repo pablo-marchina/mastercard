@@ -117,7 +117,15 @@ class InicialScene extends Phaser.Scene {
         });
 
         this.bgMusic = this.sound.add('sound', { loop: true });
-        this.bgMusic.play();
+        if (!this.sound.locked) {
+            this.bgMusic.play()
+        }
+        else {
+            this.sound.once(Phaser.Sound.Events.UNLOCKED, () => {
+                this.bgMusic.play()
+            })
+        }
+        
         this.bgMusic.setVolume(0.2);
 
         this.soundOn = true;
