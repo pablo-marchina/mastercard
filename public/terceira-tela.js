@@ -25,7 +25,7 @@ class DiffScene extends Phaser.Scene {
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 5, 'retangulo').setScale(4);
 
-        let cardInter = this.add.container(230, 400);
+        let cardInter = this.add.container(-100, 400);
 
         let bg = this.add.image(0, 0, 'cartao-medio').setScale(0.3);
         let text = this.add.text(12, -8, 'Intermediário', {fontFamily: 'Inclusive Sans',
@@ -39,7 +39,15 @@ class DiffScene extends Phaser.Scene {
         cardInter.setSize(200, 120);
         cardInter.setInteractive({ useHandCursor: true });
 
-        let cardAvan = this.add.container(140, 500);        
+        this.tweens.add({
+            targets: cardInter,
+            alpha: 1,
+            x: 230,
+            duration: 200,
+            delay: 1000
+        });
+
+        let cardAvan = this.add.container(-100, 500);        
         
         let bg2 = this.add.image(0, 0, 'cartao-dificil').setScale(0.3);
         let text2 = this.add.text(0, -8, 'Avançado', {fontFamily: 'Inclusive Sans',
@@ -52,6 +60,14 @@ class DiffScene extends Phaser.Scene {
 
         cardAvan.setSize(200, 120);
         cardAvan.setInteractive({ useHandCursor: true });
+
+        this.tweens.add({
+            targets: cardAvan,
+            alpha: 1,
+            x: 140,
+            duration: 200,
+            delay: 1800
+        });
 
         cardAvan.on('pointerdown', () => {
             this.tweens.add({
@@ -80,7 +96,7 @@ class DiffScene extends Phaser.Scene {
             this.scene.start('jogadorScene');
         });
 
-        let cardIni = this.add.container(140, 295);        
+        let cardIni = this.add.container(-100, 295);        
         
         let bg3 = this.add.image(0, 0, 'cartao-facil').setScale(0.3);
         let text3 = this.add.text(0, -8, 'Iniciante', {fontFamily: 'Inclusive Sans',
@@ -92,6 +108,14 @@ class DiffScene extends Phaser.Scene {
 
         cardIni.setSize(200, 120);
         cardIni.setInteractive({ useHandCursor: true });
+
+        this.tweens.add({
+            targets: cardIni,
+            alpha: 1,
+            x: 140,
+            duration: 200,
+            delay: 200
+        });
 
         cardIni.on('pointerdown', () => {
             this.tweens.add({
