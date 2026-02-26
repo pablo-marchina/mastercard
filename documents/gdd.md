@@ -209,11 +209,9 @@ Em termos de perfil comportamental, o jogo atende usuários que valorizam aprend
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-No jogo Masterclass, o avanço do jogador ocorre por meio de uma progressão estruturada que combina escolha de trilha, conclusão de níveis e desempenho nas situações propostas. Ao iniciar o jogo, o usuário seleciona uma das três trilhas disponíveis (crédito, débito ou pré-pago) que determinam o contexto das situações financeiras apresentadas ao longo da experiência. Essa escolha define o tipo de desafios que serão enfrentados, sempre baseados em exemplos práticos do dia a dia.
+No jogo Masterclass, o avanço do jogador ocorre por meio de uma progressão estruturada que combina a conclusão de níveis e o desempenho nas situações propostas ao longo da experiência. O usuário inicia sua jornada obrigatoriamente no nível iniciante, seguindo um design pensado de forma pedagógica para garantir a construção gradual do conhecimento financeiro. A progressão é estritamente sequencial, exigindo que o jogador conclua todas as perguntas do estágio atual e alcance um desempenho necessár, validado pelo sistema de pontuação, para que o próximo desafio seja liberado.
 
-Após selecionar a trilha, o jogador inicia obrigatoriamente no nível iniciante. A progressão foi pensada de forma pedagógica, garantindo a construção gradual do conhecimento. Para avançar, é necessário concluir todas as perguntas desse nível e alcançar desempenho suficiente por meio do sistema de pontuação. Somente após finalizar o iniciante é que o nível intermediário é desbloqueado, e, da mesma forma, o nível expert só é liberado após a conclusão do intermediário.
-
-Assim, o jogador avança e conclui o jogo ao completar todos os níveis disponíveis dentro da trilha escolhida (iniciante, intermediário e expert) demonstrando evolução no entendimento dos conceitos financeiros trabalhados. A conclusão representa não apenas o término das fases, mas a consolidação do aprendizado construído ao longo da experiência.
+Dessa forma, o nível intermediário só se torna acessível após a finalização do iniciante, e o nível expert só é desbloqueado após a conclusão do intermediário. O jogador avança pelas fases demonstrando evolução no entendimento dos conceitos financeiros trabalhados, que são sempre baseados em exemplos práticos do dia a dia. A vitória e a conclusão do jogo são atingidas quando todos os níveis de dificuldade são superados, representando não apenas o término das etapas mecânicas, mas a consolidação do aprendizado construído durante todo o jogo.
 
 ## 2.2. Características do Jogo (sprint 2)
 
