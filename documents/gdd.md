@@ -231,7 +231,7 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
-O jogo é direcionado a pessoas de diferentes faixas etárias que buscam desenvolver ou aprofundar seus conhecimentos em educação financeira. Abrange jovens em fase escolar, adultos em início ou consolidação de carreira e até indivíduos que desejam reorganizar sua vida financeira. O público pode estar localizado em qualquer região do Brasil ou em outros países de língua portuguesa, uma vez que a plataforma está disponível exclusivamente em português.
+O jogo é direcionado a pessoas de diferentes faixas etárias que buscam desenvolver ou aprofundar seus conhecimentos em educação financeira. Abrange jovens em fase escolar, adultos em início ou consolidação de carreira e até indivíduos que desejam reorganizar sua vida financeira, com o foco sendo aqueles que começaram agora ou estão consolidando sua vida financeira. O público pode estar localizado em qualquer região do Brasil ou em outros países de língua portuguesa, uma vez que a plataforma está disponível exclusivamente em português.
 
 Em termos de perfil comportamental, o jogo atende usuários que valorizam aprendizado aplicado ao cotidiano. São pessoas interessadas em melhorar sua relação com o planejamento estratégico e consumo consciente. O formato é especialmente atrativo para quem aprecia jogos baseados em quizzes e desafios de conhecimento, priorizando raciocínio em vez de mecânicas de arcade.
 
