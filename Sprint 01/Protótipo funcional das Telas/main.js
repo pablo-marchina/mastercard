@@ -16,6 +16,7 @@ window.onload = function () {
         game.scene.add('carregamentoScene', CarregamentoScene);
         game.scene.add('jogadorScene', JogadorScene);
         game.scene.add('diffScene', DiffScene);
+        game.scene.add('mapaScene', MapaScene);
 
         // Inicia pela inicialScene
         game.scene.start('inicialScene');
