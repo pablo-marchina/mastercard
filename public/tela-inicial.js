@@ -10,11 +10,7 @@ class InicialScene extends Phaser.Scene {
         this.load.image('branco', 'assets/branco-2.jpg');
         this.load.image('botao', 'assets/Rectangle 1.png');
         this.load.image('fundo', 'assets/fundo-azul1.png');
-<<<<<<< HEAD
         this.load.audio('sound', 'g04/public/assets/sound.mp3');
-=======
-        this.load.audio('sound', 'public/assets/sound-otimizado.mp3');
->>>>>>> 8f63fc7e06b03beb1430c4ccd837c3b070c51822
         this.load.image('volume', 'assets/volume.png');
         this.load.image('sound-off', 'assets/sound-off.png');
 
