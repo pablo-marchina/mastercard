@@ -93,7 +93,7 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/main/assets/image.png">
+<img src="assets/image.png">
 
 **1.1.2.1. Forças**
 - Marca global com credibilidade forte: A Mastercard é uma bandeira reconhecida internacionalmente sendo ainda maior que a Visa no Brasil (~60% do mercado). A marca foi avaliada em $22.495 bilhões pela Brand Finance em 2025, esse nível de reconhecimento é construído por décadas e pode ser usado para atrair usuários ao aplicativo. 
