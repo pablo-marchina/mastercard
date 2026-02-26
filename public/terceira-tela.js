@@ -80,29 +80,30 @@ class DiffScene extends Phaser.Scene {
             this.scene.start('jogadorScene');
         });
 
-        let cartao = this.add.image(140, 295, 'cartao-facil').setScale(0.3);
-        cartao.setInteractive({ useHandCursor: true });
-
-        cartao.on('pointerdown', () => {
-            cartao.setScale(0.2);
-        });
-
-        cartao.on('pointerup', () => {
-            this.tweens.add({
-                targets: cartao,
-                scale: 0.4,
-                duration: 100,
-                yoyo: true,
-            });
-        });
-
-        this.add.text(110, 277, 'Iniciante', {
-            fontFamily: 'Inclusive Sans',
+        let cardIni = this.add.container(140, 295);        
+        
+        let bg3 = this.add.image(0, 0, 'cartao-facil').setScale(0.3);
+        let text3 = this.add.text(0, -8, 'Iniciante', {fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-            resolution: 2,
-        });
+            resolution: 2}).setOrigin(0.5);
 
+        cardIni.add([bg3, text3]);
+
+        cardIni.setSize(200, 120);
+        cardIni.setInteractive({ useHandCursor: true });
+
+        cardIni.on('pointerdown', () => {
+            this.tweens.add({
+                targets: cardIni,
+                scale: 0.2,
+                duration: 100,
+                yoyo: true,
+                onComplete: () => {
+                    this.scene.start('mapaScene');
+                 }
+            });
+        });
 
         const texto1 = this.add.text(
             this.cameras.main.centerX,
