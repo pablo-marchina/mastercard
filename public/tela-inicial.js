@@ -9,8 +9,7 @@ class InicialScene extends Phaser.Scene {
         this.load.image('elipse', 'assets/Ellipse 4.png');
         this.load.image('branco', 'assets/branco-2.jpg');
         this.load.image('botao', 'assets/Rectangle 1.png');
-        this.load.image('fundo', 'assets/fundo-azul1.png');     
-        this.load.audio('sound', '/assets/sound.mp3');
+        this.load.image('fundo', 'assets/fundo-azul1.png');
         this.load.image('volume', 'assets/volume.png');
         this.load.image('sound-off', 'assets/sound-off.png');
 
@@ -116,30 +115,14 @@ class InicialScene extends Phaser.Scene {
             });
         });
 
-        this.bgMusic = this.sound.add('sound', { loop: true });
-        if (!this.sound.locked) {
-            this.bgMusic.play()
-        }
-        else {
-            this.sound.once(Phaser.Sound.Events.UNLOCKED, () => {
-                this.bgMusic.play()
-            })
-        }
-        
-        this.bgMusic.setVolume(0.2);
-
-        this.soundOn = true;
-
         this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
         this.soundButton.setInteractive();
 
         this.soundButton.on('pointerdown', () => {
             if (this.soundOn) {
-                this.bgMusic.pause();
                 this.soundButton.setTexture('sound-off').setScale(0.04);
                 this.soundOn = false;
             } else {
-                this.bgMusic.resume();
                 this.soundButton.setTexture('volume').setScale(0.04);
                 this.soundOn = true;
             }
