@@ -124,7 +124,13 @@ class DiffScene extends Phaser.Scene {
                 duration: 100,
                 yoyo: true,
                 onComplete: () => {
-                    this.scene.start('mapaScene');
+                    // inicia fade
+                    this.cameras.main.fadeOut(700);
+
+                    // quando o fade terminar, troca de cena
+                    this.cameras.main.once('camerafadeoutcomplete', () => {
+                        this.scene.start('mapaScene');
+                    });
                  }
             });
         });
