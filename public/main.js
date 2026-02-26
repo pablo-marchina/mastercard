@@ -1,4 +1,4 @@
-//Execultado quando a página for carregada
+// Código que será executado automaticamente quando a página for carregada, com as configurações principais do jogo
 window.onload = function () {  
     const config = {
     type: Phaser.AUTO,
@@ -7,6 +7,7 @@ window.onload = function () {
     scene: []
 };
 
+// Carrega a fonte personalizada antes de iniciar o jogo
  document.fonts.load("16px 'Inclusive Sans'").then(() => {
 
         const game = new Phaser.Game(config);
@@ -18,7 +19,7 @@ window.onload = function () {
         game.scene.add('diffScene', DiffScene);
         game.scene.add('mapaScene', MapaScene);
 
-        // Inicia pela inicialScene
+        // Define qual cena será iniciada primeiro
         game.scene.start('inicialScene');
     });
 };
