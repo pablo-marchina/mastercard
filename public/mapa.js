@@ -60,33 +60,82 @@ class MapaScene extends Phaser.Scene {
             resolution: 2,
         })
 
-        this.add.image(182, 307, 'linha').setScale(0.5).setDepth(1)
-        this.add.image(182, 390, 'linha').setScale(0.5).setDepth(1).setFlip(true)
-        this.add.image(182, 478, 'linha').setScale(0.5).setDepth(1)
+        this.add.image(182, 297, 'linha').setScale(0.5).setDepth(1)
+        this.add.image(182, 360, 'linha').setScale(0.5).setDepth(1).setFlip(true)
+        this.add.image(182, 427, 'linha').setScale(0.5).setDepth(1)
+        this.add.image(182, 492, 'linha').setScale(0.5).setDepth(1).setFlip(true)
 
         // Círculo 1
-this.add.image(100, 270, 'circulo').setScale(0.15).setDepth(2);
-this.add.text(100, 270, "💳", { fontSize: '28px' })
-    .setOrigin(0.5)
-    .setDepth(3);
+        this.add.image(100, 270, 'circulo').setScale(0.15).setDepth(2);
+        this.add.text(100, 270, "💳", { fontSize: '28px' })
+        .setOrigin(0.5)
+        .setDepth(3);
+        this.add.text(80, 285,
+            `Nível 1`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            resolution: 2,
+        })
+        .setDepth(4);
 
-// Círculo 2
-this.add.image(265, 345, 'circulo').setScale(0.15).setDepth(2);
-this.add.text(265, 345, "🤒", { fontSize: '28px' })
-    .setOrigin(0.5)
-    .setDepth(3);
+        // Círculo 2
+        this.add.image(265, 325, 'circulo').setScale(0.15).setDepth(2);
+        this.add.text(265, 325, "👨‍🎓", { fontSize: '28px' })
+        .setOrigin(0.5)
+        .setDepth(3);
+        this.add.text(245, 340,
+            `Nível 2`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            resolution: 2,
+        })
+        .setDepth(4);
 
-// Círculo 3
-this.add.image(100, 435, 'circulo').setScale(0.15).setDepth(2);
-this.add.text(100, 435, "😘", { fontSize: '28px' })
-    .setOrigin(0.5)
-    .setDepth(3);
+        // Círculo 3
+        this.add.image(100, 395, 'circulo').setScale(0.15).setDepth(2);
+        this.add.text(100, 395, "🙎‍♂️", { fontSize: '28px' })
+        .setOrigin(0.5)
+        .setDepth(3);
+        this.add.text(80, 410,
+            `Nível 3`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            resolution: 2,
+        })
+        .setDepth(4);
 
-// Círculo 4
-this.add.image(265, 520, 'circulo').setScale(0.15).setDepth(2);
-this.add.text(265, 520, "💹", { fontSize: '28px' })
-    .setOrigin(0.5)
-    .setDepth(3);
+        // Círculo 4
+        this.add.image(265, 460, 'circulo').setScale(0.15).setDepth(2);
+        this.add.text(265, 460, "🏣", { fontSize: '28px' })
+        .setOrigin(0.5)
+        .setDepth(3);
+        this.add.text(245, 475,
+            `Nível 4`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            resolution: 2,
+        })
+        .setDepth(4);
+
+
+        this.add.image(100, 525, 'circulo').setScale(0.15).setDepth(2);
+        this.add.text(100, 525, "🏝️", { fontSize: '28px' })
+        .setOrigin(0.5)
+        .setDepth(3);
+        this.add.text(80, 540,
+            `Nível 5`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            resolution: 2,
+        })
+        .setDepth(4);
+
+
 
 
 

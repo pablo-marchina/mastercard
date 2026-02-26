@@ -147,7 +147,7 @@ class DiffScene extends Phaser.Scene {
             'Qual trilha deseja seguir?', {
             fontFamily: 'Inclusive Sans',
             fontSize: '20px',
-            color: '#0400ff',
+            color: '#B60000',
             resolution: 2,
             align: 'center',
             wordWrap: { width: 320 }

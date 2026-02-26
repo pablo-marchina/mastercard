@@ -47,7 +47,7 @@ class JogadorScene extends Phaser.Scene {
             {               
             fontFamily: 'Inclusive Sans',
             fontSize: '27px',
-            color: '#0400ff',
+            color: '#B60000',
             align: 'center',
             wordWrap: { width: 320 }
         }
@@ -85,14 +85,14 @@ class JogadorScene extends Phaser.Scene {
             delay: 2100
         });
         
-        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.1);
+        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
         let botaoTexto = this.add.text(0, 0, 'Continuar', {
             fontFamily: 'Inclusive Sans',
-            fontSize: '18px',
-            color: '#FBFF00'
+            fontSize: '20px',
+            color: '#ffffff'
         }).setOrigin(0.5);
 
-        let botao = this.add.container(182.5, 565, [botaoImg, botaoTexto]);
+        let botao = this.add.container(182.5, 540, [botaoImg, botaoTexto]);
         botao.setSize(botaoImg.width, botaoImg.height);
         botao.setInteractive({ useHandCursor: true });
 
