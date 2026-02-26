@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Usando a biblioteca de fontes do google para fazer o download dá fonte que será usada no jogo-->
     <link href="https://fonts.googleapis.com/css2?family=Inclusive Sans:wght@400;600;700&display=swap" rel="stylesheet">    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Masterclass</title>
-    
 
+    <style>
+        /*Definições globais do estilo da tela para o desenvolvimento.*/
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+    </style>
 </head>
-<style>
-    body {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
-        margin: 0;
-    }
-</style>
+
 <body>
+    <!-- Carregando o phaser primeiro,depois a lista de cenas, depois as configurações do phase.-->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
 
     <script src="tela-inicial.js"></script>
@@ -26,4 +29,5 @@
     <script src="mapa.js"></script>
 
     <script src="main.js"></script>
+</body>
 </html>
