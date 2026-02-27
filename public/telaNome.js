@@ -1,101 +1,99 @@
-//Define a classe da cena do jogador
 class TelaNome extends Phaser.Scene {
     constructor() {
-        super({ key:'telaNome' });
+        super({ key: 'telaNome' });
     }
 
+    // Preload: assets locais desta cena
     preload() {
-        this.load.image('branco', 'assets/branco 3.jpg');
-        this.load.image('retangulo', 'assets/Rectangle 6.png');
-        this.load.image('lista', 'assets/list-white.png');
-        this.load.image('botao', 'assets/Rectangle 1.png');
+        this.load.image('branco', 'assets/branco_2.jpg');
+        this.load.image('retangulo', 'assets/retangulo_2.png');
+        this.load.image('lista', 'assets/lista_branca.png');
+        this.load.image('botao', 'assets/retangulo.png');
     }
 
+    // Criação dos elementos da cena e configuração de interações/animações
     create() {
+        // Background
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 5, 'retangulo').setScale(4);
         this.add.image(50, 55, 'lista').setScale(0.8);
 
-        const titulo = 
-        this.add.text(
+        const textoTitulo = this.add.text(
             this.cameras.main.centerX,
             120,
             'O Masterclass é um jogo de educação financeira.',
-            {               
-            fontFamily: 'Inclusive Sans',
-            fontSize: '27px',
-            color: '#000000',
-            align: 'center',
-            wordWrap: { width: 320 }
-        } 
-        )
-        .setOrigin(0.5, 0).setAlpha(0);
+            {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '27px',
+                color: '#000000',
+                align: 'center',
+                wordWrap: { width: 320 }
+            }
+        ).setOrigin(0.5, 0).setAlpha(0);
 
         this.tweens.add({
-            targets: titulo,
+            targets: textoTitulo,
             alpha: 1,
             y: 120,
             duration: 600,
             delay: 500
         });
 
-        const meio = 
-        this.add.text(
+        const textoMeio = this.add.text(
             this.cameras.main.centerX,
             235,
             'Esta pronto(a) para iniciar uma nova jornada de aprendizado?',
-            {               
-            fontFamily: 'Inclusive Sans',
-            fontSize: '27px',
-            color: '#B60000',
-            align: 'center',
-            wordWrap: { width: 320 }
-        }
-        )
-        .setOrigin(0.5, 0).setAlpha(0); 
+            {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '27px',
+                color: '#B60000',
+                align: 'center',
+                wordWrap: { width: 320 }
+            }
+        ).setOrigin(0.5, 0).setAlpha(0);
 
         this.tweens.add({
-            targets: meio,
+            targets: textoMeio,
             alpha: 1,
             y: 235,
             duration: 600,
             delay: 1300
         });
-        
-        const final = 
-        this.add.text(
+
+        const textoFinal = this.add.text(
             this.cameras.main.centerX,
             400,
             'Insira seu nome:',
-            {               
-            fontFamily: 'Inclusive Sans',
-            fontSize: '27px',
-            color: '#000000e7',
-            align: 'center',
-            wordWrap: { width: 320 }
-        }   
-        )
-        .setOrigin(0.5, 0).setAlpha(0); 
-        
+            {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '27px',
+                color: '#000000e7',
+                align: 'center',
+                wordWrap: { width: 320 }
+            }
+        ).setOrigin(0.5, 0).setAlpha(0);
+
         this.tweens.add({
-            targets: final,
+            targets: textoFinal,
             alpha: 1,
             y: 400,
             duration: 600,
             delay: 2100
         });
-        
-        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
-        let botaoTexto = this.add.text(0, 0, 'Continuar', {
+
+        // Criação container para fazer o botão
+        const botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
+        const botaoTexto = this.add.text(0, 0, 'Continuar', {
             fontFamily: 'Inclusive Sans',
             fontSize: '20px',
             color: '#ffffff'
         }).setOrigin(0.5);
 
-        let botao = this.add.container(182.5, 540, [botaoImg, botaoTexto]);
-        botao.setSize(botaoImg.width, botaoImg.height);
-        botao.setInteractive({ useHandCursor: true });
+        const containerBotao = this.add.container(182.5, 540, [botaoImg, botaoTexto]);
+        containerBotao.setSize(botaoImg.width, botaoTexto.height);
+        containerBotao.setInteractive({ useHandCursor: true });
 
+        // Remove a barra quando a cena for passar
         this.events.on('shutdown', () => {
             if (this.inputNome) {
                 this.inputNome.remove();
@@ -103,55 +101,52 @@ class TelaNome extends Phaser.Scene {
             }
         });
 
-        botao.on('pointerdown', () => {
+        // Troca de cena e guardar o nome
+        containerBotao.on('pointerdown', () => {
             this.tweens.add({
-                targets: botao,
+                targets: containerBotao,
                 scale: 0.95,
                 duration: 100,
                 yoyo: true,
                 onComplete: () => {
-
-                    const nomeJogador = this.inputNome.value.trim();
+                    const nomeJogador = (this.inputNome && this.inputNome.value) ? this.inputNome.value.trim() : "";
 
                     if (nomeJogador !== "") {
                         this.registry.set('nomeJogador', nomeJogador);
                     }
 
-                    // remove o input
+                    // remove a barra
                     if (this.inputNome) {
                         this.inputNome.remove();
                         this.inputNome = null;
                     }
 
-                    // inicia fade
+                    // inicia o fade da câmera e troca a cena quando terminar
                     this.cameras.main.fadeOut(700);
-
-                    // quando o fade terminar, troca de cena
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('diffScene');
+                        this.scene.start('telaDificuldade');
                     });
                 }
             });
         });
-        
-        // Cria o campo de entrada para o nome do jogador
-        this.inputNome = document.createElement("input");
 
+        // Centralização da barra
+        // Propriedades do posicionamento 
+        const posXcentro = 182.5;  // posição cenralizada
+        const posYinput = 450;     // posição vertical
+
+        // Cria a barra
+        this.inputNome = document.createElement("input");
         this.inputNome.type = "text";
         this.inputNome.placeholder = "Digite aqui";
 
-        // posição dentro do jogo 
-        const gameX = 182.5;  // centro horizontal do seu jogo
-        const gameY = 450;    // altura desejada
-
-        // pega posição real do canvas na página
+        // Calcula a posição real do tela na página do jogador
         const canvasBounds = this.game.canvas.getBoundingClientRect();
 
-
-        //Estiliza o campo de entrada
+        // Estilizando a barra e ficar conectada com a cena
         this.inputNome.style.position = "absolute";
-        this.inputNome.style.left = canvasBounds.left + gameX - 120 + "px";
-        this.inputNome.style.top = canvasBounds.top + gameY + "px";
+        this.inputNome.style.left = (canvasBounds.left + posXcentro - 120) + "px";
+        this.inputNome.style.top = (canvasBounds.top + posYinput) + "px";
         this.inputNome.style.width = "240px";
         this.inputNome.style.height = "45px";
         this.inputNome.style.border = "none";
@@ -160,14 +155,15 @@ class TelaNome extends Phaser.Scene {
         this.inputNome.style.fontSize = "18px";
         this.inputNome.style.background = "#d9d9d9";
 
+        // Atualiza posição da barra
         this.scale.on('resize', () => {
-            const canvasBounds = this.game.canvas.getBoundingClientRect();
-            this.inputNome.style.left = canvasBounds.left + gameX - 120 + "px";
-            this.inputNome.style.top = canvasBounds.top + gameY + "px";
+            const newBounds = this.game.canvas.getBoundingClientRect();
+            this.inputNome.style.left = (newBounds.left + posXcentro - 120) + "px";
+            this.inputNome.style.top = (newBounds.top + posYinput) + "px";
         });
-        // Adiciona o campo de entrada ao corpo do documento
-        document.body.appendChild(this.inputNome);  
-    } 
-}
 
-function update() { }
+        // Adiciona a barra no corpo do documento
+        document.body.appendChild(this.inputNome);
+    }
+
+}
