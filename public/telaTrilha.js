@@ -1,6 +1,6 @@
-class MapaScene extends Phaser.Scene {
+class TelaTrilha extends Phaser.Scene {
     constructor() {
-        super({ key:'mapaScene' });
+        super({ key:'telaTrilha' });
     }
 
     preload() {

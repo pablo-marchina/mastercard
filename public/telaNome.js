@@ -1,7 +1,7 @@
 //Define a classe da cena do jogador
-class JogadorScene extends Phaser.Scene {
+class TelaNome extends Phaser.Scene {
     constructor() {
-        super({ key:'jogadorScene' });
+        super({ key:'telaNome' });
     }
 
     preload() {

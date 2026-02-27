@@ -1,7 +1,7 @@
 //Define a classe da cena de carregamento
-class CarregamentoScene extends Phaser.Scene {
+class TelaCarregamento extends Phaser.Scene {
     constructor() {
-        super({ key:'carregamentoScene' });
+        super({ key:'telaCarregamento' });
     }
 
     preload() {

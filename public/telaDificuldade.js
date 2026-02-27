@@ -1,6 +1,6 @@
-class DiffScene extends Phaser.Scene {
+class TelaDificuldade extends Phaser.Scene {
     constructor() {
-        super({ key: 'diffScene' });
+        super({ key: 'telaDificuldade' });
     }
 
     preload() {
