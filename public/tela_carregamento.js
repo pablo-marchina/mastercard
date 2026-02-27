@@ -39,10 +39,10 @@ class TelaCarregamento extends Phaser.Scene {
         });
 
         // Logo com efeito pulsante
-        const Logo = this.add.image(182.5, 220, 'logo').setScale(0.4);
+        const logo = this.add.image(182.5, 220, 'logo').setScale(0.4);
 
         this.tweens.add({
-            targets: Logo,
+            targets: logo,
             scale: 0.8,
             duration: 1500,
             yoyo: true,

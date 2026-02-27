@@ -108,7 +108,7 @@ class TelaDificuldade extends Phaser.Scene {
         // Criand cartão iniciante
         const cartaoIniciante = this.add.container(-100, 295);
 
-        const InicianteImage = this.add.image(0, 0, 'cartao_facil').setScale(0.3);
+        const inicianteImage = this.add.image(0, 0, 'cartao_facil').setScale(0.3);
         const textoIniciante = this.add.text(0, -8, 'Iniciante', {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
@@ -116,7 +116,7 @@ class TelaDificuldade extends Phaser.Scene {
             resolution: 2
         }).setOrigin(0.5);
 
-        cartaoIniciante.add([InicianteImage, textoIniciante]);
+        cartaoIniciante.add([inicianteImage, textoIniciante]);
 
         cartaoIniciante.setSize(200, 120);
         cartaoIniciante.setInteractive({ useHandCursor: true });
