@@ -3,75 +3,85 @@ class TelaDificuldade extends Phaser.Scene {
         super({ key: 'telaDificuldade' });
     }
 
+    // Preload: assets locais desta cena
     preload() {
-        this.load.image('branco', 'assets/branco 3.jpg');
-        this.load.image('elipse', 'assets/Ellipse 4.png');
-        this.load.image('cartao-facil', 'assets/cartao facil.png');
-        this.load.image('cartao-medio', 'assets/cartao médio.png');
-        this.load.image('cartao-dificil', 'assets/cartao dificil.png');
-        this.load.image('lock', 'assets/Lock.png');
-        this.load.image('lock-branco', 'assets/Lock branco.png');
-        this.load.image('lista', 'assets/list.png');
-        this.load.image('accout', 'assets/account_circle.png');
-        this.load.image('return', 'assets/keyboard_return.png');
-        this.load.image('retangulo', 'assets/Rectangle 6.png');
+        this.load.image('branco', 'assets/branco.jpg');
+        this.load.image('cartao_facil', 'assets/cartao_facil.png');
+        this.load.image('cartao_medio', 'assets/cartao_medio.png');
+        this.load.image('cartao_dificil', 'assets/cartao_dificil.png');
+        this.load.image('cadeado', 'assets/cadeado.png');
+        this.load.image('cadeado_branco', 'assets/cadeado_branco.png');
+        this.load.image('lista', 'assets/lista.png');
+        this.load.image('conta', 'assets/conta.png'); 
+        this.load.image('voltar', 'assets/voltar.png');
+        this.load.image('retangulo', 'assets/retangulo_2.png');
     }
 
+    // Criação dos elementos da cena e configuração de interações/animações
     create() {
 
-        const nome = this.registry.get('nomeJogador');
-                
-        // Toda função create é separada para adicionar os canvas, imagens, textos e interações.
+        // Recuperação do nome do player do registry
+        const nome = this.registry.get('nomeJogador') || 'Jogador';
+
+        // Background
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 5, 'retangulo').setScale(4);
 
-        let cardInter = this.add.container(-100, 400);
+        // Criação container cartão intermediário
+        const cartaoIntermediario = this.add.container(-100, 400);
 
-        let bg = this.add.image(0, 0, 'cartao-medio').setScale(0.3);
-        let text = this.add.text(12, -8, 'Intermediário', {fontFamily: 'Inclusive Sans',
+        const intermediarioImage = this.add.image(0, 0, 'cartao_medio').setScale(0.3);
+        const textoIntermediario = this.add.text(12, -8, 'Intermediário', {
+            fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-            resolution: 2}).setOrigin(0.5);
-        let lock = this.add.image(60, 30, 'lock').setScale(0.7);
+            resolution: 2
+        }).setOrigin(0.5);
+        const cadeadoImage = this.add.image(60, 30, 'cadeado').setScale(0.7);
 
-        cardInter.add([bg, text, lock]);
+        cartaoIntermediario.add([intermediarioImage, textoIntermediario, cadeadoImage]);
 
-        cardInter.setSize(200, 120);
-        cardInter.setInteractive({ useHandCursor: true });
+        // Deixar o container interativo e anima
+        cartaoIntermediario.setSize(200, 120);
+        cartaoIntermediario.setInteractive({ useHandCursor: true });
 
         this.tweens.add({
-            targets: cardInter,
+            targets: cartaoIntermediario,
             alpha: 1,
             x: 230,
             duration: 200,
             delay: 1000
         });
 
-        let cardAvan = this.add.container(-100, 500);        
-        
-        let bg2 = this.add.image(0, 0, 'cartao-dificil').setScale(0.3);
-        let text2 = this.add.text(0, -8, 'Avançado', {fontFamily: 'Inclusive Sans',
+        // Criando cartão avançado
+        const cartaoAvancado = this.add.container(-100, 500);
+
+        const avancadoImage = this.add.image(0, 0, 'cartao_dificil').setScale(0.3);
+        const textoAvancado = this.add.text(0, -8, 'Avançado', {
+            fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#ffffff',
-            resolution: 2}).setOrigin(0.5);
-        let lock2 = this.add.image(60, 30, 'lock-branco').setScale(0.7);
+            resolution: 2
+        }).setOrigin(0.5);
+        const cadeadoImage2 = this.add.image(60, 30, 'cadeado_branco').setScale(0.7);
 
-        cardAvan.add([bg2, text2, lock2]);
+        cartaoAvancado.add([avancadoImage, textoAvancado, cadeadoImage2]);
 
-        cardAvan.setSize(200, 120);
-        cardAvan.setInteractive({ useHandCursor: true });
+        cartaoAvancado.setSize(200, 120);
+        cartaoAvancado.setInteractive({ useHandCursor: true });
 
         this.tweens.add({
-            targets: cardAvan,
+            targets: cartaoAvancado,
             alpha: 1,
             x: 140,
             duration: 200,
             delay: 1800
         });
 
-        cardAvan.on('pointerdown', () => {
+        // Adicionando que quando clicar ele balança um pouco
+        cartaoAvancado.on('pointerdown', () => {
             this.tweens.add({
-                targets: cardAvan,
+                targets: cartaoAvancado,
                 x: '+=10',
                 yoyo: true,
                 repeat: 4,
@@ -79,9 +89,9 @@ class TelaDificuldade extends Phaser.Scene {
             });
         });
 
-        cardInter.on('pointerdown', () => {
+        cartaoIntermediario.on('pointerdown', () => {
             this.tweens.add({
-                targets: cardInter,
+                targets: cartaoIntermediario,
                 x: '+=10',
                 yoyo: true,
                 repeat: 4,
@@ -90,36 +100,39 @@ class TelaDificuldade extends Phaser.Scene {
         });
 
         this.add.image(50, 55, 'lista').setScale(0.8);
-        this.add.image(315, 55, 'accout').setScale(0.8);
-        // Botão "Voltar", e abrir a tela do jogador ao clicar
-        this.add.image(315, 560, 'return').setScale(0.8).setInteractive().on('pointerdown', () => {
-            this.scene.start('jogadorScene');
+        this.add.image(315, 55, 'conta').setScale(0.8);
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive().on('pointerdown', () => {
+                this.scene.start('telaNome');
         });
 
-        let cardIni = this.add.container(-100, 295);        
-        
-        let bg3 = this.add.image(0, 0, 'cartao-facil').setScale(0.3);
-        let text3 = this.add.text(0, -8, 'Iniciante', {fontFamily: 'Inclusive Sans',
+        // Criand cartão iniciante
+        const cartaoIniciante = this.add.container(-100, 295);
+
+        const InicianteImage = this.add.image(0, 0, 'cartao_facil').setScale(0.3);
+        const textoIniciante = this.add.text(0, -8, 'Iniciante', {
+            fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-            resolution: 2}).setOrigin(0.5);
+            resolution: 2
+        }).setOrigin(0.5);
 
-        cardIni.add([bg3, text3]);
+        cartaoIniciante.add([InicianteImage, textoIniciante]);
 
-        cardIni.setSize(200, 120);
-        cardIni.setInteractive({ useHandCursor: true });
+        cartaoIniciante.setSize(200, 120);
+        cartaoIniciante.setInteractive({ useHandCursor: true });
 
         this.tweens.add({
-            targets: cardIni,
+            targets: cartaoIniciante,
             alpha: 1,
             x: 140,
             duration: 200,
             delay: 200
         });
 
-        cardIni.on('pointerdown', () => {
+        // Mesma transição 
+        cartaoIniciante.on('pointerdown', () => {
             this.tweens.add({
-                targets: cardIni,
+                targets: cartaoIniciante,
                 scale: 0.2,
                 duration: 100,
                 yoyo: true,
@@ -127,39 +140,41 @@ class TelaDificuldade extends Phaser.Scene {
                     // inicia fade
                     this.cameras.main.fadeOut(700);
 
-                    // quando o fade terminar, troca de cena
+                    // quando o fade terminar troca de cena
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('mapaScene');
+                        this.scene.start('telaTrilha');
                     });
-                 }
+                }
             });
         });
 
-        const texto1 = this.add.text(
+        const textoSaudacao = this.add.text(
             this.cameras.main.centerX,
-            120, 
-            `Olá, ${nome}!`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '35px',
-            color: '#000000',
-            resolution: 2,
-            align: 'center',
-            wordWrap: { width: 320 }
-        }).setOrigin(0.5, 0);
-
-        const texto3 = this.add.text(
-            this.cameras.main.centerX,
-            172, 
-            'Qual trilha deseja seguir?', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '20px',
-            color: '#B60000',
-            resolution: 2,
-            align: 'center',
-            wordWrap: { width: 320 }
+            120,
+            `Olá, ${nome}!`,
+            {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '35px',
+                color: '#000000',
+                resolution: 2,
+                align: 'center',
+                wordWrap: { width: 320 }
             }
         ).setOrigin(0.5, 0);
+
+        const textoPergunta = this.add.text(
+            this.cameras.main.centerX,
+            172,
+            'Qual trilha deseja seguir?',
+            {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '20px',
+                color: '#B60000',
+                resolution: 2,
+                align: 'center',
+                wordWrap: { width: 320 }
+            }
+        ).setOrigin(0.5, 0);
+
     }
 }
-
-

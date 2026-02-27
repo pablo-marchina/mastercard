@@ -5,7 +5,7 @@ class TelaNome extends Phaser.Scene {
 
     // Preload: assets locais desta cena
     preload() {
-        this.load.image('branco', 'assets/branco_2.jpg');
+        this.load.image('branco', 'assets/branco.jpg');
         this.load.image('retangulo', 'assets/retangulo_2.png');
         this.load.image('lista', 'assets/lista_branca.png');
         this.load.image('botao', 'assets/retangulo.png');

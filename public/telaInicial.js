@@ -11,8 +11,6 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('botao', 'assets/retangulo.png');
         this.load.image('fundo', 'assets/fundo_azul.png');
-        this.load.image('volume', 'assets/volume.png');
-        this.load.image('sound-off', 'assets/sound_off.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
@@ -122,10 +120,6 @@ class TelaInicial extends Phaser.Scene {
                  }
             });
         });
-
-        // Ícone de volume
-        this.grupoSom = this.add.image(300, 55, 'volume').setScale(0.04);
-        this.grupoSom.setInteractive();
 
     }
 }
