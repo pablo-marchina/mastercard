@@ -79,6 +79,8 @@ Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em 
 
 Os principais clientes da Mastercard Incorporated não são os consumidores finais, mas sim bancos emissores, instituições financeiras e grandes adquirentes. Essas organizações movimentam altos volumes financeiros e, portanto, possuem poder de negociação sobre taxas, contratos e condições comerciais. 
 
+O poder de barganha está sujeito ao tipo de cliente Mastercard. Bancos emissores, por terem relativa facilidade de trocar de bandeiras, apresentam alto poder de negociação e exigem da bandeira incentivos comerciais e suporte tecnológico para manter a parceria. Por outro lado, as empresas credenciadoras e adquirentes (empresas de maquininha) não podem simplesmente deixar de oferecer determinadas bandeiras sem comprometer a aceitação dos estabelecimentos comerciais e perder clientes devido a falta de compatibilidade e cobertura de mercado, o que diminui o seu poder de barganha.
+
 Esse poder tende a se ampliar diante de propostas legislativas como o Credit Card Competition Act, que prevê que bancos com mais de US$100 bilhões em ativos ofereçam aos comerciantes alternativas de redes além das tradicionais (The Credit Card Competition Act 2023, Durbin). Caso implementada, tal medida pode reduzir parcialmente o poder estrutural exercido pela Mastercard e pela Visa, ao aumentar as opções disponíveis no mercado. 
 
 Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As taxas pagas às redes de pagamento atingiram aproximadamente US$187,2 bilhões no último ano (Statista, Dezembro 2025), configurando-se como o segundo maior custo operacional do varejo. Considerando que as taxas de intercâmbio normalmente variam entre 2% e 3% do valor da transação (Banco Central do Brasil, Janeiro 2026), mesmo reduções aparentemente pequenas produzem impactos financeiros relevantes quando aplicadas a grandes volumes de vendas.
@@ -287,17 +289,17 @@ Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um p
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais, e entregar feedbacks imediatos sobre acertos e erros.
+Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Nosso jogo não possui personagens definidos. Entretanto, a pessoa que está jogando se torna o “personagem principal”, à medida que responde perguntas em primeira pessoa em cada fase, para ir avançando em um enredo de vida até chegar à aposentadoria. Dessa forma, para podermos buscar uma maior identificação da maioria da população brasileira, desenvolvemos a sequência do enredo do jogo de modo que o papel que o jogador assume seja um perfil com o qual grande parte das pessoas possa se identificar o máximo possível.
+Nosso jogo não possui personagens definidos. Entretanto, a pessoa que está jogando se torna o “personagem principal”, à medida que responde perguntas em primeira pessoa em cada fase, para ir avançando em um enredo de vida até chegar à aposentadoria. Dessa forma, para podermos buscar uma maior identificação da maioria da população brasileira, desenvolvemos a sequência do enredo do jogo de modo que o papel que o jogador assume seja um perfil com o qual grande parte das pessoas possa se identificar o máximo possível, considerando diferentes realidades socioeconômicas presentes no Brasil.
 
-Além disso, a própria estrutura de jogo escolhida por nós foi pensada de forma a interessar diferentes públicos-alvo de diferentes idades. Escolhemos o estilo de jogo de Trivia narrativa pensando, principalmente, naqueles que são nosso principal, mas não único, foco: pessoas iniciando sua vida financeira ou que ainda a estão consolidando. Essa escolha de estilo se sustenta por um relatório feito pela ESA em 2024, no qual é afirmado que cerca de 84% desse grupo em que focamos (representados por Gen Z e Millennials) concordam que os jogos ajudam na estimulação mental e na melhora de habilidades cognitivas.
+Além disso, a própria estrutura de jogo escolhida por nós foi pensada de forma a interessar diferentes públicos-alvo de diferentes idades. Escolhemos o estilo de jogo de Trivia narrativa pensando, principalmente, naqueles que são nosso principal, mas não único, foco: pessoas iniciando sua vida financeira ou que ainda a estão consolidando. Essa escolha de estilo se sustenta por um relatório feito pela ESA em 2024, no qual é afirmado que cerca de 84% desse grupo em que focamos (representados por Gen Z e Millennials) concordam que os jogos ajudam na estimulação mental e na melhora de habilidades cognitivas, o que reforça a adequação do formato ao público-alvo definido.
 
-Outra nuance de nosso jogo que busca a inclusão é a plataforma em que ele é jogado. Nosso jogo está sendo desenvolvido para a plataforma mobile (tablets e celulares), visto que essa é a plataforma mais utilizada pelos jogadores, como comprovado pelo mesmo relatório da ESA de 2024, que mostra que 78% dos usuários utilizam dessa plataforma.
+Outra nuance de nosso jogo que busca a inclusão é a plataforma em que ele é jogado. Nosso jogo está sendo desenvolvido para a plataforma mobile (tablets e celulares), visto que essa é a plataforma mais utilizada pelos jogadores, como comprovado pelo mesmo relatório da ESA de 2024, que mostra que 78% dos usuários utilizam dessa plataforma, além de dialogar com dados da PNAD Contínua, que apontam o telefone celular como principal meio de acesso à internet no Brasil, favorecendo maior equidade digital e ampliação do alcance do projeto.
 
-Dentre as medidas tomadas visando à inclusão, também se destaca a organização e escolha dos elementos da tela. Além de termos organizado o jogo de um modo que ele seja intuitivo de se jogar e proporcione um aprendizado fácil de ser assimilado, que abrange diferentes níveis de conhecimento prévio (Separação por nível “Iniciante”, “Intermediário” e “Avançado”), também nos preocupamos com as cores utilizadas, se atentando ao contraste entre elas, de modo que o texto e os elementos sejam facilmente compreendidos e legíveis em qualquer máquina, independente da sua capacidade de gerar imagem.
+Dentre as medidas tomadas visando à inclusão, também se destaca a organização e escolha dos elementos da tela. Além de termos organizado o jogo de um modo que ele seja intuitivo de se jogar e proporcione um aprendizado fácil de ser assimilado, que abrange diferentes níveis de conhecimento prévio (Separação por nível “Iniciante”, “Intermediário” e “Avançado”), também nos preocupamos com as cores utilizadas, se atentando ao contraste entre elas, de modo que o texto e os elementos sejam facilmente compreendidos e legíveis em qualquer máquina, independente da sua capacidade de gerar imagem, seguindo princípios de acessibilidade e equidade no design digital.
 
 Por último, algo que planejamos implementar futuramente em nosso jogo são questões de acessibilidade, como um modo daltônico, visando garantir que esse grupo consiga usufruir do jogo de forma plena e, consequentemente, ter sua experiência potencializada.
 
@@ -454,11 +456,11 @@ A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cen
 *Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | Posicionar o jogo na tela inicial (inicialScene) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (carregamentoScene)
-2 | Posicionar o jogador na tela de carregamento (carregamentoScene) | Esperar 1,5 segundos | O jogo deve redirecionar para a tela do jogador (jogadorScene)
-3 | Posicionar o jogo na tela do jogador (jogadorScene) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exbido corretamente na caixa de inserção
-4 | Estar na tela do jogador (jogadorScene) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (diffScene)
-5 | Posicionar o jogo na tela das dificuldades (diffScene) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela do jogador (jogadorscene)
+1 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento)
+2 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
+3 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exbido corretamente na caixa de inserção
+4 | Estar na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
+5 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
