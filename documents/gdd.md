@@ -357,7 +357,7 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
 
 <img src="../assets/Concept_Art.jpeg">
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
