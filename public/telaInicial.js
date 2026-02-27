@@ -5,20 +5,20 @@ class TelaInicial extends Phaser.Scene {
 
     // Carregamento dos assets (imagens) necessários para a tela inicial
     preload() {
-        this.load.image('logo', 'assets/image 1.png');
+        this.load.image('logo', 'assets/logo.png');
         this.load.image('masterclass', 'assets/masterclass.png');
-        this.load.image('elipse', 'assets/Ellipse 4.png');
-        this.load.image('branco', 'assets/branco-2.jpg');
-        this.load.image('botao', 'assets/Rectangle 1.png');
-        this.load.image('fundo', 'assets/fundo-azul1.png');
+        this.load.image('elipse', 'assets/elipse.png');
+        this.load.image('branco', 'assets/branco.jpg');
+        this.load.image('botao', 'assets/retangulo.png');
+        this.load.image('fundo', 'assets/fundo_azul.png');
         this.load.image('volume', 'assets/volume.png');
-        this.load.image('sound-off', 'assets/sound-off.png');
+        this.load.image('sound-off', 'assets/sound_off.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
 
-        // Fundo principal (imagem de background)
+        // Imagem de background
         this.add.image(182.5, 300, 'fundo').setScale(1);
         // Sobreposição clara
         this.add.image(182.5, 300, 'branco').setScale(3);
@@ -124,8 +124,8 @@ class TelaInicial extends Phaser.Scene {
         });
 
         // Ícone de volume
-        this.soundButton = this.add.image(300, 55, 'volume').setScale(0.04);
-        this.soundButton.setInteractive();
+        this.grupoSom = this.add.image(300, 55, 'volume').setScale(0.04);
+        this.grupoSom.setInteractive();
 
     }
 }
