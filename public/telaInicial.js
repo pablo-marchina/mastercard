@@ -11,6 +11,8 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('botao', 'assets/retangulo.png');
         this.load.image('fundo', 'assets/fundo_azul.png');
+        this.load.image('som', 'assets/som.png');
+        this.load.image('som_desligado', 'assets/som_desligado.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
@@ -121,5 +123,17 @@ class TelaInicial extends Phaser.Scene {
             });
         });
 
+        this.somBotao = this.add.image(300, 55, 'som').setScale(0.04);
+        this.somBotao.setInteractive();
+
+        this.somBotao.on('pointerdown', () => {
+
+            if (this.somBotao.texture.key === 'som') {
+                this.somBotao.setTexture('som_desligado').setScale(0.04);
+            } else {
+                this.somBotao.setTexture('som').setScale(0.04);
+            }
+        });
+        
     }
 }
