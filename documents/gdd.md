@@ -456,12 +456,14 @@ A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cen
 *Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento)
-2 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
-3 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exbido corretamente na caixa de inserção
-4 | Estar na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
-5 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
-
+1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve na tela inicial (telaInicial) com todas as funcionalidades
+2 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento)
+3 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | As animações devm funcionar e o jogo deve redirecionar para a tela para inserir o nome (telaNome)
+4 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exibido corretamente na caixa de inserção
+5 | Estar na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
+6 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
+7 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de fases (telaTrilha)
+8 | Posicionar o jogo na tela do menu de fases (telaTrilha) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
 ### 5.2.1 Registros de testes
