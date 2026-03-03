@@ -155,7 +155,7 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 -Requisitos necessários para o desenvolvimento do jogo.
 
-    - Desenvolver o jogo para mobile
+    - Desenvolver o jogo para WebMobile
     
     - Criar um menu de início
         - Inserir nome do jogo
@@ -252,8 +252,7 @@ Dessa forma, o nível intermediário só se torna acessível após a finalizaç�
 Jogo de trívia narrativo.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
-
-Mobile(Smartphones e Tablets).
+WebMobile.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
