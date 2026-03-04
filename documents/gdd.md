@@ -289,6 +289,7 @@ Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um p
 ### 3.2.2. Non-Playable Characters (NPC)
 
 Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
+<img src="../assets/wink.png">
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
