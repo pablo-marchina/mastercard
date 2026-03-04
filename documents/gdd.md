@@ -310,7 +310,7 @@ O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A exper
 
 O ambiente principal do jogo é um mapa em formato de trilha, inspirado na progressão visual de *Candy Crush*. As fases são representadas por "Ilhas da Vida" ou pontos sequenciais interconectados. Estas ilhas possuem designs diferentes e condizentes com a temática de "caminho da vida", agrupando cards de perguntas baseadas em situações reais do cotidiano financeiro.
 
-*VOU COLOCAR A IMAGEM DAS ILHAS
+<img scr=../assets/tela-trilhas.png>
 
 Abaixo estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
 
@@ -351,8 +351,6 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
 *Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
 
 ### 3.3.4. Concept Art (sprint 2)
-
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
 
 <img src="../assets/Concept_Art.jpeg">
 
