@@ -404,11 +404,12 @@ Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
+O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. Abaixo estão detalhadas as formas de controle e as consequências de cada comando:
+| Comando | Ação do Jogador | Consequência no Jogo |
+| :--- | :--- | :--- |
+| **Toque Simples** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
+| **Seleção de Alternativa**| Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo (R$); se incorreta, fica vermelho e exibe o feedback educativo. |
 
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
-
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
