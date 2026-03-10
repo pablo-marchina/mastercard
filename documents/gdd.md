@@ -249,7 +249,7 @@ Dessa forma, o nível intermediário só se torna acessível após a finalizaç�
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-Jogo de trívia narrativo.
+Nosso jogo se enquadra no gênero de trívia narrativo, visto que se trata de um jogo de perguntas e respostas, com uma progressão entre as fases e questões que narram uma história de vida, com o jogador se colocando no lugar da vida dessa pessoa.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 WebMobile.
