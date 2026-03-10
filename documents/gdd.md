@@ -394,7 +394,7 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="assets/Gameflow.png" alt="Gameflow do jogo" width="600">
+<img src="../assets/gameflow_corrigido.png">
 
 ## 3.6. Regras do jogo (sprint 3)
 
