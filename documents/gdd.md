@@ -252,7 +252,8 @@ Dessa forma, o nível intermediário só se torna acessível após a finalizaç�
 Nosso jogo se enquadra no gênero de trívia narrativo, visto que se trata de um jogo de perguntas e respostas, com uma progressão entre as fases e questões que narram uma história de vida, com o jogador se colocando no lugar da vida dessa pessoa.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
-WebMobile.
+
+Nosso jogo foi desenvolvido para a plataforma WebMobile, pois, dessa maneira, conseguimos desenvolver o jogo para ser utilizado no celular, tornando-o mais acessível ao público, e, mais especificamente, no navegador, por questões técnicas.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
