@@ -249,10 +249,11 @@ Dessa forma, o nível intermediário só se torna acessível após a finalizaç�
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-Jogo de trívia narrativo.
+Nosso jogo se enquadra no gênero de trívia narrativo, visto que se trata de um jogo de perguntas e respostas, com uma progressão entre as fases e questões que narram uma história de vida, com o jogador se colocando no lugar da vida dessa pessoa.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
-WebMobile.
+
+Nosso jogo foi desenvolvido para a plataforma WebMobile, pois, dessa maneira, conseguimos desenvolver o jogo para ser utilizado no celular, tornando-o mais acessível ao público, e, mais especificamente, no navegador, por questões técnicas.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
@@ -290,6 +291,8 @@ Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um p
 
 Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
 
+<img src="../assets/wink.png">
+
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
 Nosso jogo não possui personagens definidos. Entretanto, a pessoa que está jogando se torna o “personagem principal”, à medida que responde perguntas em primeira pessoa em cada fase, para ir avançando em um enredo de vida até chegar à aposentadoria. Dessa forma, para podermos buscar uma maior identificação da maioria da população brasileira, desenvolvemos a sequência do enredo do jogo de modo que o papel que o jogador assume seja um perfil com o qual grande parte das pessoas possa se identificar o máximo possível, considerando diferentes realidades socioeconômicas presentes no Brasil.
@@ -310,7 +313,7 @@ O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A exper
 
 O ambiente principal do jogo é um mapa em formato de trilha, inspirado na progressão visual de *Candy Crush*. As fases são representadas por "Ilhas da Vida" ou pontos sequenciais interconectados. Estas ilhas possuem designs diferentes e condizentes com a temática de "caminho da vida", agrupando cards de perguntas baseadas em situações reais do cotidiano financeiro.
 
-*VOU COLOCAR A IMAGEM DAS ILHAS
+<img src="../assets/tela.trilhas.png">
 
 Abaixo estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
 
@@ -352,9 +355,7 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
-
-<img src="../assets/Concept_Art.jpeg">
+<img src="assets/Concept_Art_Atualizada.jpg">
 
 Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
 
@@ -394,7 +395,7 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="assets/Gameflow.png" alt="Gameflow do jogo" width="600">
+<img src="../assets/gameflow_corrigido.png">
 
 ## 3.6. Regras do jogo (sprint 3)
 
@@ -404,11 +405,14 @@ Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
-
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
-
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
+O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. Abaixo estão detalhadas as formas de controle e as consequências de cada comando:
+| Comando | Ação do Jogador | Consequência no Jogo |
+| :--- | :--- | :--- |
+| **Toque Simples (Tap)** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
+| **Seleção de Alternativa**| Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo (R$); se incorreta, fica vermelho e exibe o feedback educativo. |
+| **Acionamento do Guia** | Tocar no ícone do robô **Wink**. | Ativa um balão de fala com uma dica pedagógica, alterando o status da questão para "ajudado" (Amarelo) e reduzindo o prêmio. |
+| **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Carrega a fase correspondente à idade/etapa financeira, desde que a anterior tenha sido concluída. |
+| **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres para definir o nome do usuário no perfil. |
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
