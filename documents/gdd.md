@@ -241,9 +241,9 @@ Em termos de perfil comportamental, o jogo atende usuários que valorizam aprend
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-No jogo Masterclass, o avanço do jogador ocorre por meio de uma progressão estruturada que combina a conclusão de níveis e o desempenho nas situações propostas ao longo da experiência. O usuário inicia sua jornada obrigatoriamente no nível iniciante, seguindo um design pensado de forma pedagógica para garantir a construção gradual do conhecimento financeiro. A progressão é estritamente sequencial, exigindo que o jogador conclua todas as perguntas do estágio atual e alcance um desempenho necessár, validado pelo sistema de pontuação, para que o próximo desafio seja liberado.
+O objetivo do Masterclass é promover o desenvolvimento da educação financeira dos jogadores por meio de um jogo com situações imersivas que simulam decisões recorrentes que ocorrem ao longo da vida. O objetivo do jogo é que ao final da experiência, o jogador tenha um de como funcionam as diferentes formas de pagamentos, cartões de crédito, débito e pré-pago, e compreender a dimensão das consequências de suas decisões financeiras. O jogo procura incentivar o pensamento crítico e a tomada de decisão consciente, ajudando o usuário em sua vida financeira, ensinando conceitos importantes da educação financeira.
 
-Dessa forma, o nível intermediário só se torna acessível após a finalização do iniciante, e o nível expert só é desbloqueado após a conclusão do intermediário. O jogador avança pelas fases demonstrando evolução no entendimento dos conceitos financeiros trabalhados, que são sempre baseados em exemplos práticos do dia a dia. A vitória e a conclusão do jogo são atingidas quando todos os níveis de dificuldade são superados, representando não apenas o término das etapas mecânicas, mas a consolidação do aprendizado construído durante todo o jogo.
+Assim, o sucesso do jogo é quando o jogador termina a experiência com maior conhecimento sobre o funcionamento dos meios de pagamento e maior capacidade de tomar decisões financeiras conscientes, mostrando que aprendizado adquirido durante o jogo pode ser usado para situações reais.
 
 ## 2.2. Características do Jogo (sprint 2)
 
