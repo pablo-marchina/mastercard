@@ -354,7 +354,7 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
 
 ### 3.3.4. Concept Art (sprint 2)
 
-<img src="../assets/Concept_Art.jpeg">
+<img src="Concept_Art_Nova.pdf">
 
 Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
 
