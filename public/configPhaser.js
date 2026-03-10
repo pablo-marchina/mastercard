@@ -1,24 +1,25 @@
 // Código de inicialização do jogo: carrega fonte, cria jogo Phaser e registra cenas.
-window.onload = function () {  
+window.onload = function () {
     // Configurações principais do Phaser
     const config = {
-    type: Phaser.AUTO,
-    width: 365, // largura do canvas
-    height: 600, // altura do canvas
-    scene: [] // as cenas serão adicionadas abaixo
-};
+        type: Phaser.AUTO,
+        width: 365, // largura do canvas
+        height: 600, // altura do canvas
+        scene: [] // as cenas serão adicionadas abaixo
+    };
 
-// Carrega a fonte personalizada antes de iniciar o jogo
-document.fonts.load("16px 'Inclusive Sans'").then(() => {
+    // Carrega a fonte personalizada antes de iniciar o jogo
+    document.fonts.load("16px 'Inclusive Sans'").then(() => {
         // Cria a instância do jogo
         const game = new Phaser.Game(config);
 
         // Adiciona as cenas ao jogo
-        game.scene.add('telaInicial', TelaInicial);   
+        game.scene.add('telaInicial', TelaInicial);
         game.scene.add('telaCarregamento', TelaCarregamento);
         game.scene.add('telaNome', TelaNome);
         game.scene.add('telaDificuldade', TelaDificuldade);
         game.scene.add('telaTrilha', TelaTrilha);
+        game.scene.add('telaCreditos', TelaCreditos);
 
         // Define qual cena será iniciada primeiro
         game.scene.start('telaInicial');

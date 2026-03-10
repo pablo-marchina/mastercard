@@ -12,7 +12,7 @@ class TelaDificuldade extends Phaser.Scene {
         this.load.image('cadeado', 'assets/cadeado.png');
         this.load.image('cadeado_branco', 'assets/cadeado_branco.png');
         this.load.image('lista', 'assets/lista.png');
-        this.load.image('conta', 'assets/conta.png'); 
+        this.load.image('perfil', 'assets/perfil.png');
         this.load.image('voltar', 'assets/voltar.png');
         this.load.image('retangulo', 'assets/retangulo_2.png');
     }
@@ -25,7 +25,7 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Background
         this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 5, 'retangulo').setScale(4);
+        this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
 
         // Criação container cartão intermediário
         const cartaoIntermediario = this.add.container(-100, 400);
@@ -99,10 +99,10 @@ class TelaDificuldade extends Phaser.Scene {
             });
         });
 
-        this.add.image(50, 55, 'lista').setScale(0.8);
-        this.add.image(315, 55, 'conta').setScale(0.8);
-        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive().on('pointerdown', () => {
-                this.scene.start('telaNome');
+        this.add.image(40, 45, 'lista').setScale(0.65);
+        this.add.image(315, 45, 'perfil').setScale(0.1);
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            this.scene.start('telaNome');
         });
 
         // Criand cartão iniciante
@@ -154,7 +154,7 @@ class TelaDificuldade extends Phaser.Scene {
             `Olá, ${nome}!`,
             {
                 fontFamily: 'Inclusive Sans',
-                fontSize: '35px',
+                fontSize: '28px',
                 color: '#000000',
                 resolution: 2,
                 align: 'center',
@@ -164,7 +164,7 @@ class TelaDificuldade extends Phaser.Scene {
 
         const textoPergunta = this.add.text(
             this.cameras.main.centerX,
-            172,
+            185,
             'Qual trilha deseja seguir?',
             {
                 fontFamily: 'Inclusive Sans',

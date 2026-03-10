@@ -5,13 +5,20 @@ class TelaTrilha extends Phaser.Scene {
 
     // Preload: assets locais desta cena
     preload() {
-        this.load.image('branco', 'assets/branco.jpg');
-        this.load.image('lista', 'assets/lista.png');
+        this.load.image('fundo_mapa', 'assets/mapatrilha.png');
+        this.load.image('icone_lista', 'assets/lista_branca.png');
         this.load.image('voltar', 'assets/voltar.png');
-        this.load.image('retangulo', 'assets/retangulo_2.png');
-        this.load.image('perfil', 'assets/perfil.png');
+        this.load.image('retangulo_2', 'assets/retangulo_2.png');
+
+        // Mantendo o circulo para os níveis temporários, se precisar
         this.load.image('circulo', 'assets/circulo.png');
-        this.load.image('linha', 'assets/linha.png');
+
+        // Carregando as imagens dos níveis (parts)
+        this.load.image('part_01', 'assets/part_01.png');
+        this.load.image('part_02', 'assets/part_02.png');
+        this.load.image('part_03', 'assets/part_03.png');
+        this.load.image('part_04', 'assets/part_04.png');
+        this.load.image('part_05', 'assets/part_05.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
@@ -20,104 +27,84 @@ class TelaTrilha extends Phaser.Scene {
         // Recuperação do nome do player do registry
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
-        // Background
-        this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 5, 'retangulo').setScale(4);
-        this.add.image(50, 55, 'lista').setScale(0.8);
-        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
-            this.scene.start('telaDificuldade');
-        });
+        // Fundo do Mapa ajustado para o tamanho da tela
+        const fundo = this.add.image(182.5, 300, 'fundo_mapa').setDisplaySize(365, 600);
+        // Cabeçalho (Fundo Vermelho Escuro)
+        const barraTopo = this.add.image(182.5, 45, 'retangulo_2').setDisplaySize(365, 90).setDepth(10);
+        // Ícone do Menu (Esquerda) (trilha.png)
+        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+            .setInteractive({ useHandCursor: true })
+            .on('pointerdown', () => {
+                // Adicione a ação do menu aqui se precisar
+                console.log("Menu clicado");
+            });
 
-        this.add.image(50, 160, 'perfil').setScale(0.2)
-
-        // Nome do jogador
-        const textoNome = this.add.text(100, 120, `${nome}`, {
+        // Saldo / Reais (Direita)
+        const textoSaldo = this.add.text(320, 45, `R$ 0`, {
             fontFamily: 'Inclusive Sans',
-            fontSize: '24px',
-            color: '#000000',
-            resolution: 2,
-        });
-
-        // Idade ou outras informações
-        const textoIdade = this.add.text(100, 150, `18 anos`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '18px',
-            color: '#000000',
-            resolution: 2,
-        });
-
-        // Dificuldade atual do jogador
-        const textoDificuldade = this.add.text(100, 170, `Iniciante`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '18px',
-            color: '#000000',
-            resolution: 2,
-        });
-
-        // Dinheiro
-        const textoSaldo = this.add.text(280, 40, `R$ 0`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '24px',
+            fontSize: '20px',
             color: '#ffffff',
             resolution: 2,
-        });
+        }).setOrigin(1, 0.5).setDepth(11); // setOrigin(1, 0.5) alinha à direita
 
+        // Botão de voltar provisório (Canto inferior direito)
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            this.scene.start('telaDificuldade');
+        }).setDepth(12);
 
-        this.add.image(182, 297, 'linha').setScale(0.5).setDepth(1);
-        this.add.image(182, 360, 'linha').setScale(0.5).setDepth(1).setFlip(true);
-        this.add.image(182, 427, 'linha').setScale(0.5).setDepth(1);
+        // Adicionando os níveis (parts) na trilha
+        // Os valores de X e Y foram estimados baseados no fundo da tela (365x600)
 
+        // Função auxiliar para adicionar efeito de "mexer" ao passar o mouse
+        const adicionarEfeitoHover = (item) => {
+            item.on('pointerover', () => {
+                this.tweens.add({
+                    targets: item,
+                    scale: 0.25, // Aumenta um pouco
+                    duration: 200,
+                    ease: 'Power2'
+                });
+            });
 
-        // Cada nível tem a imagem do circulo, um emoji e um nível
-        // Círculo 1 (Nível 1)
-        const circulo1Image = this.add.image(100, 270, 'circulo').setScale(0.15).setDepth(2);
-        const circulo1Icon = this.add.text(100, 270, "💳", { fontSize: '28px' }).setOrigin(0.5).setDepth(3);
-        const circulo1Label = this.add.text(80, 285, `Nível 1`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
-            color: '#000000',
-            resolution: 2,
-        }).setDepth(4);
+            item.on('pointerout', () => {
+                this.tweens.add({
+                    targets: item,
+                    scale: 0.22, // Volta ao normal
+                    duration: 200,
+                    ease: 'Power2'
+                });
+            });
 
-        // Círculo 2 (Nível 2)
-        const circulo2Image = this.add.image(265, 325, 'circulo').setScale(0.15).setDepth(2);
-        const circulo2Icon = this.add.text(265, 325, "👨‍🎓", { fontSize: '28px' }).setOrigin(0.5).setDepth(3);
-        const circulo2Label = this.add.text(245, 340, `Nível 2`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
-            color: '#000000',
-            resolution: 2,
-        }).setDepth(4);
+            item.on('pointerdown', () => {
+                this.tweens.add({
+                    targets: item,
+                    scale: 0.20, // Efeito de clique (encolhe)
+                    duration: 100,
+                    yoyo: true,
+                    ease: 'Power2'
+                });
+            });
+        };
 
-        // Círculo 3 (Nível 3)
-        const circulo3Image = this.add.image(100, 395, 'circulo').setScale(0.15).setDepth(2);
-        const circulo3Icon = this.add.text(100, 395, "🙎‍♂️", { fontSize: '28px' }).setOrigin(0.5).setDepth(3);
-        const circulo3Label = this.add.text(80, 410, `Nível 3`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
-            color: '#000000',
-            resolution: 2,
-        }).setDepth(4);
+        // 1. Inferior Esquerdo (início da trilha)
+        const part1 = this.add.image(90, 490, 'part_01').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        adicionarEfeitoHover(part1);
 
-        // Círculo 4 (Nível 4)
-        const circulo4Image = this.add.image(265, 460, 'circulo').setScale(0.15).setDepth(2);
-        const circulo4Icon = this.add.text(265, 460, "🏣", { fontSize: '28px' }).setOrigin(0.5).setDepth(3);
-        const circulo4Label = this.add.text(245, 475, `Nível 4`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
-            color: '#000000',
-            resolution: 2,
-        }).setDepth(4);
+        // 2. Centro-Direita
+        const part2 = this.add.image(165, 430, 'part_02').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        adicionarEfeitoHover(part2);
 
-        // Círculo 5 (Nível 5)
-        const circulo5Image = this.add.image(100, 525, 'circulo').setScale(0.15).setDepth(2);
-        const circulo5Icon = this.add.text(100, 525, "🏝️", { fontSize: '28px' }).setOrigin(0.5).setDepth(3);
-        const circulo5Label = this.add.text(80, 540, `Nível 5`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
-            color: '#000000',
-            resolution: 2,
-        }).setDepth(4);
+        // 3. Centro-Esquerda
+        const part3 = this.add.image(90, 350, 'part_03').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        adicionarEfeitoHover(part3);
+
+        // 4. Superior Esquerda
+        const part4 = this.add.image(65, 240, 'part_04').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        adicionarEfeitoHover(part4);
+
+        // 5. Superior Centro-Direita (topo da trilha)
+        const part5 = this.add.image(235, 175, 'part_05').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        adicionarEfeitoHover(part5);
 
     }
 };

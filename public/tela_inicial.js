@@ -9,7 +9,7 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('masterclass', 'assets/masterclass.png');
         this.load.image('elipse', 'assets/elipse.png');
         this.load.image('branco', 'assets/branco.jpg');
-        this.load.image('botao', 'assets/retangulo.png');
+        this.load.image('botao', 'assets/retangulo_2.png');
         this.load.image('fundo', 'assets/fundo_azul.png');
         this.load.image('som', 'assets/som.png');
         this.load.image('som_desligado', 'assets/som_desligado.png');
@@ -56,7 +56,7 @@ class TelaInicial extends Phaser.Scene {
 
         // A logo principal primeiro é adicionada fora da vista e depois faz tween de entrada
         // Adiciona imagem do logo deslocada pra baixo
-        const logo = this.add.image(width / 2, height / 2 - 100, 'logo');
+        const logo = this.add.image(width / 2, height / 2 - 50, 'logo');
         logo.setAlpha(0);
         logo.y += 50;
 
@@ -69,35 +69,40 @@ class TelaInicial extends Phaser.Scene {
             ease: 'Power1'
         });
 
-        // Adiciona a imagem masterclass deslocada pra baixo
-        const masterclass = this.add.image(width / 2, height / 2 + 100, 'masterclass').setScale(0.8);
-        logo.setAlpha(0);
-        logo.y += 110;
+        // Adiciona a imagem masterclass deslocada pra baixo um tiquinho
+        const masterclass = this.add.image(width / 2, height / 2 + 60, 'masterclass').setScale(1.0).setAlpha(0);
 
-        // Entrada para masterclass que usa a posição da logo como referência
+        // Entrada para masterclass
         this.tweens.add({
             targets: masterclass,
-            y: logo.y - 50,
+            y: masterclass.y - 30, // Sobe para height / 2 + 30
             alpha: 1,
             duration: 2000,
+            delay: 500, // Entra um pouco depois da logo
             ease: 'Power1'
         });
 
-        // Cria a imagem de fundo do botão
-        let botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
+        // Cria a imagem de fundo do botão com bordas arredondadas (estilo pílula)
+        let graphics = this.make.graphics();
+        graphics.fillStyle(0xB60000, 1); // Vermelho Masterclass
+        graphics.fillRoundedRect(0, 0, 180, 50, 25); // x, y, largura, altura, raio (25 = pílula)
+        graphics.generateTexture('botao_jogar', 180, 50);
+
+        let botaoImg = this.add.image(0, 0, 'botao_jogar');
 
         // Cria o texto centralizado dentro do botão
         let botaoTexto = this.add.text(0, -3, 'Jogar', {
             fontFamily: 'Inclusive Sans',
-            fontSize: '24px',
+            fontSize: '22px', // Diminuí um pouco a fonte também
             color: '#ffffff',
+            resolution: 2,
         }).setOrigin(0.5);
 
         // Cria um container que agrupa a imagem e o texto para animar os dois em conjunto
-        let botao = this.add.container(width / 2, height / 2 + 100, [botaoImg, botaoTexto]);
+        let botao = this.add.container(width / 2, height / 2 + 110, [botaoImg, botaoTexto]);
 
-        // Define o tamanho interativo do container que vai ser igual o tamanho da imagem do botão
-        botao.setSize(botaoImg.width, botaoImg.height);
+        // Define o tamanho interativo do container
+        botao.setSize(180, 50);
         botao.setInteractive({ useHandCursor: true });
 
         // Animação pulsante contínua do botão
@@ -119,12 +124,47 @@ class TelaInicial extends Phaser.Scene {
                 yoyo: true,
                 onComplete: () => {
                     this.scene.start('telaCarregamento');
-                 }
+                }
+            });
+        });
+
+        // --- BOTÃO CRÉDITOS ---
+        let botaoCreditosTexto = this.add.text(0, -3, 'Créditos', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '22px',
+            color: '#B60000',
+            resolution: 2,
+        }).setOrigin(0.5);
+
+        let botaoCreditos = this.add.container(width / 2, height / 2 + 170, [botaoCreditosTexto]);
+        botaoCreditos.setSize(180, 50);
+        botaoCreditos.setInteractive({ useHandCursor: true });
+
+        // Animação pulsante do botão créditos
+        this.tweens.add({
+            targets: botaoCreditos,
+            scale: 1.05,
+            duration: 800,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
+
+        // Efeito de clique no botão créditos
+        botaoCreditos.on('pointerdown', () => {
+            this.tweens.add({
+                targets: botaoCreditos,
+                scale: 0.9,
+                duration: 100,
+                yoyo: true,
+                onComplete: () => {
+                    this.scene.start('telaCreditos');
+                }
             });
         });
 
         this.somBotao = this.add.image(300, 55, 'som').setScale(0.04);
-        this.somBotao.setInteractive();
+        this.somBotao.setInteractive({ useHandCursor: true });
 
         this.somBotao.on('pointerdown', () => {
 
@@ -134,6 +174,6 @@ class TelaInicial extends Phaser.Scene {
                 this.somBotao.setTexture('som').setScale(0.04);
             }
         });
-        
+
     }
 }

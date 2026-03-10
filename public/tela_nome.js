@@ -8,15 +8,16 @@ class TelaNome extends Phaser.Scene {
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('retangulo', 'assets/retangulo_2.png');
         this.load.image('lista', 'assets/lista_branca.png');
-        this.load.image('botao', 'assets/retangulo.png');
+        this.load.image('botao', 'assets/retangulo_2.png');
+        this.load.image('voltar', 'assets/voltar.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
         // Background
         this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 5, 'retangulo').setScale(4);
-        this.add.image(50, 55, 'lista').setScale(0.8);
+        this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
+        this.add.image(40, 45, 'lista').setScale(0.65);
 
         const textoTitulo = this.add.text(
             this.cameras.main.centerX,
@@ -81,17 +82,33 @@ class TelaNome extends Phaser.Scene {
             delay: 2100
         });
 
-        // Criação container para fazer o botão
-        const botaoImg = this.add.image(0, 0, 'botao').setScale(1.2);
-        const botaoTexto = this.add.text(0, 0, 'Continuar', {
+        // Criação container para fazer o botão com bordas arredondadas (estilo pílula)
+        let graphics = this.make.graphics();
+        graphics.fillStyle(0xB60000, 1); // Vermelho Masterclass
+        graphics.fillRoundedRect(0, 0, 180, 50, 25); // x, y, largura, altura, raio (25 = pílula)
+        graphics.generateTexture('botao_continuar', 180, 50);
+
+        const botaoImg = this.add.image(0, 0, 'botao_continuar');
+        const botaoTexto = this.add.text(0, -2, 'Continuar', {
             fontFamily: 'Inclusive Sans',
             fontSize: '20px',
-            color: '#ffffff'
+            color: '#ffffff',
+            resolution: 2,
         }).setOrigin(0.5);
 
         const containerBotao = this.add.container(182.5, 540, [botaoImg, botaoTexto]);
-        containerBotao.setSize(botaoImg.width, botaoTexto.height);
+        containerBotao.setSize(180, 50);
         containerBotao.setInteractive({ useHandCursor: true });
+
+        // Botão de voltar (Canto inferior direito)
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            // remove a barra antes de trocar de cena
+            if (this.inputNome) {
+                this.inputNome.remove();
+                this.inputNome = null;
+            }
+            this.scene.start('telaInicial');
+        });
 
         // Remove a barra quando a cena for passar
         this.events.on('shutdown', () => {
@@ -139,6 +156,8 @@ class TelaNome extends Phaser.Scene {
         this.inputNome = document.createElement("input");
         this.inputNome.type = "text";
         this.inputNome.placeholder = "Digite aqui";
+        this.inputNome.maxLength = 15; // Limite de 15 caracteres
+        this.inputNome.style.textAlign = "center"; // Centralizar o texto dentro da barra
 
         // Calcula a posição real do tela na página do jogador
         const canvasBounds = this.game.canvas.getBoundingClientRect();
@@ -151,7 +170,7 @@ class TelaNome extends Phaser.Scene {
         this.inputNome.style.height = "45px";
         this.inputNome.style.border = "none";
         this.inputNome.style.borderRadius = "8px";
-        this.inputNome.style.paddingLeft = "15px";
+        this.inputNome.style.paddingLeft = "0"; // Removido para centralizar perfeitamente
         this.inputNome.style.fontSize = "18px";
         this.inputNome.style.background = "#d9d9d9";
 
