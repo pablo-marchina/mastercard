@@ -121,8 +121,8 @@ class TelaTrilha extends Phaser.Scene {
         const part4 = this.add.image(65, 240, 'part_04').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
         const estaLiberada4 = localStorage.getItem('liberado_ilha4') === 'true';
         if (estaLiberada4) {
-        part3.setInteractive({ useHandCursor: true });
-        part3.on('pointerdown', () => {
+        part4.setInteractive({ useHandCursor: true });
+        part4.on('pointerdown', () => {
             this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha4' });
             });
         }
@@ -132,8 +132,8 @@ class TelaTrilha extends Phaser.Scene {
         const part5 = this.add.image(235, 175, 'part_05').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
         const estaLiberada5 = localStorage.getItem('liberado_ilha5') === 'true';
         if (estaLiberada5) {
-        part3.setInteractive({ useHandCursor: true });
-        part3.on('pointerdown', () => {
+        part5.setInteractive({ useHandCursor: true });
+        part5.on('pointerdown', () => {
             this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha5' });
             });
         }

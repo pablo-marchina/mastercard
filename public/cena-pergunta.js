@@ -38,7 +38,7 @@ class CenaPergunta extends Phaser.Scene {
         this.montarQuestao();
         
 
-        this.add.image(50, 55, 'lista').setScale(0.8);
+    
 
     }
 
@@ -49,6 +49,8 @@ class CenaPergunta extends Phaser.Scene {
         const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
         this.add.image(182.5, 300, dados.fundo).setScale(0.226);
+
+        this.add.image(50, 55, 'lista').setScale(0.8);
 
    
         this.criarBotoes(dados);
@@ -89,7 +91,7 @@ class CenaPergunta extends Phaser.Scene {
           
         botao.setTint(0x009000);
 
-        const containerAcerto = this.add.container(182.5, 507);
+        const containerAcerto = this.add.container(182.5, 650);
 
         containerAcerto.setScale(0); 
         containerAcerto.setAlpha(0);
@@ -130,10 +132,19 @@ class CenaPergunta extends Phaser.Scene {
             ease: 'Back.easeOut'  // O efeito de "elástico" ao crescer
         });
 
+        this.tweens.add({
+            targets: this.cameras.main,
+            scrollY: 120, 
+            duration: 400,
+            ease: 'Power2'
+        });
+
         btnOk.on('pointerdown', () => {
         botao.clearTint();
+        this.cameras.main.scrollY = 0;
         containerAcerto.destroy(); 
         this.indiceQuestao++;
+        
 
         if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
         this.montarQuestao(); 
@@ -172,7 +183,7 @@ class CenaPergunta extends Phaser.Scene {
     botao.setTint(0xff0000);
     this.cameras.main.shake(200, 0.01);
 
-    const containerErro = this.add.container(182.5, 507).setScale(1.04);
+    const containerErro = this.add.container(182.5, 650).setScale(1.04);
 
     const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
@@ -196,6 +207,14 @@ class CenaPergunta extends Phaser.Scene {
         wordWrap: { width: 280 } 
     }).setOrigin(0.5);
 
+    this.tweens.add({
+            targets: this.cameras.main,
+            scrollY: 120, 
+            duration: 400,
+            ease: 'Power2'
+    });
+
+
     
     const btnOk = this.add.image(20, 50, 'ok-erro').setScale(0.32).setInteractive({ useHandCursor: true });
 
@@ -206,6 +225,7 @@ class CenaPergunta extends Phaser.Scene {
     btnOk.on('pointerdown', () => {
         botao.clearTint();
         containerErro.destroy(); 
+        this.cameras.main.scrollY = 0;
     });
 
    
