@@ -20,6 +20,8 @@ window.onload = function () {
         game.scene.add('telaDificuldade', TelaDificuldade);
         game.scene.add('telaTrilha', TelaTrilha);
         game.scene.add('telaCreditos', TelaCreditos);
+        game.scene.add('cenaPergunta', CenaPergunta);
+
 
         // Define qual cena será iniciada primeiro
         game.scene.start('telaInicial');

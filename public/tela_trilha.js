@@ -87,23 +87,56 @@ class TelaTrilha extends Phaser.Scene {
         };
 
         // 1. Inferior Esquerdo (início da trilha)
-        const part1 = this.add.image(90, 490, 'part_01').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        const part1 = this.add.image(90, 490, 'part_01').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+        // Envia o nome da ilha, o jogo resolve o resto
+        this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha1' });;
+        });
+
         adicionarEfeitoHover(part1);
 
         // 2. Centro-Direita
-        const part2 = this.add.image(165, 430, 'part_02').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        const part2 = this.add.image(165, 430, 'part_02').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
+        const estaLiberada2 = localStorage.getItem('liberado_ilha2') === 'true';
+        if (estaLiberada2) {
+        part2.setInteractive({ useHandCursor: true });
+        part2.on('pointerdown', () => {
+            this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha2' });
+            });
+        }
+    
         adicionarEfeitoHover(part2);
 
         // 3. Centro-Esquerda
-        const part3 = this.add.image(90, 350, 'part_03').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        const part3 = this.add.image(90, 350, 'part_03').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
+        const estaLiberada3 = localStorage.getItem('liberado_ilha3') === 'true';
+        if (estaLiberada3) {
+        part3.setInteractive({ useHandCursor: true });
+        part3.on('pointerdown', () => {
+            this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha3' });
+            });
+        }
         adicionarEfeitoHover(part3);
 
         // 4. Superior Esquerda
-        const part4 = this.add.image(65, 240, 'part_04').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        const part4 = this.add.image(65, 240, 'part_04').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
+        const estaLiberada4 = localStorage.getItem('liberado_ilha4') === 'true';
+        if (estaLiberada4) {
+        part3.setInteractive({ useHandCursor: true });
+        part3.on('pointerdown', () => {
+            this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha4' });
+            });
+        }
         adicionarEfeitoHover(part4);
 
         // 5. Superior Centro-Direita (topo da trilha)
-        const part5 = this.add.image(235, 175, 'part_05').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor: true });
+        const part5 = this.add.image(235, 175, 'part_05').setScale(0.22).setOrigin(0.5, 1).setDepth(2);
+        const estaLiberada5 = localStorage.getItem('liberado_ilha5') === 'true';
+        if (estaLiberada5) {
+        part3.setInteractive({ useHandCursor: true });
+        part3.on('pointerdown', () => {
+            this.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha5' });
+            });
+        }
         adicionarEfeitoHover(part5);
 
     }
