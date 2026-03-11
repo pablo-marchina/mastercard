@@ -29,7 +29,7 @@ window.onload = function () {
 
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('cenaPergunta', { modo: 'iniciante', ilha: 'ilha1' } );
+        game.scene.start('telaInicial' );
     });
 };
 
