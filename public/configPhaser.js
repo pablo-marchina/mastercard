@@ -3,9 +3,14 @@ window.onload = function () {
     // Configurações principais do Phaser
     const config = {
         type: Phaser.AUTO,
-        width: 365, // largura do canvas
-        height: 600, // altura do canvas
-        scene: [] // as cenas serão adicionadas abaixo
+        backgroundColor: '#000000',
+        scale: {
+        mode: Phaser.Scale.FIT, // Mantém a proporção do celular
+        autoCenter: Phaser.Scale.NONE, // <-- MUDE AQUI! Desliga a "briga"
+        width: 365,
+        height: 600,
+    },
+    scene: []
     };
 
     // Carrega a fonte personalizada antes de iniciar o jogo

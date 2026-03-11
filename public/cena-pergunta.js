@@ -193,7 +193,7 @@ class CenaPergunta extends Phaser.Scene {
         fontSize: '14px',
         color: '#000000', 
         align: 'center',
-        wordWrap: { width: 300 } 
+        wordWrap: { width: 280 } 
     }).setOrigin(0.5);
 
     

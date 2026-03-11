@@ -5,17 +5,23 @@
     <!-- Usando a biblioteca de fontes do google para fazer o download dá fonte que será usada no jogo-->
     <link href="https://fonts.googleapis.com/css2?family=Inclusive Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
     <title>Masterclass</title>
+    
 
     <style>
-        /*Definições globais do estilo da tela para o desenvolvimento.*/
         body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100vw;
+        margin: 0;
+        background-color: #000000; /* <-- ISSO DEIXA A TELA INTEIRA PRETA */
+        overflow: hidden;
+        }
+        canvas {
+        display: block;
         }
     </style>
 </head>
