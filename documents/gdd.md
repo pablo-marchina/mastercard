@@ -239,6 +239,8 @@ Em termos de perfil comportamental, o jogo atende usuários que valorizam aprend
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
 
+Nesta seção 2, serão apresentados alguns detalhes do jogo, como o objetivo para o qual foi construído, detalhando os efeitos que o jogo provocará, bem como as características mais técnicas do jogo, a exemplo do gênero, a plataforma, o número de jogadores, as inspirações e o tempo para completá-lo.
+
 ## 2.1. Objetivos do Jogo (sprint 2)
 
 O objetivo do Masterclass é promover o desenvolvimento da educação financeira dos jogadores por meio de um jogo com situações imersivas que simulam decisões recorrentes que ocorrem ao longo da vida. O objetivo do jogo é que ao final da experiência, o jogador tenha um de como funcionam as diferentes formas de pagamentos, cartões de crédito, débito e pré-pago, e compreender a dimensão das consequências de suas decisões financeiras. O jogo procura incentivar o pensamento crítico e a tomada de decisão consciente, ajudando o usuário em sua vida financeira, ensinando conceitos importantes da educação financeira.

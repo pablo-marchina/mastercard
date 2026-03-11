@@ -147,40 +147,57 @@ class TelaNome extends Phaser.Scene {
             });
         });
 
-        // Centralização da barra
-        // Propriedades do posicionamento 
-        const posXcentro = 182.5;  // posição cenralizada
-        const posYinput = 450;     // posição vertical
-
+       // --- Centralização Dinâmica da Barra de Nome ---
+        
         // Cria a barra
         this.inputNome = document.createElement("input");
         this.inputNome.type = "text";
         this.inputNome.placeholder = "Digite aqui";
-        this.inputNome.maxLength = 15; // Limite de 15 caracteres
-        this.inputNome.style.textAlign = "center"; // Centralizar o texto dentro da barra
-
-        // Calcula a posição real do tela na página do jogador
-        const canvasBounds = this.game.canvas.getBoundingClientRect();
-
-        // Estilizando a barra e ficar conectada com a cena
+        this.inputNome.maxLength = 15;
+        this.inputNome.style.textAlign = "center";
+        
+        // Estilos base (coisas que não mudam com o tamanho da tela)
         this.inputNome.style.position = "absolute";
-        this.inputNome.style.left = (canvasBounds.left + posXcentro - 120) + "px";
-        this.inputNome.style.top = (canvasBounds.top + posYinput) + "px";
-        this.inputNome.style.width = "240px";
-        this.inputNome.style.height = "45px";
         this.inputNome.style.border = "none";
         this.inputNome.style.borderRadius = "8px";
-        this.inputNome.style.paddingLeft = "0"; // Removido para centralizar perfeitamente
-        this.inputNome.style.fontSize = "18px";
         this.inputNome.style.background = "#d9d9d9";
+        this.inputNome.style.paddingLeft = "0";
+        this.inputNome.style.outline = "none"; // Tira a borda azul ao clicar
 
-        // Atualiza posição da barra
-        this.scale.on('resize', () => {
-            const newBounds = this.game.canvas.getBoundingClientRect();
-            this.inputNome.style.left = (newBounds.left + posXcentro - 120) + "px";
-            this.inputNome.style.top = (newBounds.top + posYinput) + "px";
-        });
+        // Adiciona a barra no corpo do documento
+        document.body.appendChild(this.inputNome);
 
+        // Função mágica para recalcular a posição baseada na escala atual do jogo
+        const posicionarInput = () => {
+            if (!this.inputNome) return;
+
+            const canvasBounds = this.game.canvas.getBoundingClientRect();
+            
+            // Descobre o quanto o Phaser esticou a tela (largura atual / largura original)
+            const scaleX = canvasBounds.width / 365;
+            const scaleY = canvasBounds.height / 600;
+
+            // Medidas originais que você queria no Phaser (365x600)
+            const larguraBase = 240;
+            const alturaBase = 45;
+            const xBase = 182.5 - (larguraBase / 2); // Centralizado
+            const yBase = 450; 
+
+            // Aplica a escala nas medidas em CSS
+            this.inputNome.style.left = (canvasBounds.left + (xBase * scaleX)) + "px";
+            this.inputNome.style.top = (canvasBounds.top + (yBase * scaleY)) + "px";
+            this.inputNome.style.width = (larguraBase * scaleX) + "px";
+            this.inputNome.style.height = (alturaBase * scaleY) + "px";
+            
+            // Escala também a fonte, usando a menor proporção para não vazar
+            this.inputNome.style.fontSize = (18 * Math.min(scaleX, scaleY)) + "px";
+        };
+
+        // Chama a função a primeira vez para posicionar logo que a cena abre
+        posicionarInput();
+
+        // Faz o input acompanhar caso o jogador gire o celular ou redimensione a janela
+        this.scale.on('resize', posicionarInput);
         // Adiciona a barra no corpo do documento
         document.body.appendChild(this.inputNome);
     }
