@@ -12,17 +12,22 @@
     <style>
         body {
         display: flex;
-        justify-content: center;
-        align-items: center;
+        justify-content: center; /* Mantém centralizado nos lados (PC) */
+        align-items: flex-start; /* Joga para o topo absoluto */
         height: 100vh;
         width: 100vw;
         margin: 0;
-        background-color: #000000; /* <-- ISSO DEIXA A TELA INTEIRA PRETA */
+        padding: 0;
+        background-color: #000000;
         overflow: hidden;
         }
+
         canvas {
         display: block;
+        margin: 0 !important; /* O !important proíbe o Phaser de empurrar o jogo para baixo */
+        padding: 0;
         }
+        
     </style>
 </head>
 
