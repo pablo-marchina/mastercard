@@ -59,11 +59,11 @@ class CenaPergunta extends Phaser.Scene {
     criarBotoes(dados) {
         dados.alternativas.forEach((texto, index) => {
             const x = 182.5; 
-            const y = 370 + (index * 85);
+            const y = 350 + (index * 85);
 
             const container = this.add.container(x, y);
             const bg = this.add.image(0, 0, 'fundo-opcao').setScale(1.02, 1.2).setInteractive({ useHandCursor: true });
-            const txt = this.add.text(0, 0, texto, { 
+            const txt = this.add.text(0, -5, texto, { 
                 fontFamily: 'Inclusive Sans',
                 fontSize: '13px', 
                 color: '#000',
