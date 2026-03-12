@@ -431,7 +431,7 @@ Em termos de jogo, a primeira versão entrega uma estrutura funcional composta p
 
 A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
-<img src="../assets/tela_jogo1.png">
+<img src="../assets/tela_jogo.jpeg">
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
@@ -457,7 +457,7 @@ A progressão ocorre por meio de ilhas temáticas com conjuntos de cinco pergunt
 
 Como próximos passos para a continuidade do desenvolvimento, o projeto focará na imersão através da adição do NPC mentor "Wink", na integração de efeitos sonoros, na implementação de um sistema de pontuação financeira que reage às escolhas do jogador e, por fim, no polimento visual com uma tela de configurações e transições fluidas entre todas as interfaces do jogo.
 
-<img src="../assets/tela_jogo2.jpeg">
+<img src="../assets/tela_jogo1.png">
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
