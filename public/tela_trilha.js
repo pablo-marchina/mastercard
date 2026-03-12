@@ -170,7 +170,7 @@ class TelaTrilha extends Phaser.Scene {
                     // 2. Agora sim, enviamos o pacote com a vírgula e as chaves {}
                     this.scene.start('cenaPergunta', {
                         ilha: ilhaEscolhida,
-                        modo: 'iniciante'
+                        modo: 'iniciante' //mudar isso aqui depois rapaziada
                     });
                     
                 }
