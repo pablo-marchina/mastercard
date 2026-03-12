@@ -5,12 +5,14 @@ window.onload = function () {
         type: Phaser.AUTO,
         backgroundColor: '#000000',
         scale: {
-        mode: Phaser.Scale.FIT, 
-        autoCenter: Phaser.Scale.NONE, 
-        width: 365,
-        height: 600,
-    },
+            mode: Phaser.Scale.FIT, 
+            autoCenter: Phaser.Scale.NONE, 
+            width: 365,
+            height: 600,
+        },
+
     scene: []
+
     };
 
     // Carrega a fonte personalizada antes de iniciar o jogo

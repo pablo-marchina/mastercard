@@ -4,14 +4,17 @@ class ContextoFacil extends Phaser.Scene {
     }
 
     preload() {
+
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('retangulo', 'assets/retangulo_2.png');
         this.load.image('lista', 'assets/lista_branca.png');
         this.load.image('botao', 'assets/retangulo_2.png');
         this.load.image('voltar', 'assets/voltar.png');
+
     }
 
     create() {
+
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
         this.add.image(40, 45, 'lista').setScale(0.65);
@@ -91,6 +94,11 @@ class ContextoFacil extends Phaser.Scene {
             color: '#ffffff',
             resolution: 2,
         }).setOrigin(0.5);
+
+
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            this.scene.start('telaDificuldade');
+        }).setDepth(12);
 
         const containerBotao = this.add.container(182.5, 530, [botaoImg, botaoTexto]);
         containerBotao.setSize(180, 50);
