@@ -34,16 +34,14 @@ class CenaPergunta extends Phaser.Scene {
     create() {
 
         const ordemIlhas = ['ilha1', 'ilha2', 'ilha3', 'ilha4', 'ilha5'];
+    
+
+        this.montarQuestao();
 
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
         this.scene.start('telaTrilha');
         });
         
-
-        this.montarQuestao();
-        
-
-    
 
     }
 
@@ -53,10 +51,10 @@ class CenaPergunta extends Phaser.Scene {
 
         const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
+
         this.add.image(182.5, 300, dados.fundo).setScale(0.226);
 
         this.add.image(50, 55, 'lista').setScale(0.8);
-
    
         this.criarBotoes(dados);
     }
@@ -64,7 +62,7 @@ class CenaPergunta extends Phaser.Scene {
     criarBotoes(dados) {
         dados.alternativas.forEach((texto, index) => {
             const x = 182.5; 
-            const y = 350 + (index * 85);
+            const y = 330 + (index * 85);
 
             const container = this.add.container(x, y);
             const bg = this.add.image(0, 0, 'fundo-opcao').setScale(1.02, 1.2).setInteractive({ useHandCursor: true });
@@ -157,24 +155,22 @@ class CenaPergunta extends Phaser.Scene {
         if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
         this.montarQuestao(); 
         } else {
-        // --- É AQUI QUE O SAVE VAI ---
-        
-        // 1. Salva a conclusão da ilha atual
-        localStorage.setItem('concluido_' + this.ilha, 'true');
-        
-        // 2. Lógica para liberar a próxima (ex: ilha1 -> ilha2)
-        if (this.ilha === 'ilha1') {
-            localStorage.setItem('liberado_ilha2', 'true');
-        } else if (this.ilha === 'ilha2') {
-            localStorage.setItem('liberado_ilha3', 'true');
-        } else if (this.ilha === 'ilha3') {
-            localStorage.setItem('liberado_ilha4', 'true');
-        } else if (this.ilha === 'ilha4') {
-            localStorage.setItem('liberado_ilha5', 'true');
-        }
+           
+            let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', '')); 
+            
+          
+            let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
 
-        // 3. Volta para a trilha
-        this.scene.start('telaTrilha'); 
+            if (numeroIlhaAtual >= nivelMaximoAlcancado) {
+                this.registry.set('nivelDesbloqueado', numeroIlhaAtual); 
+            }
+
+            localStorage.setItem('concluido_' + this.ilha, 'true');
+            if (this.ilha === 'ilha1') {
+                localStorage.setItem('liberado_ilha2', 'true');
+            } 
+            
+            this.scene.start('telaTrilha'); 
 
         }
 

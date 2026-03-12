@@ -148,7 +148,6 @@ class TelaNome extends Phaser.Scene {
         });
 
         // Centralização da barra
-        // Propriedades do posicionamento 
         const posXcentro = 182.5;  // posição cenralizada
         const posYinput = 450;     // posição vertical
 
@@ -159,26 +158,48 @@ class TelaNome extends Phaser.Scene {
         this.inputNome.maxLength = 15; // Limite de 15 caracteres
         this.inputNome.style.textAlign = "center"; // Centralizar o texto dentro da barra
 
-        // Calcula a posição real do tela na página do jogador
-        const canvasBounds = this.game.canvas.getBoundingClientRect();
+        // Função para atualizar a posição da barra
+        const updateInputPosition = () => {
+            const canvasBounds = this.game.canvas.getBoundingClientRect();
+
+            // Fator de escala caso o canvas seja redimensionado pelo navegador
+            const scaleX = canvasBounds.width / 365;
+            const scaleY = canvasBounds.height / 600;
+
+            // Posição absoluta no documento (incluindo scroll)
+            const left = canvasBounds.left + window.scrollX + (posXcentro * scaleX) - (120 * scaleX);
+            const top = canvasBounds.top + window.scrollY + (posYinput * scaleY);
+
+            this.inputNome.style.left = left + "px";
+            this.inputNome.style.top = top + "px";
+            this.inputNome.style.width = (240 * scaleX) + "px";
+            this.inputNome.style.height = (45 * scaleY) + "px";
+            this.inputNome.style.fontSize = (18 * scaleY) + "px";
+        };
 
         // Estilizando a barra e ficar conectada com a cena
         this.inputNome.style.position = "absolute";
-        this.inputNome.style.left = (canvasBounds.left + posXcentro - 120) + "px";
-        this.inputNome.style.top = (canvasBounds.top + posYinput) + "px";
-        this.inputNome.style.width = "240px";
-        this.inputNome.style.height = "45px";
         this.inputNome.style.border = "none";
         this.inputNome.style.borderRadius = "8px";
-        this.inputNome.style.paddingLeft = "0"; // Removido para centralizar perfeitamente
-        this.inputNome.style.fontSize = "18px";
+        this.inputNome.style.paddingLeft = "0";
         this.inputNome.style.background = "#d9d9d9";
+        this.inputNome.style.zIndex = "10";
 
-        // Atualiza posição da barra
-        this.scale.on('resize', () => {
-            const newBounds = this.game.canvas.getBoundingClientRect();
-            this.inputNome.style.left = (newBounds.left + posXcentro - 120) + "px";
-            this.inputNome.style.top = (newBounds.top + posYinput) + "px";
+        // Inicializa posição
+        updateInputPosition();
+
+        // Atualiza posição da barra em eventos de redimensionamento e scroll
+        this.scale.on('resize', updateInputPosition);
+        window.addEventListener('scroll', updateInputPosition);
+
+        // Re-posiciona quando ganhar foco para garantir que está no lugar certo após teclado abrir
+        this.inputNome.addEventListener('focus', () => {
+            setTimeout(updateInputPosition, 100);
+        });
+
+        // Limpeza ao sair da cena
+        this.events.once('shutdown', () => {
+            window.removeEventListener('scroll', updateInputPosition);
         });
 
         // Adiciona a barra no corpo do documento

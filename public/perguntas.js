@@ -1,7 +1,5 @@
 const perguntas = {
-    // =========================================================================
-    // NÍVEL: INICIANTE
-    // =========================================================================
+ 
     iniciante: {
         ilha1: [
             { fundo: 'iniciante_i1_q1', alternativas: ['Gasta seu dinheiro no churrasco', 'Você vai no hambúrguer', 'Você vai ao hambúrguer com seus amigos'], correta: 2, feedback: ['Nem sempre gastar tudo de uma vez é a melhor opção. Pense no equilíbrio entre felicidade e gasto!', 'Ótimo! Você se divertiu e ainda guardou dinheiro. Isso é equilíbrio financeiro!'] },
