@@ -91,6 +91,9 @@ class CenaPergunta extends Phaser.Scene {
           
         botao.setTint(0x009000);
 
+        const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
+        bloqueador.setInteractive();
+
         const containerAcerto = this.add.container(182.5, 650);
 
         containerAcerto.setScale(0); 
@@ -143,6 +146,7 @@ class CenaPergunta extends Phaser.Scene {
         botao.clearTint();
         this.cameras.main.scrollY = 0;
         containerAcerto.destroy(); 
+        bloqueador.destroy();
         this.indiceQuestao++;
         
 
@@ -181,6 +185,10 @@ class CenaPergunta extends Phaser.Scene {
     respostaErrada(botao) {
     
     botao.setTint(0xff0000);
+
+    const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
+    bloqueador.setInteractive();
+
     this.cameras.main.shake(200, 0.01);
 
     const containerErro = this.add.container(182.5, 650).setScale(1.04);
@@ -226,6 +234,7 @@ class CenaPergunta extends Phaser.Scene {
         botao.clearTint();
         containerErro.destroy(); 
         this.cameras.main.scrollY = 0;
+        bloqueador.destroy();
     });
 
    
