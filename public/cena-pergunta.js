@@ -28,11 +28,16 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('ok-acerto', 'assets/ok-acerto.png');
         this.load.image('certo', 'assets/certo.png');
         this.load.image('fundo-opcao', 'assets/fundoopcao.png');
+        this.load.image('voltar', 'assets/voltar.png');
     }
 
     create() {
 
         const ordemIlhas = ['ilha1', 'ilha2', 'ilha3', 'ilha4', 'ilha5'];
+
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+        this.scene.start('telaTrilha');
+        });
         
 
         this.montarQuestao();
@@ -89,7 +94,7 @@ class CenaPergunta extends Phaser.Scene {
 
     respostaCorreta(botao) {
           
-        botao.setTint(0x009000);
+        botao.setTint(0x00FF00);
 
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
         bloqueador.setInteractive();
@@ -143,7 +148,6 @@ class CenaPergunta extends Phaser.Scene {
         });
 
         btnOk.on('pointerdown', () => {
-        botao.clearTint();
         this.cameras.main.scrollY = 0;
         containerAcerto.destroy(); 
         bloqueador.destroy();
@@ -176,15 +180,11 @@ class CenaPergunta extends Phaser.Scene {
 
         });
 
-        this.time.delayedCall(500, () => {
-        botao.clearTint();
-        });
-
     }
 
     respostaErrada(botao) {
     
-    botao.setTint(0xff0000);
+    botao.setTint(0xE63946);
 
     const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
     bloqueador.setInteractive();
@@ -237,9 +237,6 @@ class CenaPergunta extends Phaser.Scene {
         bloqueador.destroy();
     });
 
-   
-    this.time.delayedCall(500, () => {
-        botao.clearTint();
-    });
+
     }
 }

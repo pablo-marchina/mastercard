@@ -5,8 +5,8 @@ window.onload = function () {
         type: Phaser.AUTO,
         backgroundColor: '#000000',
         scale: {
-        mode: Phaser.Scale.FIT, // Mantém a proporção do celular
-        autoCenter: Phaser.Scale.NONE, // <-- MUDE AQUI! Desliga a "briga"
+        mode: Phaser.Scale.FILL, 
+        autoCenter: Phaser.Scale.NONE, 
         width: 365,
         height: 600,
     },
@@ -24,12 +24,13 @@ window.onload = function () {
         game.scene.add('telaNome', TelaNome);
         game.scene.add('telaDificuldade', TelaDificuldade);
         game.scene.add('telaTrilha', TelaTrilha);
+        game.scene.add('contextoFacil', ContextoFacil);
         game.scene.add('telaCreditos', TelaCreditos);
         game.scene.add('cenaPergunta', CenaPergunta);
 
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('telaInicial' );
+        game.scene.start('contextoFacil' );
     });
 };
 
