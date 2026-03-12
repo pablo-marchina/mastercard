@@ -30,7 +30,7 @@ window.onload = function () {
 
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('telaInicial' );
+        game.scene.start('telaInicial');
     });
 };
 
