@@ -142,7 +142,7 @@ class TelaDificuldade extends Phaser.Scene {
 
                     // quando o fade terminar troca de cena
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('telaTrilha');
+                        this.scene.start('contextoFacil');
                     });
                 }
             });
