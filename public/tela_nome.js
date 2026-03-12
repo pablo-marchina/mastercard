@@ -28,7 +28,7 @@ class TelaNome extends Phaser.Scene {
                 fontSize: '27px',
                 color: '#000000',
                 align: 'center',
-                wordWrap: { width: 320 }
+                wordWrap: { width: 320 } // Garante que o texto não ultrapasse a largura da tela
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
@@ -111,6 +111,7 @@ class TelaNome extends Phaser.Scene {
         });
 
         // Remove a barra quando a cena for passar
+        // Como o input é um elemento HTML externo ao Phaser precisamos removê-lo manualmente
         this.events.on('shutdown', () => {
             if (this.inputNome) {
                 this.inputNome.remove();
@@ -130,16 +131,18 @@ class TelaNome extends Phaser.Scene {
 
                     if (nomeJogador !== "") {
                         this.registry.set('nomeJogador', nomeJogador);
+                        // O registry armazena o nome de forma global, e vai permitir que seja acessado de outras cenas
                     }
 
-                    // remove a barra
+                    // Remove a barra
                     if (this.inputNome) {
                         this.inputNome.remove();
                         this.inputNome = null;
                     }
 
-                    // inicia o fade da câmera e troca a cena quando terminar
+                    // Inicia o fade da câmera e troca a cena quando terminar
                     this.cameras.main.fadeOut(700);
+                    // Espera o fade acabar para passar de tela
                     this.cameras.main.once('camerafadeoutcomplete', () => {
                         this.scene.start('telaDificuldade');
                     });
@@ -174,7 +177,7 @@ class TelaNome extends Phaser.Scene {
         this.inputNome.style.fontSize = "18px";
         this.inputNome.style.background = "#d9d9d9";
 
-        // Atualiza posição da barra
+        // Se o usuário redimensionar o navegador a posição input HTML vai ser recalculada para continuar alinhada aos elementos da página
         this.scale.on('resize', () => {
             const newBounds = this.game.canvas.getBoundingClientRect();
             this.inputNome.style.left = (newBounds.left + posXcentro - 120) + "px";

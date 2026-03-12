@@ -30,9 +30,10 @@ class TelaCarregamento extends Phaser.Scene {
 
         // Atualiza o subtítulo para mostrar a animação
         this.time.addEvent({
-            delay: 200,
+            delay: 200, 
             loop: true,
             callback: () => {
+                // Reseta a string ao chegar em 3 pontos
                 pontos = pontos.length < 3 ? pontos + "." : "";
                 textoCarregando.setText("Carregando possibilidades" + pontos);
             }
@@ -62,19 +63,20 @@ class TelaCarregamento extends Phaser.Scene {
             ease: "Sine.easeInOut"
         });
 
-        // Troca de tela
+        // Mantém a tela de carregamento visível por pelo menos 1.5s antes de transicionar
         this.time.delayedCall(1500, () => {
-            this.scene.start('telaNome');
+            this.scene.start('telaNome'); // Encerra a cena e inicia a próxima
         });
 
         // Adição da barra de progresso
         const barraFundo = this.add.rectangle(182.5, 420, 250, 20, 0xcccccc);
         const barraProgresso = this.add.rectangle(60, 420, 0, 20, 0xB60000).setOrigin(0, 0.5);
+        // O setOrigin fixa o ponto de ancoragem na esquerda da barra, o que faz ela crescer para a direita
 
         // Tween que anima a largura da barra para preencher a barra de fundo
         this.tweens.add({
             targets: barraProgresso,
-            width: 250,
+            width: 250, // O valor final deve ser igual à largura da barraFundo
             duration: 1500,
             ease: 'Linear'
         });

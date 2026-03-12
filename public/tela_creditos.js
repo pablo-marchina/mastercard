@@ -21,6 +21,7 @@ class TelaCreditos extends Phaser.Scene {
 
         // Nome do desenvolvedor
         this.add.text(182.5, 330, 'FEITO POR:\n\nDAVI LOPES\nENZO FARIA\nLUCAS D\'ADDAZIO\nPABLO MARCHINA\nPIETRA FEITOZA\nRAFAEL ÂNGELO\nRAISSA NOBREGA', {
+            // O n/ quebra linhas dentro de um bloco
             fontFamily: 'Inclusive Sans',
             fontSize: '22px',
             color: '#FFFFFF',

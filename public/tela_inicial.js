@@ -1,5 +1,7 @@
+// Define a cena inicial estendendo a classe base do Phaser
 class TelaInicial extends Phaser.Scene {
     constructor() {
+        // inicializa a cena com uma chave única para referência no SceneManager
         super({ key: 'telaInicial' });
     };
 
@@ -26,6 +28,7 @@ class TelaInicial extends Phaser.Scene {
         // Ellipse de baixo animada com tween de subida e descida
         this.elipseBaixo = this.add.image(275, 500, 'elipse').setScale(0.7);
 
+        // Tween cria um movimento em loop (yoyo) infinito (repeat = -1)
         this.tweens.add({
             targets: this.elipseBaixo,
             y: this.elipseBaixo.y + 10,
@@ -34,7 +37,7 @@ class TelaInicial extends Phaser.Scene {
             duration: 1500,
             yoyo: true,
             repeat: -1,
-            ease: 'Sine.easeInOut'
+            ease: 'Sine.easeInOut' // Suaviza a aceleração e desaceleração do movimento
         });
 
         // Ellipse de cima girada e também animada
@@ -51,7 +54,8 @@ class TelaInicial extends Phaser.Scene {
             ease: 'Sine.easeInOut'
         });
 
-        // Ajudar na centralização
+        // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
+        
         const { width, height } = this.scale;
 
         // A logo principal primeiro é adicionada fora da vista e depois faz tween de entrada
@@ -82,11 +86,11 @@ class TelaInicial extends Phaser.Scene {
             ease: 'Power1'
         });
 
-        // Cria a imagem de fundo do botão com bordas arredondadas (estilo pílula)
+        // Uso da API de Graphics para criar uma textura arredondada, o que economiza memória por não necessitar carregar mais arquivos
         let graphics = this.make.graphics();
         graphics.fillStyle(0xB60000, 1); // Vermelho Masterclass
         graphics.fillRoundedRect(0, 0, 180, 50, 25); // x, y, largura, altura, raio (25 = pílula)
-        graphics.generateTexture('botao_jogar', 180, 50);
+        graphics.generateTexture('botao_jogar', 180, 50); // Converte o desenho em uma textura usável por objetos Image
 
         let botaoImg = this.add.image(0, 0, 'botao_jogar');
 
@@ -101,7 +105,7 @@ class TelaInicial extends Phaser.Scene {
         // Cria um container que agrupa a imagem e o texto para animar os dois em conjunto
         let botao = this.add.container(width / 2, height / 2 + 110, [botaoImg, botaoTexto]);
 
-        // Define o tamanho interativo do container
+        // Define a área de colisão do container para capturar eventos de mouse/ touch
         botao.setSize(180, 50);
         botao.setInteractive({ useHandCursor: true });
 
@@ -167,7 +171,7 @@ class TelaInicial extends Phaser.Scene {
         this.somBotao.setInteractive({ useHandCursor: true });
 
         this.somBotao.on('pointerdown', () => {
-
+            // Lógica de Toggle: verifica a chave da textura para aleternar entre os estados ligado/ desligado
             if (this.somBotao.texture.key === 'som') {
                 this.somBotao.setTexture('som_desligado').setScale(0.04);
             } else {

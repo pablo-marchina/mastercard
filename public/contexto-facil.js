@@ -27,14 +27,14 @@ class ContextoFacil extends Phaser.Scene {
                 align: 'center',
                 wordWrap: { width: 320 }
             }
-        ).setOrigin(0.5, 0.1).setAlpha(0);
+        ).setOrigin(0.5, 0.1).setAlpha(0); // Começa com Aplha 0 (invisível) para conseguirmos animar a sua entrada
 
         this.tweens.add({
             targets: textoTitulo,
             alpha: 1,
             y: 120,
             duration: 600,
-            delay: 500
+            delay: 500 // Ocorre depois de 500 milissegundos
         });
 
         const textoMeio = this.add.text(
@@ -92,10 +92,6 @@ class ContextoFacil extends Phaser.Scene {
             resolution: 2,
         }).setOrigin(0.5);
 
-
-
-        
-
         const containerBotao = this.add.container(182.5, 530, [botaoImg, botaoTexto]);
         containerBotao.setSize(180, 50);
         containerBotao.setInteractive({ useHandCursor: true });
@@ -103,8 +99,6 @@ class ContextoFacil extends Phaser.Scene {
             this.scene.start('telaTrilha');
 
         });
-
-
     }
 
 }
