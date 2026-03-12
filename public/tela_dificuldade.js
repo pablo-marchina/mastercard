@@ -28,7 +28,7 @@ class TelaDificuldade extends Phaser.Scene {
         this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
 
         // Criação container cartão intermediário
-        const cartaoIntermediario = this.add.container(-100, 400);
+        const cartaoIntermediario = this.add.container(450, 400);
 
         const intermediarioImage = this.add.image(0, 0, 'cartao_medio').setScale(0.3);
         const textoIntermediario = this.add.text(12, -8, 'Intermediário', {
@@ -54,7 +54,7 @@ class TelaDificuldade extends Phaser.Scene {
         });
 
         // Criando cartão avançado
-        const cartaoAvancado = this.add.container(-100, 500);
+        const cartaoAvancado = this.add.container(-100, 505);
 
         const avancadoImage = this.add.image(0, 0, 'cartao_dificil').setScale(0.3);
         const textoAvancado = this.add.text(0, -8, 'Avançado', {
