@@ -471,19 +471,31 @@ Como próximos passos para a continuidade do desenvolvimento, o projeto focará 
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
+*Nesta seção, estão registrados os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. As tabelas foram usadas para facilitar a organização.*
 
-*Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve na tela inicial (telaInicial) com todas as funcionalidades
-2 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento)
-3 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | As animações devm funcionar e o jogo deve redirecionar para a tela para inserir o nome (telaNome)
-4 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exibido corretamente na caixa de inserção
-5 | Estar na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
-6 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome)
-7 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de fases (telaTrilha)
-8 | Posicionar o jogo na tela do menu de fases (telaTrilha) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade)
+1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve na tela inicial (telaInicial) com todas as funcionalidades.
+2 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Créditos" | O jogo deve redirecionar para a tela de créditos (telaCreditos).
+3 | Posicionar o jogo na tela de créditos (telaCreditos) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela inicial (telaInicial).
+4 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento).
+5 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | As animações devem funcionar e o jogo deve redirecionar para a tela para inserir o nome (telaNome).
+6 | Posicionar o jogo na tela para inserir o nome (telaNome) | Esperar o texto todo aparecer | A caixa de inserção deve estar poscionada corretamente, sem tampar outros elementos.
+7 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exibido corretamente na caixa de inserção.
+8 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
+9 | Posicionar o jogo na tela para inserir o nome (telaNome) | Inserir o máximo de caracteres | A caixa deve travar em um máximo de 15 caracteres.
+10 | Posicionar o jogo na tela para inserir o nome (telaNome) | Não inserir caracteres | O nome do jogador na tela das dificuldades deve ser "Jogador".
+11 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Observar a posição dos textos e elementos | O nome inserido na caixa de inserção deve estar posicioando corretamente, sem tampar outros textos.
+12 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome).
+13 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de contexto do iniciante (contextoFacil).
+14 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
+15 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão "Continuar" | O jogo deve redirecionar para a tela da trilha (telaTrilha).
+16 | Posicionar o jogo na tela da trilha (telaTrilha) | Observar todos os elementos | A imagem de fundo deve estar carregada, o primeiro ícone de fase deve estar colorido e "pulando", enquanto os outros devem estar escuros.
+17 | Posicionar o jogo na tela da trilha (telaTrilha) | Clicar no ícone de fase que estiver pulando | O jogo deve redirecionar para a parte da perguntas (cenaPergunta).
+18 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma errada | Um pop-up deve aparecer com uma explicação e a tela atrás deve levantar, sendo possível ver as alternativas, além de um botão para responder novamente.
+19 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma correta | Um pop-up deve aparecer parabenizando o jogador, com um botão de próxima pergunta.
+20 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente e clicar no "próxima pergunta" | Uma pergunta deve aparecer e devem ser repetidos os testes 18,19 e 20, até o término da fase.
+
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
 ### 5.2.1 Registros de testes
