@@ -475,7 +475,7 @@ Como próximos passos para a continuidade do desenvolvimento, o projeto focará 
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Nesta seção, estão registrados os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. As tabelas foram usadas para facilitar a organização.*
+Nesta seção estão registrados os casos de teste que podem ser executados a qualquer momento para verificar o funcionamento e a integração das cenas do jogo. Cada teste é descrito em termos de pré-condição (estado em que o jogo deve estar para que o teste seja realizado), descrição passo a passo das ações a serem executadas, e pós-condição (estado esperado do jogo após o teste, que determina seu sucesso ou falha).
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
