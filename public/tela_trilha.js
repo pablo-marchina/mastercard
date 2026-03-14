@@ -92,7 +92,7 @@ class TelaTrilha extends Phaser.Scene {
 
         // Índice do nível desbloqueado (0 = primeiro nível da sequência)
         // No futuro, isso pode vir do registry ou de um banco de dados
-        this.unlockedLevel = this.registry.get('nivelDesbloqueado') || 0;
+        this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado') || 0;
 
         // Função para adicionar o efeito de "flutuar" (sobe e desce)
         const adicionarFlutuacao = (item) => {
@@ -108,12 +108,12 @@ class TelaTrilha extends Phaser.Scene {
 
         // Função para configurar o estado de cada nível
         const configurarNivel = (item, index) => {
-            if (index < this.unlockedLevel) {
+            if (index < this.nivelDesbloqueado) {
                 // Nível Completado
                 item.setAlpha(1);
                 item.clearTint();
                 item.setInteractive({ useHandCursor: true });
-            } else if (index === this.unlockedLevel) {
+            } else if (index === this.nivelDesbloqueado) {
                 // Nível Atual (Ativo)
                 item.setAlpha(1);
                 item.clearTint();
@@ -160,7 +160,7 @@ class TelaTrilha extends Phaser.Scene {
             item.on('pointerdown', () => {
                 
                 // Usando <= para o jogador poder rejogar fases que já passou!
-                if (index <= this.unlockedLevel) { 
+                if (index <= this.nivelDesbloqueado) { 
                     
                     // 1. Criamos a variável baseada no item que foi clicado
                     // Se clicou no index 0 (primeira fase), vira 'ilha1'
