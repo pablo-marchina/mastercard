@@ -401,7 +401,7 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ## 3.6. Regras do jogo (sprint 3)
 
-O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de cards de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos", ao concluir todas as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, sendo uma fase considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
+O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de cards de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos",  evitando o endividamento e desbloqueando níveis de dificuldade superiores (Intermediário e Expert) ao concluir todas as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, sendo uma fase considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
 
 Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que garante a recompensa total. Ele pode utilizar as dicas do robô Wink para facilitar a resposta, porém isso reduz a pontuação pela metade (Amarelo). Caso erre, o jogador perde saldo e fica retido na questão até que, após ler a explicação didática, consiga responder corretamente. Ao final, o sucesso é medido pela conquista dos cartões Mastercard baseados no saldo acumulado e na precisão das decisões financeiras tomadas ao longo da jornada.
 
