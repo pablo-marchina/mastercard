@@ -131,6 +131,8 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Mesma transição 
         cartaoIniciante.on('pointerdown', () => {
+        // Salva o modo escolhido no registry para ser usado pela cena de perguntas
+        this.registry.set('modoDificuldade', 'iniciante');
             this.tweens.add({
                 targets: cartaoIniciante,
                 scale: 0.2,
@@ -143,9 +145,9 @@ class TelaDificuldade extends Phaser.Scene {
                     // quando o fade terminar troca de cena
                     this.cameras.main.once('camerafadeoutcomplete', () => {
                         this.scene.start('contextoFacil');
-                    });
+                    })
                 }
-            });
+            })
         });
 
         const textoSaudacao = this.add.text(

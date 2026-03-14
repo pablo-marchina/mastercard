@@ -168,10 +168,13 @@ class TelaTrilha extends Phaser.Scene {
                     let ilhaEscolhida = 'ilha' + (index + 1); 
 
                     // 2. Agora sim, enviamos o pacote com a vírgula e as chaves {}
+                    // Recupera o modo de jogo selecionado pelo jogador no registry antes de iniciar a cena de perguntas
+                    const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
+
                     this.scene.start('cenaPergunta', {
                         ilha: ilhaEscolhida,
-                        modo: 'iniciante' //mudar isso aqui depois rapaziada
-                    });
+                        modo: modoSelecionado
+                    }); 
                     
                 }
             });
