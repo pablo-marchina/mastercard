@@ -46,6 +46,13 @@ class CenaPergunta extends Phaser.Scene {
         // limpa o que já existe (importante para a próxima pergunta)
         this.children.removeAll();
 
+        // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessá-los
+        if (!perguntas[this.modo] || !perguntas[this.modo][this.ilha]) {
+            console.error(`Modo "${this.modo}" ou ilha "${this.ilha}" não encontrados em perguntas.`);
+            this.scene.start('telaTrilha');
+        return;
+        }
+
         const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
 
