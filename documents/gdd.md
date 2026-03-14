@@ -395,7 +395,10 @@ O Masterclass utiliza interações baseadas em toque (touch) para dispositivos m
 | Comando | Ação do Jogador | Consequência no Jogo |
 | :--- | :--- | :--- |
 | **Toque Simples (Tap)** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
-| **Seleção de Alternativa**| Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo (R$), funcionalidade que será implementada na programação; se incorreta, fica vermelho e exibe o feedback educativo. |
+| **Seleção de Alternativa** | Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo (R$), funcionalidade que será implementada na programação; se incorreta, fica vermelho e exibe o feedback educativo. |
+| **Pop-up de Feedback** | Ler o pop-up exibido após a resposta. | Se incorreta, exibe explicação didática e botão para tentar novamente, com scroll para visualização simultânea da questão e das alternativas. Se correta, exibe parabenização e botão de próxima pergunta. Cliques na área externa ao pop-up são bloqueados.
+| **Acionamento do Wink** | Tocar no NPC Wink antes de responder. | Exibe uma dica contextual sobre a questão. O acerto após uso da dica resulta em metade da pontuação do acerto direto.
+| **Tela de Contexto** | Tocar no botão "Continuar" na tela de contexto da fase. | Situa o jogador no momento da vida correspondente à fase e redireciona para a tela da trilha.
 | **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Carrega a fase correspondente à idade/etapa financeira, desde que a anterior tenha sido concluída. |
 | **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres para definir o nome do usuário no perfil. |
 
