@@ -1,33 +1,34 @@
+// Cena do Phaser responsável por exibir as opções de dificuldade do jogo
 class TelaDificuldade extends Phaser.Scene {
     constructor() {
         super({ key: 'telaDificuldade' });
     }
 
-    // Preload: assets locais desta cena
+    // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
-        this.load.image('branco', 'assets/branco.jpg');
-        this.load.image('cartao_facil', 'assets/cartao_facil.png');
-        this.load.image('cartao_medio', 'assets/cartao_medio.png');
-        this.load.image('cartao_dificil', 'assets/cartao_dificil.png');
-        this.load.image('cadeado', 'assets/cadeado.png');
-        this.load.image('cadeado_branco', 'assets/cadeado_branco.png');
-        this.load.image('lista', 'assets/lista.png');
-        this.load.image('perfil', 'assets/perfil.png');
-        this.load.image('voltar', 'assets/voltar.png');
-        this.load.image('retangulo', 'assets/retangulo_2.png');
+        this.load.image('branco', 'assets/branco.jpg'); // Fundo branco
+        this.load.image('cartao_facil', 'assets/cartao_facil.png'); // Cartão nível iniciante
+        this.load.image('cartao_medio', 'assets/cartao_medio.png'); // Cartão nível intermediário
+        this.load.image('cartao_dificil', 'assets/cartao_dificil.png'); // Cartão nível avançado
+        this.load.image('cadeado', 'assets/cadeado.png'); // Cadeado escuro (níveis bloqueados)
+        this.load.image('cadeado_branco', 'assets/cadeado_branco.png'); // Cadeado claro (fundo escuro)
+        this.load.image('lista', 'assets/lista.png'); // Ícone de lista (menu)
+        this.load.image('perfil', 'assets/perfil.png'); // Ícone de perfil do jogador
+        this.load.image('voltar', 'assets/voltar.png'); // Botão de voltar
+        this.load.image('retangulo', 'assets/retangulo_2.png'); // Barra decorativa do topo da tela
     }
 
-    // Criação dos elementos da cena e configuração de interações/animações
+    // Create: monta todos os elementos visuais, animações e eventos da cena
     create() {
 
-        // Recuperação do nome do player do registry
+        // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
-        // Background
-        this.add.image(182.5, 300, 'branco');
-        this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
+        // Background do jogo
+        this.add.image(182.5, 300, 'branco'); // Fundo branco centralizado
+        this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90); // Barra decorativa do topo da tela
 
-        // Criação container cartão intermediário
+        // Criação do container do cartão intermediário
         const cartaoIntermediario = this.add.container(450, 400);
 
         const intermediarioImage = this.add.image(0, 0, 'cartao_medio').setScale(0.3);
@@ -41,10 +42,11 @@ class TelaDificuldade extends Phaser.Scene {
 
         cartaoIntermediario.add([intermediarioImage, textoIntermediario, cadeadoImage]);
 
-        // Deixar o container interativo e anima
+        // Define área clicável do container e ativa o cursor de mão
         cartaoIntermediario.setSize(200, 120);
         cartaoIntermediario.setInteractive({ useHandCursor: true });
 
+        // Animação de entrada
         this.tweens.add({
             targets: cartaoIntermediario,
             alpha: 1,
@@ -53,7 +55,7 @@ class TelaDificuldade extends Phaser.Scene {
             delay: 1000
         });
 
-        // Criando cartão avançado
+        // Criação do container do cartão avançado
         const cartaoAvancado = this.add.container(-100, 505);
 
         const avancadoImage = this.add.image(0, 0, 'cartao_dificil').setScale(0.3);
@@ -67,9 +69,11 @@ class TelaDificuldade extends Phaser.Scene {
 
         cartaoAvancado.add([avancadoImage, textoAvancado, cadeadoImage2]);
 
+        // Define área clicável do container e ativa o cursor de mão
         cartaoAvancado.setSize(200, 120);
         cartaoAvancado.setInteractive({ useHandCursor: true });
 
+        // Animação de entrada
         this.tweens.add({
             targets: cartaoAvancado,
             alpha: 1,
