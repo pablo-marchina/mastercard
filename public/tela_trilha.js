@@ -1,68 +1,67 @@
+// Cena do Phaser responsável por exibir o mapa de progresso do jogo, as ilhas 
 class TelaTrilha extends Phaser.Scene {
     constructor() {
         super({ key: 'telaTrilha' });
     }
 
-    // Preload: assets locais desta cena
+    // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
-        this.load.image('fundo_mapa', 'assets/tela.trilha.jpg');
-        this.load.image('icone_lista', 'assets/lista_branca.png');
-        this.load.image('voltar', 'assets/voltar.png');
-        this.load.image('retangulo_2', 'assets/retangulo_2.png');
+        this.load.image('fundo_mapa', 'assets/tela.trilha.jpg'); // Imagem de fundo do mapa
+        this.load.image('icone_lista', 'assets/lista_branca.png'); // Ícone de menu (para contraste com fundo escuro)
+        this.load.image('voltar', 'assets/voltar.png'); // Botão de voltar
+        this.load.image('retangulo_2', 'assets/retangulo_2.png'); // Barra decorativa do topo da tela
 
         // Mantendo o circulo para os níveis temporários, se precisar
         this.load.image('circulo', 'assets/circulo.png');
 
-        // Carregando as imagens dos níveis (parts)
-        this.load.image('part_01', 'assets/part_01.png');
-        this.load.image('part_02', 'assets/part_02.png');
-        this.load.image('part_03', 'assets/part_03.png');
-        this.load.image('part_04', 'assets/part_04.png');
-        this.load.image('part_05', 'assets/part_05.png');
-        this.load.image('part_06', 'assets/part_06.png');
+        // Assets visuais de cada nível da trilha
+        this.load.image('part_01', 'assets/part_01.png'); // Ícone calculadora
+        this.load.image('part_02', 'assets/part_02.png'); // Ícone banco
+        this.load.image('part_03', 'assets/part_03.png'); // Ícone brasão
+        this.load.image('part_04', 'assets/part_04.png'); // Ícone sinal de mais
+        this.load.image('part_05', 'assets/part_05.png'); // Ícone gráfico
+        this.load.image('part_06', 'assets/part_06.png'); // Ícone porquinho
     }
 
-    // Criação dos elementos da cena e configuração de interações/animações
+    // Create: monta todos os elementos visuais, animações e eventos da cena
     create() {
 
-        // Recuperação do nome do player do registry
+        // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
-        // Adiciona o fundo e ajusta para que a imagem preencha a tela inteira sem barras pretas
+        // Fundo do mapa: garante que a imagem preencha a tela inteira sem barras pretas
         const fundo = this.add.image(this.cameras.main.centerX, this.cameras.main.centerY, 'fundo_mapa');
         fundo.setDisplaySize(this.cameras.main.width, this.cameras.main.height);
-        // Cabeçalho (Fundo Vermelho Escuro)
+
+        // Barra decorativa do topo: garante que fique acima do fundo e dos níveis
         const barraTopo = this.add.image(182.5, 45, 'retangulo_2').setDisplaySize(365, 90).setDepth(10);
-        // Ícone do Menu (Esquerda) (trilha.png)
+
+        // Ícone de menu (canto superior esquerdo)
         this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                // Adicione a ação do menu aqui se precisar
                 console.log("Menu clicado");
             });
 
-        // Saldo / Reais (Direita)
+        // Texto de saldo no canto superior direito
         const textoSaldo = this.add.text(320, 45, `R$ 0`, {
             fontFamily: 'Inclusive Sans',
             fontSize: '20px',
             color: '#ffffff',
-            resolution: 2,
-        }).setOrigin(1, 0.5).setDepth(11); // setOrigin(1, 0.5) alinha à direita
+            resolution: 2, // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
+        }).setOrigin(1, 0.5).setDepth(11); // Ancora pela extremidade direita, então o texto cresce para a esquerda sem sair da tela
 
-        // Botão de voltar provisório (Canto inferior direito)
+        // Botão de voltar > retorna à tela de seleção de dificuldade
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaDificuldade');
         }).setDepth(12);
-
-        // Adicionando os níveis (parts) na trilha
-        // Os valores de X e Y foram estimados baseados no fundo da tela (365x600)
 
         // Função auxiliar para adicionar efeito de "mexer" ao passar o mouse
         const adicionarEfeitoHover = (item) => {
             item.on('pointerover', () => {
                 this.tweens.add({
                     targets: item,
-                    scale: 0.25, // Aumenta um pouco
+                    scale: 0.25, // pointerover > Aumenta um pouco ao passar o mouse
                     duration: 200,
                     ease: 'Power2'
                 });
@@ -71,7 +70,7 @@ class TelaTrilha extends Phaser.Scene {
             item.on('pointerout', () => {
                 this.tweens.add({
                     targets: item,
-                    scale: 0.22, // Volta ao normal
+                    scale: 0.22, // pointerout > Volta ao tamanho original ao tirar o mouse
                     duration: 200,
                     ease: 'Power2'
                 });
@@ -80,104 +79,220 @@ class TelaTrilha extends Phaser.Scene {
             item.on('pointerdown', () => {
                 this.tweens.add({
                     targets: item,
-                    scale: 0.20, // Efeito de clique (encolhe)
+                    scale: 0.20, // pointerdown > Encolhe ao clicar
                     duration: 100,
-                    yoyo: true,
+                    yoyo: true, // E volta, criando efeito de "aperto"
                     ease: 'Power2'
                 });
             });
         };
 
-        // --- LÓGICA DE DESBLOQUEIO E ANIMAÇÃO ---
+        // Lógica de desbloqueio e animação
 
-        // Índice do nível desbloqueado (0 = primeiro nível da sequência)
-        // No futuro, isso pode vir do registry ou de um banco de dados
+        // Índice do nível atual desbloqueado (0 = primeiro nível da sequência)
+        // No futuro pode vir de um banco de dados ou save local
         this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado') || 0;
 
-        // Função para adicionar o efeito de "flutuar" (sobe e desce)
+        // Função para adicionar o efeito de "flutuar" (sobe e desce infinitamente)
+        // Usada para indicar visualmente o próximo passo ao jogador
         const adicionarFlutuacao = (item) => {
             this.tweens.add({
                 targets: item,
-                y: item.y - 10,
+                y: item.y - 10, // Sobe 10px a partir da posição atual
                 duration: 1000,
-                ease: 'Sine.easeInOut',
-                yoyo: true,
-                loop: -1
+                ease: 'Sine.easeInOut', // Suaviza início e fim, deixando o movimento orgânico
+                yoyo: true, // Inverte automaticamente (desce de volta)
+                loop: -1 // Repete infinitamente
             });
         };
 
-        // Função para configurar o estado de cada nível
+        // Função que define o visual e a interatividade de cada nível
         const configurarNivel = (item, index) => {
             if (index < this.nivelDesbloqueado) {
-                // Nível Completado
+                // Nível já completado: aparência normal, pode ser rejogado
                 item.setAlpha(1);
                 item.clearTint();
                 item.setInteractive({ useHandCursor: true });
             } else if (index === this.nivelDesbloqueado) {
-                // Nível Atual (Ativo)
+                // Nível atual: aparência normal e flutuação para chamar atenção
                 item.setAlpha(1);
                 item.clearTint();
                 item.setInteractive({ useHandCursor: true });
                 adicionarFlutuacao(item); // Só o atual flutua
             } else {
-                // Nível Bloqueado
+                // Nível bloqueado: semi-transparente, cinza e sem interação
                 item.setAlpha(0.6);
                 item.setTint(0x888888);
-                item.setInteractive(false);
+                item.setInteractive(false); // Remove qualquer clique ou hover
             }
         };
 
-        // 1. Parte inferior esquerda (Asfalto principal - 2º na sequência)
-        const part1 = this.add.image(85, 415, 'part_01').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor : true });
-        adicionarEfeitoHover(part1);
+        // Adicionando os níveis na trilha
 
-        // 2. Início da trilha (Canto inferior - 1º na sequência - USANDO ASSET PART 6)
-        const part2 = this.add.image(200, 580, 'part_06').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor : true });
-        adicionarEfeitoHover(part2);
+        // Dados de cada nível: asset, posição x/y, ordem na sequência e texto do pop-up
+        // Para reposicionar ou adicionar um nível, basta editar aqui sem mexer no resto do código
+        const dadosNiveis = [
+            {
+                key: 'part_06', x: 200, y: 580, // 1º na sequência - início da trilha
+                titulo: 'Ilha 1 - Primeiro Cartão!',
+                descricao: 'Parabéns! Você acabou de completar 14 anos e ganhou seu primeiro cartão pré-pago da Mastercard.'
+            },
+            {
+                key: 'part_01', x: 85, y: 415, // 2º na sequência - asfalto inferior esquerdo
+                titulo: 'Ilha 2 - Calculadora',
+                descricao: 'Você aprendeu a organizar suas finanças e calcular seus gastos mensais.'
+            },
+            {
+                key: 'part_03', x: 230, y: 320, // 3º na sequência - centro-esquerda
+                titulo: 'Ilha 3 - Brasão',
+                descricao: 'Você conquistou seu brasão financeiro dominando os conceitos de poupança.'
+            },
+            {
+                key: 'part_04', x: 266, y: 216, // 4º na sequência - curva para a direita
+                titulo: 'Ilha 4 - Saúde',
+                descricao: 'Você aprendeu a importância de reservar dinheiro para emergências e saúde.'
+            },
+            {
+                key: 'part_05', x: 120, y: 170, // 5º na sequência - topo da trilha
+                titulo: 'Ilha 5 - Investimentos',
+                descricao: 'Parabéns! Você chegou ao topo dominando os fundamentos de investimentos.'
+            },
+        ];
 
-        // 3. Meio da trilha (Asfalto centro-esquerda - 3º na sequência)
-        const part3 = this.add.image(230, 320, 'part_03').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor : true });;
-        adicionarEfeitoHover(part3);
+        // Cria todos os níveis a partir dos dados acima, já na ordem correta da trilha
+        const sequenciaNiveis = dadosNiveis.map(({ key, x, y, titulo, descricao }, index) => {
+            const nivel = this.add.image(x, y, key)
+                .setScale(0.22)
+                .setOrigin(0.5, 1)
+                .setDepth(2)
+                .setInteractive({ useHandCursor: true }); // Ativa cliques e muda o cursor para mãozinha
 
-        // 4. Penúltima parte (Curva para a direita - 4º na sequência)
-        const part4 = this.add.image(266, 216, 'part_04').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor : true });;
-        adicionarEfeitoHover(part4);
+            adicionarEfeitoHover(nivel);
 
-        // 5. Final da trilha visível (Asfalto superior - 5º na sequência)
-        const part5 = this.add.image(120, 170, 'part_05').setScale(0.22).setOrigin(0.5, 1).setDepth(2).setInteractive({ useHandCursor : true });;
-        adicionarEfeitoHover(part5);
+            // Ao clicar no nível, exibe o pop-up com o resumo da ilha
+            nivel.on('pointerdown', () => {
+                this.exibirPopupIlha(titulo, descricao, index);
+            });
 
-        // Organizando os níveis em sequência conforme o trajeto da estrada
-        const sequenciaNiveis = [part2, part1, part3, part4, part5];
+            return nivel;
+        });
 
-        // Aplicando a configuração inicial de estado em cada nível
+        // Aplicando a configuração inicial de estado em cada nível (completo/ativo/bloqueado)
         sequenciaNiveis.forEach((item, index) => {
             configurarNivel(item, index);
         });
+    }
 
-        // Configurando clique para avançar de fase
-        sequenciaNiveis.forEach((item, index) => {
-            item.on('pointerdown', () => {
-                
-                // Usando <= para o jogador poder rejogar fases que já passou!
-                if (index <= this.nivelDesbloqueado) { 
-                    
-                    // 1. Criamos a variável baseada no item que foi clicado
-                    // Se clicou no index 0 (primeira fase), vira 'ilha1'
-                    // Se clicou no index 1 (segunda fase), vira 'ilha2'...
-                    let ilhaEscolhida = 'ilha' + (index + 1); 
+    // Exibe o pop-up com o resumo da ilha ao clicar no ícone do nível
+    exibirPopupIlha(titulo, descricao, index) {
 
-                    // 2. Agora sim, enviamos o pacote com a vírgula e as chaves {}
-                    // Recupera o modo de jogo selecionado pelo jogador no registry antes de iniciar a cena de perguntas
-                    const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
+        // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up
+        const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6)
+            .setDepth(20)
+            .setInteractive();
 
-                    this.scene.start('cenaPergunta', {
-                        ilha: ilhaEscolhida,
-                        modo: modoSelecionado
-                    }); 
-                    
+        // Container do pop-up começa pequeno e invisível para animar a entrada
+        const containerPopup = this.add.container(182.5, 300)
+            .setDepth(21)
+            .setScale(0)
+            .setAlpha(0);
+
+        // Fundo branco do pop-up com borda vermelha para manter identidade visual
+        const fundoPopup = this.add.rectangle(0, 0, 300, 300, 0xffffff)
+            .setStrokeStyle(3, 0xB60000);
+
+        // Título da ilha em vermelho escuro para destaque
+        const txtTitulo = this.add.text(0, -110, titulo, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '16px',
+            color: '#B60000',
+            align: 'center',
+            wordWrap: { width: 260 }
+        }).setOrigin(0.5);
+
+        // Linha separadora entre título e descrição
+        const separador = this.add.rectangle(0, -75, 240, 2, 0xB60000);
+
+        // Texto descritivo da ilha
+        const txtDescricao = this.add.text(0, 0, descricao, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '14px',
+            color: '#000000',
+            align: 'center',
+            wordWrap: { width: 250 }
+        }).setOrigin(0.5);
+
+        // Botão Fechar: fecha o pop-up e permanece na tela da trilha
+        const btnFechar = this.add.text(-70, 110, 'Fechar', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#B60000',
+            backgroundColor: '#ffffff',
+            padding: { x: 16, y: 8 }
+        }).setOrigin(0.5).setInteractive({ useHandCursor: true });
+
+        // Borda vermelha no botão Fechar para destaque sem preenchimento
+        const bordaBtnFechar = this.add.rectangle(-70, 110, 100, 36, 0xffffff)
+            .setStrokeStyle(2, 0xB60000);
+
+        // Botão Continuar: fecha o pop-up e navega para a fase
+        const btnContinuar = this.add.text(70, 110, 'Continuar', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#ffffff',
+            backgroundColor: '#B60000',
+            padding: { x: 16, y: 8 }
+        }).setOrigin(0.5).setInteractive({ useHandCursor: true });
+
+        containerPopup.add([fundoPopup, txtTitulo, separador, txtDescricao, bordaBtnFechar, btnFechar, btnContinuar]);
+
+        // Anima a entrada do pop-up com efeito elástico de crescimento
+        this.tweens.add({
+            targets: containerPopup,
+            scale: 1,
+            alpha: 1,
+            duration: 350,
+            ease: 'Back.easeOut'
+        });
+
+        // Função reutilizável para animar o fechamento do pop-up
+        const fecharPopup = (onComplete) => {
+            this.tweens.add({
+                targets: containerPopup,
+                scale: 0,
+                alpha: 0,
+                duration: 200,
+                ease: 'Back.easeIn',
+                onComplete: () => {
+                    containerPopup.destroy();
+                    bloqueador.destroy();
+                    if (onComplete) onComplete(); // Executa a ação específica de cada botão
                 }
             });
+        };
+
+        // Botão Fechar: apenas fecha o pop-up e fica na trilha
+        btnFechar.on('pointerdown', () => {
+            fecharPopup(); // Sem callback: não navega para lugar nenhum
+        });
+
+        // Botão Continuar: fecha o pop-up e navega para a fase se estiver desbloqueada
+        btnContinuar.on('pointerdown', () => {
+            fecharPopup(() => {
+                if (index <= this.nivelDesbloqueado) {
+                    let ilhaEscolhida = 'ilha' + (index + 1);
+                    const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
+                    this.scene.start('contextoFacil', {
+                        ilha: ilhaEscolhida,
+                        modo: modoSelecionado
+                    });
+                }
+            });
+        });
+
+        // Clicar no bloqueador fecha o pop-up sem navegar, igual ao botão Fechar
+        bloqueador.on('pointerdown', () => {
+            fecharPopup();
         });
     }
 };

@@ -97,14 +97,14 @@ class ContextoFacil extends Phaser.Scene {
 
 
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
-            this.scene.start('telaDificuldade');
+            this.scene.start('telaTrilha');
         }).setDepth(12);
 
         const containerBotao = this.add.container(182.5, 530, [botaoImg, botaoTexto]);
         containerBotao.setSize(180, 50);
         containerBotao.setInteractive({ useHandCursor: true });
         containerBotao.on('pointerdown', () => {
-            this.scene.start('telaTrilha');
+            this.scene.start('cenaPergunta');
 
         });
     }

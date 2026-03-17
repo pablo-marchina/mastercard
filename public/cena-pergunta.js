@@ -1,18 +1,22 @@
+// Cena do Phaser responsável por exibir as perguntas
 class CenaPergunta extends Phaser.Scene {
     constructor() {
         super({ key: 'cenaPergunta' });
     }
 
+    // Init: executado antes do preload, recebe os dados enviados pela cena anterior via scene.start()
     init(data) {
-        this.modo = data.modo || 'iniciante'; 
-        this.ilha = data.ilha || 'ilha1';
-        this.indiceQuestao = 0; 
+        this.modo = data.modo || 'iniciante'; // Dificuldade escolhida na tela de seleção
+        this.ilha = data.ilha || 'ilha1'; // Ilha escolhida no mapa da trilha
+        this.indiceQuestao = 0; // Começa sempre na primeira questão da ilha
     }
 
+    // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
 
+        // Carrega as imagens de fundo de todas as questões de todas as ilhas e dificuldades
         const dificuldades = ['iniciante', 'intermediario', 'avancado'];
-        for (let i = 1; i <= 5; i++) {
+        for (let i = 1; i <= 5; i++) { // Geram automaticamente todos os nomes de arquivo possíveis, sem esses loops teríamos que escrever 75 linhas de this.load.image()
             dificuldades.forEach(d => {
                 this.load.image(`${d}_i${i}_q1`, `assets/${d}_i${i}_q1.png`);
                 this.load.image(`${d}_i${i}_q2`, `assets/${d}_i${i}_q2.png`);
@@ -22,24 +26,17 @@ class CenaPergunta extends Phaser.Scene {
             });
         }
 
-        this.load.image('lista', 'assets/lista.png');
-        this.load.image('errado', 'assets/errado.png');
-        this.load.image('ok-erro', 'assets/ok-erro.png');
-        this.load.image('ok-acerto', 'assets/ok-acerto.png');
-        this.load.image('certo', 'assets/certo.png');
+        this.load.image('lista', 'assets/lista.png'); // Ícone do menu
+        this.load.image('errado', 'assets/errado.png'); // Imagem do pop-up de erro
+        this.load.image('ok-erro', 'assets/ok-erro.png'); // Botão de confirmação do pop-up de erro
+        this.load.image('ok-acerto', 'assets/ok-acerto.png'); // Botão de confirmação do pop-up de acerto
+        this.load.image('certo', 'assets/certo.png'); // Imagem 
         this.load.image('fundo-opcao', 'assets/fundoopcao.png');
         this.load.image('voltar', 'assets/voltar.png');
     }
 
     create() {    
-
         this.montarQuestao();
-
-        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
-        this.scene.start('telaTrilha');
-        });
-        
-
     }
 
     montarQuestao() {
@@ -61,6 +58,18 @@ class CenaPergunta extends Phaser.Scene {
 
         // Ícone de menu no canto superior esquerdo
         this.add.image(50, 55, 'lista').setScale(0.8);
+
+        // Botão voltar recriado a cada questão
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            if (this.indiceQuestao > 0) {
+                // Ainda há perguntas anteriores: volta uma questão
+                this.indiceQuestao--;
+                this.montarQuestao();
+            } else {
+                // Já está na primeira questão: volta para o contexto
+                this.scene.start('contextoFacil');
+            }
+        });
    
         // Cria os botões de alternativa com base nos dados da questão
         this.criarBotoes(dadosQuestao);

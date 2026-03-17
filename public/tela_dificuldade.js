@@ -36,10 +36,11 @@ class TelaDificuldade extends Phaser.Scene {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-            resolution: 2
+            resolution: 2 // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
         }).setOrigin(0.5);
         const cadeadoImage = this.add.image(60, 30, 'cadeado').setScale(0.7);
 
+        // Adiciona os objetos ao container na ordem correta de renderização
         cartaoIntermediario.add([intermediarioImage, textoIntermediario, cadeadoImage]);
 
         // Define área clicável do container e ativa o cursor de mão
@@ -63,10 +64,11 @@ class TelaDificuldade extends Phaser.Scene {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#ffffff',
-            resolution: 2
+            resolution: 2 // renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
         }).setOrigin(0.5);
         const cadeadoImage2 = this.add.image(60, 30, 'cadeado_branco').setScale(0.7);
 
+        // Adiciona os objetos ao container na ordem correta de renderização
         cartaoAvancado.add([avancadoImage, textoAvancado, cadeadoImage2]);
 
         // Define área clicável do container e ativa o cursor de mão
@@ -82,17 +84,18 @@ class TelaDificuldade extends Phaser.Scene {
             delay: 1800
         });
 
-        // Adicionando que quando clicar ele balança um pouco
+        // Feedback de clique para o cartão avançado: quando clicar ele balança um pouco na horizontal
         cartaoAvancado.on('pointerdown', () => {
             this.tweens.add({
                 targets: cartaoAvancado,
-                x: '+=10',
-                yoyo: true,
-                repeat: 4,
+                x: '+=10', // Desliza para a direita
+                yoyo: true, // E volta, criando efeito vai-e-vem
+                repeat: 4, // Repete isso 4 vezes
                 duration: 50
             });
         });
 
+        // Mesma animação para o cartão intermediário
         cartaoIntermediario.on('pointerdown', () => {
             this.tweens.add({
                 targets: cartaoIntermediario,
@@ -103,13 +106,16 @@ class TelaDificuldade extends Phaser.Scene {
             });
         });
 
-        this.add.image(40, 45, 'lista').setScale(0.65);
-        this.add.image(315, 45, 'perfil').setScale(0.1);
+        // Ícones de navegação (topo e rodapé)
+        this.add.image(40, 45, 'lista').setScale(0.65); // Ícone de menu (canto superior esquerdo)
+        this.add.image(315, 45, 'perfil').setScale(0.1); // Ícone de perfil (canto superior direito)
+
+        // Botão de voltar > retorna à tela de inserção de nome
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaNome');
         });
 
-        // Criand cartão iniciante
+        // Criação do container do cartão iniciante 
         const cartaoIniciante = this.add.container(-100, 295);
 
         const inicianteImage = this.add.image(0, 0, 'cartao_facil').setScale(0.3);
@@ -117,14 +123,16 @@ class TelaDificuldade extends Phaser.Scene {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#000000',
-            resolution: 2
+            resolution: 2 // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
         }).setOrigin(0.5);
 
+        // Adiciona os objetos ao container na ordem correta de renderização
         cartaoIniciante.add([inicianteImage, textoIniciante]);
 
         cartaoIniciante.setSize(200, 120);
         cartaoIniciante.setInteractive({ useHandCursor: true });
 
+        // Animação de entrada
         this.tweens.add({
             targets: cartaoIniciante,
             alpha: 1,
@@ -133,27 +141,30 @@ class TelaDificuldade extends Phaser.Scene {
             delay: 200
         });
 
-        // Mesma transição 
+        // Ao clicar no card iniciante
         cartaoIniciante.on('pointerdown', () => {
         // Salva o modo escolhido no registry para ser usado pela cena de perguntas
         this.registry.set('modoDificuldade', 'iniciante');
+            // Animação de "pulso" > encolhe o card e volta ao tamanho original (yoyo)
             this.tweens.add({
                 targets: cartaoIniciante,
                 scale: 0.2,
                 duration: 100,
                 yoyo: true,
                 onComplete: () => {
-                    // inicia fade
+                    // Inicia fade-out
                     this.cameras.main.fadeOut(700);
 
-                    // quando o fade terminar troca de cena
+                    // Quando o fade terminar troca de cena
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('contextoFacil');
+                        this.scene.start('telaTrilha');
                     })
                 }
             })
         });
 
+    // Textos de saudação e instrução
+        // Exibe "Olá, [nome]!" centralizado abaixo da barra do topo
         const textoSaudacao = this.add.text(
             this.cameras.main.centerX,
             120,
@@ -162,12 +173,13 @@ class TelaDificuldade extends Phaser.Scene {
                 fontFamily: 'Inclusive Sans',
                 fontSize: '28px',
                 color: '#000000',
-                resolution: 2,
+                resolution: 2, // renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
                 align: 'center',
                 wordWrap: { width: 320 }
             }
         ).setOrigin(0.5, 0);
 
+        // Pergunta ao jogador qual trilha deseja seguir, em destaque vermelho
         const textoPergunta = this.add.text(
             this.cameras.main.centerX,
             185,
@@ -175,8 +187,8 @@ class TelaDificuldade extends Phaser.Scene {
             {
                 fontFamily: 'Inclusive Sans',
                 fontSize: '20px',
-                color: '#B60000',
-                resolution: 2,
+                color: '#B60000', // Vermelho escuro para chamar atenção
+                resolution: 2, // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
                 align: 'center',
                 wordWrap: { width: 320 }
             }
