@@ -35,15 +35,10 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('voltar', 'assets/voltar.png');
     }
 
-<<<<<<< HEAD
     create() {
 
         const ordemIlhas = ['ilha1', 'ilha2', 'ilha3', 'ilha4', 'ilha5'];
-    
 
-=======
-    create() {    
->>>>>>> 4e849f3360fcf1ac045f65ad5a4b078801da7021
         this.montarQuestao();
     }
 
