@@ -29,10 +29,11 @@ window.onload = function () {
         game.scene.add('contextoFacil', ContextoFacil);
         game.scene.add('telaCreditos', TelaCreditos);
         game.scene.add('cenaPergunta', CenaPergunta);
+        game.scene.add('configuração', Configuracao);
 
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('telaInicial');
+        game.scene.start('telaTrilha');
     });
 };
 

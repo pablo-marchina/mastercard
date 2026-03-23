@@ -1,6 +1,7 @@
 class TelaTrilha extends Phaser.Scene {
     constructor() {
         super({ key: 'telaTrilha' });
+        this.saldo = 0;
     }
 
     // Preload: assets locais desta cena
@@ -37,12 +38,11 @@ class TelaTrilha extends Phaser.Scene {
         this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                // Adicione a ação do menu aqui se precisar
-                console.log("Menu clicado");
+                this.scene.launch('configuração')
             });
 
         // Saldo / Reais (Direita)
-        const textoSaldo = this.add.text(320, 45, `R$ 0`, {
+        const textoSaldo = this.add.text(320, 45, `R$ ${this.saldo}`, {
             fontFamily: 'Inclusive Sans',
             fontSize: '20px',
             color: '#ffffff',
