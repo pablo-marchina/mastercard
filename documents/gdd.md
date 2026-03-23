@@ -150,6 +150,8 @@ A solução é acessada pelo celular, plataforma escolhida porque 78% dos jogado
 
 Os benefícios gerados pela solução se distribuem em tres dimensões. Para o usuário, o Masterclass entrega educação financeira prática e aplicada ao cotidiano, reduzindo erros reais de gestão, como o uso inadequado do crédito rotativo e do cheque especial, e construindo progressivamente autonomia financeira, melhora no score de crédito e capacidade de planejamento de longo prazo. Para a Mastercard, a solução fortalece o posicionamento institucional da marca como agente de inclusão financeira e responsabilidade social, amplia o engajamento com públicos jovens em fase de formação de hábitos e gera dados comportamentais relevantes sobre percepção e uso do crédito, ativos estratégicos alinhados à agenda 2030 (Objetivos de Desenvolvimento Sustentável-ODS) e à diferenciação competitiva frente a fintechs e sistemas como o Pix. Para a sociedade, o produto contribui para a redução estrutural do déficit de letramento financeiro que compromete gerações inteiras de brasileiros, representando um impacto que transcende o produto e alcança a dimensão da inclusão financeira e do desenvolvimento econômico sustentável.
 
+*Fontes: IBGE · FEBRABAN · OABPREV-PR (2024) · Banco Central do Brasil (jan/2026) · NORBR · ESA (2024) · PNAD Contínua*
+
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
