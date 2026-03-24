@@ -275,7 +275,7 @@ class TelaTrilha extends Phaser.Scene {
                 if (index <= this.nivelDesbloqueado) {
                     let ilhaEscolhida = 'ilha' + (index + 1);
                     const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
-                    this.scene.start('contextoFacil', {
+                    this.scene.start('cenaPergunta', {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });

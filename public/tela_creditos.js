@@ -33,5 +33,11 @@ class TelaCreditos extends Phaser.Scene {
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaInicial');
         });
+        
+        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+            .setInteractive({ useHandCursor: true })
+            .on('pointerdown', () => {
+                this.scene.launch('configuração')
+        });
     }
 }

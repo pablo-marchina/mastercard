@@ -18,15 +18,15 @@ class CenaPergunta extends Phaser.Scene {
         const dificuldades = ['iniciante', 'intermediario', 'avancado'];
         for (let i = 1; i <= 5; i++) { // Geram automaticamente todos os nomes de arquivo possíveis, sem esses loops teríamos que escrever 75 linhas de this.load.image()
             dificuldades.forEach(d => {
-                this.load.image(`${d}_i${i}_q1`, `assets/${d}_i${i}_q1.png`);
-                this.load.image(`${d}_i${i}_q2`, `assets/${d}_i${i}_q2.png`);
-                this.load.image(`${d}_i${i}_q3`, `assets/${d}_i${i}_q3.png`);
-                this.load.image(`${d}_i${i}_q4`, `assets/${d}_i${i}_q4.png`);
-                this.load.image(`${d}_i${i}_q5`, `assets/${d}_i${i}_q5.png`);
+                this.load.image(`${d}_i${i}_q1`, `assets/perguntas/${d}_i${i}_q1.png`);
+                this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.png`);
+                this.load.image(`${d}_i${i}_q3`, `assets/perguntas/${d}_i${i}_q3.png`);
+                this.load.image(`${d}_i${i}_q4`, `assets/perguntas/${d}_i${i}_q4.png`);
+                this.load.image(`${d}_i${i}_q5`, `assets/perguntas/${d}_i${i}_q5.png`);
             });
         }
 
-        this.load.image('lista', 'assets/lista.png'); // Ícone do menu
+        this.load.image('icone_lista', 'assets/lista_branca.png');
         this.load.image('errado', 'assets/errado.png'); // Imagem do pop-up de erro
         this.load.image('ok-erro', 'assets/ok-erro.png'); // Botão de confirmação do pop-up de erro
         this.load.image('ok-acerto', 'assets/ok-acerto.png'); // Botão de confirmação do pop-up de acerto
@@ -51,7 +51,11 @@ class CenaPergunta extends Phaser.Scene {
 
         this.add.image(182.5, 300, dados.fundo).setScale(0.226);
 
-        this.add.image(50, 55, 'lista').setScale(0.8);
+        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+            .setInteractive({ useHandCursor: true })
+            .on('pointerdown', () => {
+                this.scene.launch('configuração')
+        });
 
         // Botão voltar recriado a cada questão
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {

@@ -26,7 +26,6 @@ window.onload = function () {
         game.scene.add('telaNome', TelaNome);
         game.scene.add('telaDificuldade', TelaDificuldade);
         game.scene.add('telaTrilha', TelaTrilha);
-        game.scene.add('contextoFacil', ContextoFacil);
         game.scene.add('telaCreditos', TelaCreditos);
         game.scene.add('cenaPergunta', CenaPergunta);
         game.scene.add('configuração', Configuracao);
