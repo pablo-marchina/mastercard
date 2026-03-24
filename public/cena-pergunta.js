@@ -1,22 +1,18 @@
-// Cena do Phaser responsável por exibir as perguntas
 class CenaPergunta extends Phaser.Scene {
     constructor() {
         super({ key: 'cenaPergunta' });
     }
 
-    // Init: executado antes do preload, recebe os dados enviados pela cena anterior via scene.start()
     init(data) {
-        this.modo = data.modo || 'iniciante'; // Dificuldade escolhida na tela de seleção
-        this.ilha = data.ilha || 'ilha1'; // Ilha escolhida no mapa da trilha
-        this.indiceQuestao = 0; // Começa sempre na primeira questão da ilha
+        this.modo = data.modo || 'iniciante'; 
+        this.ilha = data.ilha || 'ilha1';
+        this.indiceQuestao = 0; 
     }
 
-    // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
 
-        // Carrega as imagens de fundo de todas as questões de todas as ilhas e dificuldades
         const dificuldades = ['iniciante', 'intermediario', 'avancado'];
-        for (let i = 1; i <= 5; i++) { // Geram automaticamente todos os nomes de arquivo possíveis, sem esses loops teríamos que escrever 75 linhas de this.load.image()
+        for (let i = 1; i <= 5; i++) {
             dificuldades.forEach(d => {
                 this.load.image(`${d}_i${i}_q1`, `assets/perguntas/${d}_i${i}_q1.png`);
                 this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.png`);
@@ -26,226 +22,349 @@ class CenaPergunta extends Phaser.Scene {
             });
         }
 
-        this.load.image('icone_lista', 'assets/lista_branca.png');
-        this.load.image('errado', 'assets/errado.png'); // Imagem do pop-up de erro
-        this.load.image('ok-erro', 'assets/ok-erro.png'); // Botão de confirmação do pop-up de erro
-        this.load.image('ok-acerto', 'assets/ok-acerto.png'); // Botão de confirmação do pop-up de acerto
-        this.load.image('certo', 'assets/certo.png'); // Imagem 
+        this.load.image('lista', 'assets/lista.png');
+        this.load.image('errado', 'assets/errado.png');
+        this.load.image('ok-erro', 'assets/ok-erro.png');
+        this.load.image('ok-acerto', 'assets/ok-acerto.png');
+        this.load.image('certo', 'assets/certo.png');
         this.load.image('fundo-opcao', 'assets/fundoopcao.png');
         this.load.image('voltar', 'assets/voltar.png');
+        this.load.image('wink_padrao', 'assets/wink_padrao.png');
+        this.load.image('wink_duvida', 'assets/wink_duvida.png');
+        this.load.image('wink_HUD', 'assets/wink_HUD.png');
+        this.load.image('wink_bolha', 'assets/mensagemWink.png');
     }
 
-    create() {
-
-        const ordemIlhas = ['ilha1', 'ilha2', 'ilha3', 'ilha4', 'ilha5'];
+    create() {    
 
         this.montarQuestao();
+
     }
 
     montarQuestao() {
-        // limpa o que já existe (importante para a próxima pergunta)
-        this.children.removeAll();
+        // Remove todos os elementos visuais da questão anterior antes de montar a nova
+        this.children.removeAll(true);
 
-        const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
+        // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessa-los
+        if (!perguntas[this.modo] || !perguntas[this.modo][this.ilha]) {
+            console.error(`Modo "${this.modo}" ou ilha "${this.ilha}" não encontrados em perguntas.`);
+            this.scene.start('telaTrilha');
+            return;
+        }
 
+        // Recupera os dados da questão atual com base no modo, ilha e índice correntes
+        const dadosQuestao = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
-        this.add.image(182.5, 300, dados.fundo).setScale(0.226);
+        if (!dadosQuestao) {
+            console.error(`Questão Índice ${this.indiceQuestao} não encontrada.`);
+            this.scene.start('telaTrilha');
+            return;
+        }
 
-        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
-            .setInteractive({ useHandCursor: true })
+        // Exibe a imagem de fundo correspondente à questão atual
+        this.add.image(182.5, 300, dadosQuestao.fundo).setScale(0.226);
+   
+
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true})
             .on('pointerdown', () => {
-                this.scene.launch('configuração')
+                this.scene.start('telaTrilha');
+            });
+   
+
+        // Criamos o botão dentro do montarQuestao para que ele acompanhe cada pergunta
+        this.botaoWink = this.add.image(50, 563, 'wink_padrao').setScale(0.162).setInteractive({ useHandCursor: true});
+
+        this.frasesWink = [
+            'Quer uma dica? Clique em mim!',
+            'Não está entendendo? Eu te ajudo 😉',
+            'Posso te dar uma ajudinha...',
+            'Dica rápida? É só clicar aqui!',
+            'Tá com dúvida? Vem comigo!'
+        ];
+        
+        this.add.image(168, 564, 'wink_bolha').setScale(0.47).setDepth(100);
+
+        const fraseInicial = Phaser.Utils.Array.GetRandom(this.frasesWink);
+
+        this.textoWink = this.add.text(107, 566, fraseInicial, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '12px',
+            color: '#000000',
+            wordWrap: { width: 150 }
+        }).setOrigin(0, 0.5).setDepth(101);
+
+        // clique do wink
+        this.botaoWink.on('pointerdown', () => {
+            this.mostrarDica(dadosQuestao.dica);
+        });
+       
+        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+        .setInteractive({ useHandCursor: true })
+        .on('pointerdown', () => {
+         this.scene.launch('configuração')
         });
 
         // Botão voltar recriado a cada questão
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
-            if (this.indiceQuestao > 0) {
-                // Ainda há perguntas anteriores: volta uma questão
-                this.indiceQuestao--;
-                this.montarQuestao();
-            } else {
-                // Já está na primeira questão: volta para o contexto
-                this.scene.start('contextoFacil');
+        if (this.indiceQuestao > 0) {
+    // Ainda há perguntas anteriores: volta uma questão
+        this.indiceQuestao--;
+        this.montarQuestao();
+        } else {
+            // Já está na primeira questão: volta para o contexto
+            this.scene.start('contextoFacil');
+        }
+        });
+
+        // Cria os botões de alternativa com base nos dados da questão
+        this.criarBotoes(dadosQuestao);
+
+        this.time.addEvent({
+            delay: 8000,
+            loop: true,
+            callback: () => {
+                const novaFrase = Phaser.Utils.Array.GetRandom(this.frasesWink);
+
+                this.tweens.add({
+                    targets: this.textoWink,
+                    alpha: 0,
+                    duration: 400,
+                    onComplete: () => {
+                        this.textoWink.setText(novaFrase);
+
+                        this.tweens.add({
+                            targets: this.textoWink,
+                            alpha: 1,
+                            duration: 200
+                        });
+                    }
+                });
             }
         });
-   
-        this.criarBotoes(dados);
-    }
+    }   
 
-    criarBotoes(dados) {
-        dados.alternativas.forEach((texto, index) => {
-            const x = 182.5; 
-            const y = 330 + (index * 85);
+    mostrarDica(textoDica) {
+        const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6).setInteractive().setDepth(2000);
+        const containerDica = this.add.container(182.5, 300).setDepth(2001);
 
-            const container = this.add.container(x, y);
-            const bg = this.add.image(0, 0, 'fundo-opcao').setScale(1.02, 1.2).setInteractive({ useHandCursor: true });
-            const txt = this.add.text(0, -5, texto, { 
-                fontFamily: 'Inclusive Sans',
-                fontSize: '13px', 
-                color: '#000',
-                align: 'center',
-                wordWrap: { 
-                width: bg.width * 0.9,
-                useAdvancedWrap: true
-                }
-            }).setOrigin(0.5);
+        // Caixa branca arredondada
+        const caixa = this.add.graphics();
+        caixa.fillStyle(0xffffff, 1);
+        caixa.lineStyle(2, 0xd9d9d9, 1);
+        caixa.fillRoundedRect(-165, -220, 330, 440, 22);
+        caixa.strokeRoundedRect(-165, -220, 330, 440, 22);
 
-            container.add([bg, txt]);
+        const wink_HUD = this.add.image(-1, -183, 'wink_HUD').setScale(0.415);
 
-           
-            bg.on('pointerdown', () => {
-                if (index === dados.correta) {
-                    this.respostaCorreta(bg);
-                } else {
-                    this.respostaErrada(bg);
-                }
-            });
+        const texto = this.add.text(0, -20, textoDica || 'O Wink está sem dicas agora!', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '16px',
+            color: '#333333',
+            align: 'center',
+            wordWrap: { width: 230 }
+        }).setOrigin(0.5);
+
+        const btnFechar = this.add.rectangle(0, 172, 110, 42, 0xEB001B).setInteractive({ useHandCursor: true });
+
+        const txtBotao = this.add.text(0, 172, 'Entendi', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '16px',
+            color: '#ffffff',
+            fontStyle: 'bold'
+        }).setOrigin(0.5);
+
+        containerDica.add([caixa, wink_HUD, texto, btnFechar, txtBotao]);
+        containerDica.setScale(1.1);
+        containerDica.setAlpha(0);
+
+        this.tweens.add({
+            targets: containerDica,
+            scale: 1,
+            alpha: 1,
+            duration: 250,
+            ease: 'Power2'
+        });
+
+        btnFechar.on('pointerdown', () => {
+            containerDica.destroy();
+            bloqueador.destroy();
         });
     }
 
-    respostaCorreta(botao) {
-          
-        botao.setTint(0x00FF00);
+    criarBotoes(dadosQuestao) {
+        // Itera sobre cada alternativa da questão para criar seu botão correspondente
+        dadosQuestao.alternativas.forEach((texto, index) => {
+        // Posiciona cada botão verticalmente com espaçamento fixo entre eles
+        const x = 182.5; 
+        const y = 330 + (index * 85);
 
+        // Container agrupa a imagem de fundo e o texto da alternativa para movê-los juntos
+        const containerAlternativa = this.add.container(x, y);
+        const fundoAlternativaImage = this.add.image(0, 0, 'fundo-opcao').setScale(1.02, 1.2).setInteractive({ useHandCursor: true });
+        const textoAlternativa = this.add.text(0, -5, texto, { 
+            fontFamily: 'Inclusive Sans',
+            fontSize: '13px', 
+            color: '#000',
+            align: 'center',
+            wordWrap: { 
+                width: fundoAlternativaImage.width * 0.9,
+                useAdvancedWrap: true
+            }
+        }).setOrigin(0.5);
+
+        containerAlternativa.add([fundoAlternativaImage, textoAlternativa]);
+
+        // Ao clicar, verifica se o índice da alternativa corresponde à resposta correta
+        fundoAlternativaImage.on('pointerdown', () => {
+            if (index === dadosQuestao.correta) {
+                this.respostaCorreta(fundoAlternativaImage);
+            } else {
+                this.respostaErrada(fundoAlternativaImage);
+            }
+        });
+    });
+    }
+
+    respostaCorreta(botaoAlternativaImage) {
+        // Destaca o botão clicado com cor verde para indicar acerto
+        botaoAlternativaImage.setTint(0x00FF00);
+
+        // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de acerto
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
         bloqueador.setInteractive();
 
+        // Container do pop-up começa invisível e pequeno para animar a entrada
         const containerAcerto = this.add.container(182.5, 650);
-
-        containerAcerto.setScale(0); 
+        containerAcerto.setScale(0);
         containerAcerto.setAlpha(0);
         containerAcerto.setDepth(1000);
 
-        const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
+        // Recupera os dados da questão atual para exibir o feedback de acerto
+        const dadosQuestao = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
         const imgCerto = this.add.image(0, 0, 'certo').setScale(0.32);
 
-        const txtHeader = this.add.text(0, -70, 'Parabéns! Você escolheu com consciência.', {
+        const txtHeaderAcerto = this.add.text(0, -70, 'Parabéns! Você escolheu com consciência.', {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
-            color: '#007204', 
+            color: '#007204',
             stroke: '#007204',
             strokeThickness: 0.8,
             align: 'center',
             wordWrap: { width: 400 }
         }).setOrigin(0.5);
-        
-         
-        const txtFeedback = this.add.text(30, -19, dados.feedback[1], {
+
+        const txtFeedbackAcerto = this.add.text(30, -1, dadosQuestao.feedback[1], {
             fontFamily: 'Inclusive Sans',
             fontSize: '14px',
-            color: '#000000', 
+            color: '#000000',
             align: 'center',
-            wordWrap: { width: 200 } 
+            wordWrap: { width: 200 }
         }).setOrigin(0.5);
 
-        const btnOk = this.add.image(25, 50, 'ok-acerto').setScale(0.11).setInteractive({ useHandCursor: true });
+        const btnOkAcerto = this.add.image(25, 50, 'ok-acerto').setScale(0.07).setInteractive({ useHandCursor: true });
 
-        containerAcerto.add([imgCerto, txtHeader, txtFeedback, btnOk]);
+        containerAcerto.add([imgCerto, txtHeaderAcerto, txtFeedbackAcerto, btnOkAcerto]);
 
+        // Anima a entrada do pop-up com efeito elástico de crescimento
         this.tweens.add({
             targets: containerAcerto,
-            scale: 1.04,          // Cresce até o tamanho final
-            alpha: 1,             // Aparece suavemente
-            duration: 400,        // Rapidez do efeito
-            ease: 'Back.easeOut'  // O efeito de "elástico" ao crescer
+            scale: 1.04,
+            alpha: 1,
+            duration: 400,
+            ease: 'Back.easeOut'
         });
 
+        // Rola a câmera para baixo para revelar o pop-up posicionado abaixo da área visível
         this.tweens.add({
             targets: this.cameras.main,
-            scrollY: 120, 
+            scrollY: 120,
             duration: 400,
             ease: 'Power2'
         });
 
-        btnOk.on('pointerdown', () => {
-        this.cameras.main.scrollY = 0;
-        containerAcerto.destroy(); 
-        bloqueador.destroy();
-        this.indiceQuestao++;
-        
+        btnOkAcerto.on('pointerdown', () => {
+            // Restaura a câmera e destrói o pop-up antes de avançar
+            this.cameras.main.scrollY = 0;
+            containerAcerto.destroy();
+            bloqueador.destroy();
+            this.indiceQuestao++;
 
-        if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
-        this.montarQuestao(); 
-        } else {
-           
-            let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', '')); 
-            
-          
-            let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
+            if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
+                // Ainda há perguntas na ilha atual: monta a próxima questão
+                this.montarQuestao();
+            } else {
+                // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
+                let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
+                let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
 
-            if (numeroIlhaAtual >= nivelMaximoAlcancado) {
-                this.registry.set('nivelDesbloqueado', numeroIlhaAtual); 
+                // Atualiza o nível desbloqueado no registry se o jogador avançou além do máximo anterior
+                if (numeroIlhaAtual >= nivelMaximoAlcancado) {
+                    this.registry.set('nivelDesbloqueado', numeroIlhaAtual);
+                }
+
+                this.scene.start('telaTrilha');
             }
-
-            localStorage.setItem('concluido_' + this.ilha, 'true');
-            if (this.ilha === 'ilha1') {
-                localStorage.setItem('liberado_ilha2', 'true');
-            } 
-            
-            this.scene.start('telaTrilha'); 
-
-        }
-
-        });
-
+        }); 
     }
 
-    respostaErrada(botao) {
-    
-    botao.setTint(0xE63946);
+    respostaErrada(botaoAlternativaImage) {
+        // Destaca o botão clicado com cor vermelha para indicar erro
+        botaoAlternativaImage.setTint(0xE63946);
 
-    const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
-    bloqueador.setInteractive();
+        // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de erro
+        const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6)
+        .setInteractive()
+        .setDepth(999);
 
-    this.cameras.main.shake(200, 0.01);
+            // Efeito de tremida na câmera para reforçar o feedback visual de erro
+        this.cameras.main.shake(200, 0.01);
 
-    const containerErro = this.add.container(182.5, 650).setScale(1.04);
-
-    const dados = perguntas[this.modo][this.ilha][this.indiceQuestao];
-
-    const imgErrado = this.add.image(0, 0, 'errado').setScale(0.32);
-
-    const txtHeader = this.add.text(0, -70, 'Ops! Essa escolha pode trazer consequências...', {
-        fontFamily: 'Inclusive Sans',
-        fontSize: '15px',
-        color: '#ff0000', 
-        stroke: '#ff0000',
-        strokeThickness: 0.8,
-        align: 'center',
-        wordWrap: { width: 400 }
-    }).setOrigin(0.5);
-    
-    const txtFeedback = this.add.text(30, -20, dados.feedback[0], {
-        fontFamily: 'Inclusive Sans',
-        fontSize: '14px',
-        color: '#000000', 
-        align: 'center',
-        wordWrap: { width: 280 } 
-    }).setOrigin(0.5);
-
-    this.tweens.add({
+        // Rola a câmera para baixo para revelar o pop-up de erro
+        this.tweens.add({
             targets: this.cameras.main,
-            scrollY: 120, 
+            scrollY: 120,
             duration: 400,
             ease: 'Power2'
-    });
+        });
 
+        // Recupera os dados da questão atual para exibir o feedback de erro
+        const dadosQuestao = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
-    
-    const btnOk = this.add.image(20, 50, 'ok-erro').setScale(0.32).setInteractive({ useHandCursor: true });
+        // Pop-up
+        const imgErrado = this.add.image(182.5, 650, 'errado').setScale(0.32).setDepth(1000);
 
-    
-    containerErro.add([imgErrado, txtHeader, txtFeedback, btnOk]);
+        const txtHeaderErro = this.add.text(182.5, 580, 'Ops! Essa escolha pode trazer consequências...', {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '15px',
+            color: '#ff0000',
+            stroke: '#ff0000',
+            strokeThickness: 0.8,
+            align: 'center',
+            wordWrap: { width: 260 }
+        }).setOrigin(0.5).setDepth(1001);
 
-   
-    btnOk.on('pointerdown', () => {
-        botao.clearTint();
-        containerErro.destroy(); 
-        this.cameras.main.scrollY = 0;
-        bloqueador.destroy();
-    });
+        const txtFeedbackErro = this.add.text(212.5, 630, dadosQuestao.feedback[0], {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '14px',
+            color: '#000000',
+            align: 'center',
+            wordWrap: { width: 220 }
+        }).setOrigin(0.5).setDepth(1001);
 
+        const btnOkErro = this.add.image(202.5, 700, 'ok-erro')
+            .setScale(0.32)
+            .setDepth(1002)
+            .setInteractive({ useHandCursor: true });
 
+        btnOkErro.on('pointerdown', () => {
+            botaoAlternativaImage.clearTint();
+            imgErrado.destroy();
+            txtHeaderErro.destroy();
+            txtFeedbackErro.destroy();
+            btnOkErro.destroy();
+            bloqueador.destroy();
+            this.cameras.main.scrollY = 0;
+        });
     }
 }
