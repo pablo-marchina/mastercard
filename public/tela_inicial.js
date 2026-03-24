@@ -66,8 +66,7 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('botao', 'assets/retangulo_2.png');
         this.load.image('fundo', 'assets/fundo_azul.png');
-        this.load.image('som', 'assets/som.png');
-        this.load.image('som_desligado', 'assets/som_desligado.png');
+        
     }
 
     // Criação dos elementos da cena e configuração de interações/animações

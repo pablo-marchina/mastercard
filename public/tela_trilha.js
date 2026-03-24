@@ -2,6 +2,7 @@
 class TelaTrilha extends Phaser.Scene {
     constructor() {
         super({ key: 'telaTrilha' });
+        this.saldo = 0;
     }
 
     // Preload: carrega todos os assets (imagens) necessários para esta cena
@@ -40,16 +41,8 @@ class TelaTrilha extends Phaser.Scene {
         this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                console.log("Menu clicado");
+                this.scene.launch('configuração')
             });
-
-        // Texto de saldo no canto superior direito
-        const textoSaldo = this.add.text(320, 45, `R$ 0`, {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '20px',
-            color: '#ffffff',
-            resolution: 2, // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
-        }).setOrigin(1, 0.5).setDepth(11); // Ancora pela extremidade direita, então o texto cresce para a esquerda sem sair da tela
 
         // Botão de voltar > retorna à tela de seleção de dificuldade
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
