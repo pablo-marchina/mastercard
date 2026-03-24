@@ -5,6 +5,59 @@ class TelaInicial extends Phaser.Scene {
         super({ key: 'telaInicial' });
     };
 
+    //Função da movimentação
+    movimentoLogo(elemento, t){
+        //Criar atalhos para facilitar a escrita das formulas
+        //if por conta das diferentes posições iniciais
+        if (elemento === this.logoAnim1){
+            const { x: xi, y: yi } = this.posInicial1;
+            const { x: xf, y: yf } = this.posFinal;
+            const tempoTotal = this.duracao;
+            
+
+            //Movimento uniforme(MU)[Eixo X]
+            const vx = (xf - xi) / tempoTotal; //Velocidade horizontal (v = DeltaS/DeltaT)
+            const posX = xi + vx * t; //Função do movimento horizontal
+
+            //Movimento Uniformemente Variado(MUV)[Eixo Y]
+            const ay = (2 * (yf - yi)) / (tempoTotal * tempoTotal); //aceleração retirada da formula S - So = at^2/2
+            const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
+            const posY = yi + (ay * (t ** 2)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
+
+            //Aplicar no elemento
+            elemento.x = posX;
+            elemento.y = posY; 
+
+            //console logs 
+            console.log("Logo animada inferior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
+            console.log("Logo animada inferior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
+        }
+
+        else if (elemento === this.logoAnim2){
+            const { x: xi, y: yi } = this.posInicial2;
+            const { x: xf, y: yf } = this.posFinal;
+            const tempoTotal = this.duracao;
+            
+
+            //Movimento uniforme(MU)[Eixo X]
+            const vx = (xf - xi) / tempoTotal; //Velocidade horizontal (v = DeltaS/DeltaT)
+            const posX = xi + vx * t; //Função do movimento horizontal
+
+            //Movimento Uniformemente Variado(MUV)[Eixo Y]
+            const ay = (2 * (yf - yi)) / (tempoTotal * tempoTotal); //aceleração retirada da formula S - So = at^2/2
+            const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
+            const posY = yi + (ay * (t * t)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
+
+            //Aplicar no elemento
+            elemento.x = posX;
+            elemento.y = posY; 
+
+            //console logs
+            console.log("Logo animada superior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
+            console.log("Logo animada superior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
+        };
+    };
+
     // Carregamento dos assets (imagens) necessários para a tela inicial
     preload() {
         this.load.image('logo', 'assets/logo.png');
@@ -20,7 +73,6 @@ class TelaInicial extends Phaser.Scene {
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-
         // Imagem de background
         this.add.image(182.5, 300, 'fundo').setScale(1);
         // Sobreposição clara
@@ -44,6 +96,24 @@ class TelaInicial extends Phaser.Scene {
             btnMusicaOff.setVisible(false);
             btnMusicaOn.setVisible(true);
         });
+        // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
+        const { width, height } = this.scale;
+
+        //configs para a animação matemática+
+        //elementos a serem animados
+        this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
+        this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); //elemento 2
+
+
+        //parâmetros para a animação
+        this.posInicial1 = { x: -110, y: height/2 + 150}; //elemento 1
+        this.posInicial2 = { x: 475, y: height/2 - 250}; //elemento 2
+        this.posFinal = { x: width/2 -5, y: height/2 - 46};
+        this.duracao = 2; //tempo em segundos
+        
+        //variáveis de contreole da animação
+        this.tempo = 0; //inicia em zero
+        this.movimento = true //definido como true para começar assim que o jogo abrir
 
         // Ellipse de baixo animada com tween de subida e descida
         this.elipseBaixo = this.add.image(275, 500, 'elipse').setScale(0.7);
@@ -74,9 +144,7 @@ class TelaInicial extends Phaser.Scene {
             ease: 'Sine.easeInOut'
         });
 
-        // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
-        
-        const { width, height } = this.scale;
+
 
         // A logo principal primeiro é adicionada fora da vista e depois faz tween de entrada
         // Adiciona imagem do logo deslocada pra baixo
@@ -84,7 +152,7 @@ class TelaInicial extends Phaser.Scene {
         logo.setAlpha(0);
         logo.y += 50;
 
-        // Ssobe e faz um fade-in
+        // Sobe e faz um fade-in
         this.tweens.add({
             targets: logo,
             y: logo.y - 50,
@@ -199,5 +267,28 @@ class TelaInicial extends Phaser.Scene {
             }
         });
 
+    }
+
+    update(){
+        if (this.movimento) {
+            //Phaser tem uma taxa de 60FPS no update
+            //Somar o tempo de um frame em seg à variável tempo das funções matemáticas
+            this.tempo += 1 / 60;
+
+            //Chamar a função criada para as animações matemáticas
+            this.movimentoLogo(this.logoAnim1, this.tempo); //elemento usado: Logo 1
+            this.movimentoLogo(this.logoAnim2, this.tempo); //elemento usado: Logo 2
+
+            //Parar o movimento ao fim da duração
+            if (this.tempo >= this.duracao){
+                this.movimento = false;
+                this.tempo = 0; //Resetar para uma outra vez
+                this.logoAnim1.setVisible(false);
+                this.logoAnim2.setVisible(false);
+            }
+        }
+        
+
+      
     }
 }
