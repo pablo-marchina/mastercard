@@ -2,6 +2,7 @@
 class TelaTrilha extends Phaser.Scene {
     constructor() {
         super({ key: 'telaTrilha' });
+        // Saldo local mantido por compatibilidade caso a cena use esse valor no futuro
         this.saldo = 0;
     }
 
@@ -37,6 +38,7 @@ class TelaTrilha extends Phaser.Scene {
         // Barra decorativa do topo: garante que fique acima do fundo e dos níveis
         const barraTopo = this.add.image(182.5, 45, 'retangulo_2').setDisplaySize(365, 90).setDepth(10);
 
+        // Lê a pontuação global e desenha o texto no mesmo lugar usado na cena de perguntas
         const pontuacao = this.registry.get('pontuacao') || 0;
         this.add.text(335, 30, `R$ ${pontuacao}`, {
             fontFamily: 'Inclusive Sans',
@@ -59,6 +61,7 @@ class TelaTrilha extends Phaser.Scene {
 
         // Função auxiliar para adicionar efeito de "mexer" ao passar o mouse
         const adicionarEfeitoHover = (item) => {
+            // Cada evento ajusta a escala para passar sensação de botão vivo
             item.on('pointerover', () => {
                 this.tweens.add({
                     targets: item,
@@ -161,6 +164,7 @@ class TelaTrilha extends Phaser.Scene {
         ];
 
         // Cria todos os níveis a partir dos dados acima, já na ordem correta da trilha
+        // Converte os dados em Game Objects interativos e guarda a sequência para configurar o estado
         const sequenciaNiveis = dadosNiveis.map(({ key, x, y, titulo, descricao }, index) => {
             const nivel = this.add.image(x, y, key)
                 .setScale(0.22)
@@ -193,6 +197,7 @@ class TelaTrilha extends Phaser.Scene {
             .setInteractive();
 
         // Container do pop-up começa pequeno e invisível para animar a entrada
+        // Container centraliza todos os elementos do pop-up para animar abertura e fechamento juntos
         const containerPopup = this.add.container(182.5, 300)
             .setDepth(21)
             .setScale(0)
@@ -245,6 +250,7 @@ class TelaTrilha extends Phaser.Scene {
             padding: { x: 16, y: 8 }
         }).setOrigin(0.5).setInteractive({ useHandCursor: true });
 
+        // Agrupa todos os itens visuais para o tween atuar no pop-up inteiro
         containerPopup.add([fundoPopup, txtTitulo, separador, txtDescricao, bordaBtnFechar, btnFechar, btnContinuar]);
 
         // Anima a entrada do pop-up com efeito elástico de crescimento
@@ -280,8 +286,10 @@ class TelaTrilha extends Phaser.Scene {
         // Botão Continuar: fecha o pop-up e navega para a fase se estiver desbloqueada
         btnContinuar.on('pointerdown', () => {
             fecharPopup(() => {
+                // Só entra na fase se o nível clicado já estiver liberado pela progressão atual
                 if (index <= this.nivelDesbloqueado) {
                     let ilhaEscolhida = 'ilha' + (index + 1);
+                    // Recupera a dificuldade escolhida antes de montar a cena de perguntas
                     const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
                     this.scene.start('cenaPergunta', {
                         ilha: ilhaEscolhida,

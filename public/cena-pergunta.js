@@ -3,6 +3,7 @@ class CenaPergunta extends Phaser.Scene {
         super({ key: 'cenaPergunta' });
     }
 
+    // Init: recebe os dados da cena anterior e prepara o estado da rodada atual
     init(data) {
         this.modo = data.modo || 'iniciante'; 
         this.ilha = data.ilha || 'ilha1';
@@ -12,6 +13,7 @@ class CenaPergunta extends Phaser.Scene {
         this.textoPontuacao = null;
     }
 
+    // Preload: carrega os fundos das perguntas e os elementos visuais da interface
     preload() {
 
         const dificuldades = ['iniciante', 'intermediario', 'avancado'];
@@ -38,6 +40,7 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('wink_bolha', 'assets/mensagemWink.png');
     }
 
+    // Create: garante a pontuação inicial e monta a primeira pergunta da cena
     create() {
         if (this.registry.get('pontuacao') === undefined) {
             this.registry.set('pontuacao', 0);
@@ -50,6 +53,7 @@ class CenaPergunta extends Phaser.Scene {
 
         // Remove todos os elementos visuais da questão anterior antes de montar a nova
         this.children.removeAll(true);
+        // Limpa as flags da questão para o cálculo da próxima pontuação começar do zero
         this.errouQuestaoAtual = false;
         this.usouDicaQuestaoAtual = false;
 
@@ -71,9 +75,11 @@ class CenaPergunta extends Phaser.Scene {
 
         // Exibe a imagem de fundo correspondente à questão atual
         this.add.image(182.5, 300, dadosQuestao.fundo).setScale(0.226);
+        // Recria o texto da pontuação sempre que uma nova pergunta entra em tela
         this.criarPontuacao();
    
 
+        // Botão de saída direta para abandonar a cena e voltar para a trilha
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true})
             .on('pointerdown', () => {
                 this.scene.start('telaTrilha');
@@ -86,6 +92,7 @@ class CenaPergunta extends Phaser.Scene {
         // Criamos o botão dentro do montarQuestao para que ele acompanhe cada pergunta
         this.botaoWink = this.add.image(50, 563, 'wink_padrao').setScale(0.18).setInteractive({ useHandCursor: true});
 
+        // Frases aleatórias para o Wink parecer mais vivo enquanto a pergunta está aberta
         this.frasesWink = [
             'Quer uma dica? Clique em mim!',
             'Não está entendendo? Eu te ajudo 😉',
@@ -95,6 +102,7 @@ class CenaPergunta extends Phaser.Scene {
         ];
         
 
+        // Escolhe uma das frases para ser exibida assim que a questão aparece
         const fraseInicial = Phaser.Utils.Array.GetRandom(this.frasesWink);
 
         this.textoWink = this.add.text(110, 566, fraseInicial, {
@@ -110,14 +118,17 @@ class CenaPergunta extends Phaser.Scene {
             this.mostrarDica(dadosQuestao.dica);
         });
        
+        // Ícone de menu que abre a camada de configuração sem sair da cena atual
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
         .setInteractive({ useHandCursor: true })
         .on('pointerdown', () => {
          this.scene.launch('configuração')
         });
 
+        // Balão decorativo usado como base visual para a fala do Wink
         this.add.image(168, 564, 'wink_bolha').setScale(0.6).setDepth(100);
 
+        // Segundo botão de voltar com navegação interna entre perguntas já visitadas
         this.add.image(315, 560, 'voltar')
             .setScale(0.8)
             .setInteractive({ useHandCursor: true })
@@ -134,12 +145,14 @@ class CenaPergunta extends Phaser.Scene {
         
     });
 
+        // Timer que troca a frase do Wink em intervalos fixos para não deixar a HUD parada
         this.time.addEvent({
             delay: 8000,
             loop: true,
             callback: () => {
                 const novaFrase = Phaser.Utils.Array.GetRandom(this.frasesWink);
 
+                // Faz a troca do texto com fade para suavizar a atualização da fala
                 this.tweens.add({
                     targets: this.textoWink,
                     alpha: 0,
@@ -158,6 +171,7 @@ class CenaPergunta extends Phaser.Scene {
         });
     }   
 
+    // Cria o texto da pontuação no topo usando o valor persistido no registry
     criarPontuacao() {
         const valorPontuacao = this.registry.get('pontuacao') || 0;
 
@@ -169,6 +183,7 @@ class CenaPergunta extends Phaser.Scene {
         }).setOrigin(1, 0).setDepth(1000);
     }
 
+    // Atualiza o valor salvo e sincroniza a HUD quando a pontuação muda
     atualizarPontuacao(valor) {
         this.registry.set('pontuacao', valor);
 
@@ -177,6 +192,7 @@ class CenaPergunta extends Phaser.Scene {
         }
     }
 
+    // Decide a recompensa da pergunta com base em erro anterior ou uso de dica
     calcularPontosQuestao() {
         if (this.errouQuestaoAtual || this.usouDicaQuestaoAtual) {
             return 5;
@@ -185,9 +201,11 @@ class CenaPergunta extends Phaser.Scene {
         return 10;
     }
 
+    // Abre o pop-up de dica e marca que a questão já teve ajuda do Wink
     mostrarDica(textoDica) {
         this.usouDicaQuestaoAtual = true;
 
+        // O bloqueador impede clique no restante da cena enquanto a dica está aberta
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6).setInteractive().setDepth(2000);
         const containerDica = this.add.container(182.5, 300).setDepth(2001);
 
@@ -198,6 +216,7 @@ class CenaPergunta extends Phaser.Scene {
         caixa.fillRoundedRect(-165, -220, 330, 440, 22);
         caixa.strokeRoundedRect(-165, -220, 330, 440, 22);
 
+        // Ilustração do Wink usada como cabeçalho visual da dica
         const wink_HUD = this.add.image(-1, -183, 'wink_HUD').setScale(0.415);
 
         const texto = this.add.text(0, -20, textoDica || 'O Wink está sem dicas agora!', {
@@ -208,6 +227,7 @@ class CenaPergunta extends Phaser.Scene {
             wordWrap: { width: 230 }
         }).setOrigin(0.5);
 
+        // Botão simples para fechar o pop-up sem alterar o restante da pergunta
         const btnFechar = this.add.rectangle(0, 172, 110, 42, 0xEB001B).setInteractive({ useHandCursor: true });
 
         const txtBotao = this.add.text(0, 172, 'Entendi', {
@@ -216,6 +236,7 @@ class CenaPergunta extends Phaser.Scene {
             color: '#ffffff',
         }).setOrigin(0.5);
 
+        // Container agrupa todos os elementos do pop-up para animar tudo junto
         containerDica.add([caixa, wink_HUD, texto, btnFechar, txtBotao]);
         containerDica.setScale(1.1);
         containerDica.setAlpha(0);
@@ -228,6 +249,7 @@ class CenaPergunta extends Phaser.Scene {
             ease: 'Power2'
         });
 
+        // Fecha o pop-up destruindo apenas os objetos criados nesta abertura
         btnFechar.on('pointerdown', () => {
             containerDica.destroy();
             bloqueador.destroy();
@@ -268,9 +290,11 @@ class CenaPergunta extends Phaser.Scene {
     });
     }
 
+    // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
         // Destaca o botão clicado com cor verde para indicar acerto
         botaoAlternativaImage.setTint(0x00FF00);
+        // Usa as flags acumuladas nesta questão para definir quantos pontos entram no saldo
         const pontuacaoAtual = this.registry.get('pontuacao') || 0;
         const pontosGanhos = this.calcularPontosQuestao();
         this.atualizarPontuacao(pontuacaoAtual + pontosGanhos);
@@ -289,6 +313,7 @@ class CenaPergunta extends Phaser.Scene {
         // Recupera os dados da questão atual para exibir o feedback de acerto
         const dadosQuestao = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
+        // Elementos visuais do pop-up de acerto
         const imgCerto = this.add.image(0, 0, 'certo').setScale(0.32);
 
         const txtHeaderAcerto = this.add.text(0, -70, 'Parabéns! Você escolheu com consciência.', {
@@ -330,6 +355,7 @@ class CenaPergunta extends Phaser.Scene {
             ease: 'Power2'
         });
 
+        // Ao confirmar, fecha o feedback e decide se monta a próxima questão ou volta à trilha
         btnOkAcerto.on('pointerdown', () => {
             // Restaura a câmera e destrói o pop-up antes de avançar
             this.cameras.main.scrollY = 0;
@@ -355,9 +381,11 @@ class CenaPergunta extends Phaser.Scene {
         }); 
     }
 
+    // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente
     respostaErrada(botaoAlternativaImage) {
         // Destaca o botão clicado com cor vermelha para indicar erro
         botaoAlternativaImage.setTint(0xE63946);
+        // Marca o erro para reduzir a pontuação caso o acerto venha depois
         this.errouQuestaoAtual = true;
 
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de erro
@@ -380,6 +408,7 @@ class CenaPergunta extends Phaser.Scene {
         const dadosQuestao = perguntas[this.modo][this.ilha][this.indiceQuestao];
 
         // Pop-up
+        // Elementos visuais do pop-up de erro
         const imgErrado = this.add.image(182.5, 650, 'errado').setScale(0.32).setDepth(1000);
 
         const txtHeaderErro = this.add.text(182.5, 580, 'Essa escolha pode trazer consequências...', {
@@ -405,6 +434,7 @@ class CenaPergunta extends Phaser.Scene {
             .setDepth(1002)
             .setInteractive({ useHandCursor: true });
 
+        // Fecha o pop-up e devolve o controle para o jogador responder de novo
         btnOkErro.on('pointerdown', () => {
             botaoAlternativaImage.clearTint();
             imgErrado.destroy();
