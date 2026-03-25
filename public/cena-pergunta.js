@@ -38,10 +38,11 @@ class CenaPergunta extends Phaser.Scene {
     create() {    
 
         this.montarQuestao();
-
+        
     }
 
     montarQuestao() {
+
         // Remove todos os elementos visuais da questão anterior antes de montar a nova
         this.children.removeAll(true);
 
