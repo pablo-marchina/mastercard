@@ -37,6 +37,14 @@ class TelaTrilha extends Phaser.Scene {
         // Barra decorativa do topo: garante que fique acima do fundo e dos níveis
         const barraTopo = this.add.image(182.5, 45, 'retangulo_2').setDisplaySize(365, 90).setDepth(10);
 
+        const pontuacao = this.registry.get('pontuacao') || 0;
+        this.add.text(335, 30, `R$ ${pontuacao}`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '20px',
+            color: '#ffffff',
+            align: 'right'
+        }).setOrigin(1, 0).setDepth(1000);
+
         // Ícone de menu (canto superior esquerdo)
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })

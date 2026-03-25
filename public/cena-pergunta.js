@@ -7,6 +7,9 @@ class CenaPergunta extends Phaser.Scene {
         this.modo = data.modo || 'iniciante'; 
         this.ilha = data.ilha || 'ilha1';
         this.indiceQuestao = 0; 
+        this.errouQuestaoAtual = false;
+        this.usouDicaQuestaoAtual = false;
+        this.textoPontuacao = null;
     }
 
     preload() {
@@ -35,16 +38,20 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('wink_bolha', 'assets/mensagemWink.png');
     }
 
-    create() {    
+    create() {
+        if (this.registry.get('pontuacao') === undefined) {
+            this.registry.set('pontuacao', 0);
+        }
 
         this.montarQuestao();
-
     }
 
     montarQuestao() {
 
         // Remove todos os elementos visuais da questão anterior antes de montar a nova
         this.children.removeAll(true);
+        this.errouQuestaoAtual = false;
+        this.usouDicaQuestaoAtual = false;
 
         // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessa-los
         if (!perguntas[this.modo] || !perguntas[this.modo][this.ilha]) {
@@ -64,6 +71,7 @@ class CenaPergunta extends Phaser.Scene {
 
         // Exibe a imagem de fundo correspondente à questão atual
         this.add.image(182.5, 300, dadosQuestao.fundo).setScale(0.226);
+        this.criarPontuacao();
    
 
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true})
@@ -150,7 +158,35 @@ class CenaPergunta extends Phaser.Scene {
         });
     }   
 
+    criarPontuacao() {
+        const valorPontuacao = this.registry.get('pontuacao') || 0;
+
+        this.textoPontuacao = this.add.text(335, 30, `R$ ${valorPontuacao}`, {
+            fontFamily: 'Inclusive Sans',
+            fontSize: '20px',
+            color: '#ffffff',
+            align: 'right'
+        }).setOrigin(1, 0).setDepth(1000);
+    }
+
+    atualizarPontuacao(valor) {
+        this.registry.set('pontuacao', valor);
+
+        if (this.textoPontuacao) {
+            this.textoPontuacao.setText(`R$ ${valor}`);
+        }
+    }
+
+    calcularPontosQuestao() {
+        if (this.errouQuestaoAtual || this.usouDicaQuestaoAtual) {
+            return 5;
+        }
+
+        return 10;
+    }
+
     mostrarDica(textoDica) {
+        this.usouDicaQuestaoAtual = true;
 
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6).setInteractive().setDepth(2000);
         const containerDica = this.add.container(182.5, 300).setDepth(2001);
@@ -235,6 +271,9 @@ class CenaPergunta extends Phaser.Scene {
     respostaCorreta(botaoAlternativaImage) {
         // Destaca o botão clicado com cor verde para indicar acerto
         botaoAlternativaImage.setTint(0x00FF00);
+        const pontuacaoAtual = this.registry.get('pontuacao') || 0;
+        const pontosGanhos = this.calcularPontosQuestao();
+        this.atualizarPontuacao(pontuacaoAtual + pontosGanhos);
 
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de acerto
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
@@ -319,6 +358,7 @@ class CenaPergunta extends Phaser.Scene {
     respostaErrada(botaoAlternativaImage) {
         // Destaca o botão clicado com cor vermelha para indicar erro
         botaoAlternativaImage.setTint(0xE63946);
+        this.errouQuestaoAtual = true;
 
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de erro
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6)
