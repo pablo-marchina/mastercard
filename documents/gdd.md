@@ -151,7 +151,7 @@ Os impactos gerados pela adoção da solução distribuem-se de forma tridimensi
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
-<img src="../assets/wink.Matriz_de_Riscos_Masterclass_Heatmap.png">
+<img src="../assets/Matriz_de_Riscos_Masterclass_Heatmap.png">
 
 O risco R1, travamentos e baixa responsividade, apresenta probabilidade alta e impacto alto, pois pode ocorrer durante a execução do projeto e comprometer diretamente a navegação entre menu, carregamento, inserção do nome do jogador e fases. Seus principais KPIs são tempo médio de carregamento abaixo de 3 segundos, taxa de crash inferior a 1% e taxa de sucesso superior a 95% no fluxo inicial. A resposta deve combinar prevenção e mitigação, com testes em diferentes tamanhos de tela e aparelhos, correção de gargalos de renderização e validação de responsividade em cada sprint, tendo como meta SMART eliminar travamentos críticos no fluxo principal até a homologação final.
 
