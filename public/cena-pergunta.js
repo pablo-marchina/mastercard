@@ -38,7 +38,7 @@ class CenaPergunta extends Phaser.Scene {
     create() {    
 
         this.montarQuestao();
-        
+
     }
 
     montarQuestao() {
@@ -70,10 +70,13 @@ class CenaPergunta extends Phaser.Scene {
             .on('pointerdown', () => {
                 this.scene.start('telaTrilha');
             });
-   
 
+        
+        // Cria os botões de alternativa com base nos dados da questão
+        this.criarBotoes(dadosQuestao);
+   
         // Criamos o botão dentro do montarQuestao para que ele acompanhe cada pergunta
-        this.botaoWink = this.add.image(50, 563, 'wink_padrao').setScale(0.162).setInteractive({ useHandCursor: true});
+        this.botaoWink = this.add.image(50, 563, 'wink_padrao').setScale(0.18).setInteractive({ useHandCursor: true});
 
         this.frasesWink = [
             'Quer uma dica? Clique em mim!',
@@ -83,14 +86,14 @@ class CenaPergunta extends Phaser.Scene {
             'Tá com dúvida? Vem comigo!'
         ];
         
-        this.add.image(168, 564, 'wink_bolha').setScale(0.47).setDepth(100);
 
         const fraseInicial = Phaser.Utils.Array.GetRandom(this.frasesWink);
 
-        this.textoWink = this.add.text(107, 566, fraseInicial, {
+        this.textoWink = this.add.text(110, 566, fraseInicial, {
             fontFamily: 'Inclusive Sans',
             fontSize: '12px',
             color: '#000000',
+            align : 'center',
             wordWrap: { width: 150 }
         }).setOrigin(0, 0.5).setDepth(101);
 
@@ -99,11 +102,13 @@ class CenaPergunta extends Phaser.Scene {
             this.mostrarDica(dadosQuestao.dica);
         });
        
-        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+        this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
         .setInteractive({ useHandCursor: true })
         .on('pointerdown', () => {
          this.scene.launch('configuração')
         });
+
+        this.add.image(168, 564, 'wink_bolha').setScale(0.6).setDepth(100);
 
         // Botão voltar recriado a cada questão
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
@@ -111,14 +116,8 @@ class CenaPergunta extends Phaser.Scene {
     // Ainda há perguntas anteriores: volta uma questão
         this.indiceQuestao--;
         this.montarQuestao();
-        } else {
-            // Já está na primeira questão: volta para o contexto
-            this.scene.start('contextoFacil');
         }
         });
-
-        // Cria os botões de alternativa com base nos dados da questão
-        this.criarBotoes(dadosQuestao);
 
         this.time.addEvent({
             delay: 8000,
@@ -145,6 +144,7 @@ class CenaPergunta extends Phaser.Scene {
     }   
 
     mostrarDica(textoDica) {
+
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6).setInteractive().setDepth(2000);
         const containerDica = this.add.container(182.5, 300).setDepth(2001);
 
@@ -159,7 +159,7 @@ class CenaPergunta extends Phaser.Scene {
 
         const texto = this.add.text(0, -20, textoDica || 'O Wink está sem dicas agora!', {
             fontFamily: 'Inclusive Sans',
-            fontSize: '16px',
+            fontSize: '18px',
             color: '#333333',
             align: 'center',
             wordWrap: { width: 230 }
@@ -169,9 +169,8 @@ class CenaPergunta extends Phaser.Scene {
 
         const txtBotao = this.add.text(0, 172, 'Entendi', {
             fontFamily: 'Inclusive Sans',
-            fontSize: '16px',
+            fontSize: '18px',
             color: '#ffffff',
-            fontStyle: 'bold'
         }).setOrigin(0.5);
 
         containerDica.add([caixa, wink_HUD, texto, btnFechar, txtBotao]);
@@ -233,6 +232,7 @@ class CenaPergunta extends Phaser.Scene {
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de acerto
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6);
         bloqueador.setInteractive();
+        bloqueador.setDepth(999);
 
         // Container do pop-up começa invisível e pequeno para animar a entrada
         const containerAcerto = this.add.container(182.5, 650);
@@ -255,15 +255,15 @@ class CenaPergunta extends Phaser.Scene {
             wordWrap: { width: 400 }
         }).setOrigin(0.5);
 
-        const txtFeedbackAcerto = this.add.text(30, -1, dadosQuestao.feedback[1], {
+        const txtFeedbackAcerto = this.add.text(1, -25, dadosQuestao.feedback[1], {
             fontFamily: 'Inclusive Sans',
-            fontSize: '14px',
+            fontSize: '15px',
             color: '#000000',
             align: 'center',
-            wordWrap: { width: 200 }
+            wordWrap: { width: 300 }
         }).setOrigin(0.5);
 
-        const btnOkAcerto = this.add.image(25, 50, 'ok-acerto').setScale(0.07).setInteractive({ useHandCursor: true });
+        const btnOkAcerto = this.add.image(0, 50, 'ok-acerto').setScale(0.1).setInteractive({ useHandCursor: true });
 
         containerAcerto.add([imgCerto, txtHeaderAcerto, txtFeedbackAcerto, btnOkAcerto]);
 
@@ -335,26 +335,26 @@ class CenaPergunta extends Phaser.Scene {
         // Pop-up
         const imgErrado = this.add.image(182.5, 650, 'errado').setScale(0.32).setDepth(1000);
 
-        const txtHeaderErro = this.add.text(182.5, 580, 'Ops! Essa escolha pode trazer consequências...', {
+        const txtHeaderErro = this.add.text(182.5, 580, 'Essa escolha pode trazer consequências...', {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#ff0000',
             stroke: '#ff0000',
             strokeThickness: 0.8,
             align: 'center',
-            wordWrap: { width: 260 }
+            wordWrap: { width: 400 }
         }).setOrigin(0.5).setDepth(1001);
 
-        const txtFeedbackErro = this.add.text(212.5, 630, dadosQuestao.feedback[0], {
+        const txtFeedbackErro = this.add.text(180, 630, dadosQuestao.feedback[0], {
             fontFamily: 'Inclusive Sans',
-            fontSize: '14px',
+            fontSize: '15px',
             color: '#000000',
             align: 'center',
-            wordWrap: { width: 220 }
+            wordWrap: { width: 300 }
         }).setOrigin(0.5).setDepth(1001);
 
-        const btnOkErro = this.add.image(202.5, 700, 'ok-erro')
-            .setScale(0.32)
+        const btnOkErro = this.add.image(180, 700, 'ok-erro')
+            .setScale(0.29)
             .setDepth(1002)
             .setInteractive({ useHandCursor: true });
 

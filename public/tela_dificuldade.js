@@ -7,7 +7,7 @@ class TelaDificuldade extends Phaser.Scene {
     // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
         this.load.image('branco', 'assets/branco.jpg'); // Fundo branco
-        this.load.image('icone_lista', 'assets/lista_branca.png'); // Ícone menu
+        this.load.image('lista', 'assets/lista.png');// Ícone menu
         this.load.image('cartao_facil', 'assets/cartao_facil.png'); // Cartão nível iniciante
         this.load.image('cartao_medio', 'assets/cartao_medio.png'); // Cartão nível intermediário
         this.load.image('cartao_dificil', 'assets/cartao_dificil.png'); // Cartão nível avançado
@@ -31,7 +31,7 @@ class TelaDificuldade extends Phaser.Scene {
         // Criação do container do cartão intermediário
         const cartaoIntermediario = this.add.container(450, 400);
 
-        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+        this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
                 this.scene.launch('configuração')

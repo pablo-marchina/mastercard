@@ -8,7 +8,7 @@ class TelaTrilha extends Phaser.Scene {
     // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
         this.load.image('fundo_mapa', 'assets/tela.trilha.jpg'); // Imagem de fundo do mapa
-        this.load.image('icone_lista', 'assets/lista_branca.png'); // Ícone de menu (para contraste com fundo escuro)
+        this.load.image('lista', 'assets/lista.png'); // Ícone de menu (para contraste com fundo escuro)
         this.load.image('voltar', 'assets/voltar.png'); // Botão de voltar
         this.load.image('retangulo_2', 'assets/retangulo_2.png'); // Barra decorativa do topo da tela
 
@@ -38,7 +38,7 @@ class TelaTrilha extends Phaser.Scene {
         const barraTopo = this.add.image(182.5, 45, 'retangulo_2').setDisplaySize(365, 90).setDepth(10);
 
         // Ícone de menu (canto superior esquerdo)
-        this.add.image(40, 45, 'icone_lista').setScale(0.65).setDepth(11)
+        this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
                 this.scene.launch('configuração')
