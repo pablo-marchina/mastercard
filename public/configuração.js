@@ -18,6 +18,11 @@ class Configuracao extends Phaser.Scene {
    create() {
 
 
+        const bloqueadorFundo = this.add.rectangle(199.5, 300, 365, 600, 0x000000, 0.6)
+            .setInteractive() 
+            .setOrigin(0.5);
+
+
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
 
@@ -73,6 +78,8 @@ class Configuracao extends Phaser.Scene {
 
         let posicaoXEdit = textoNome.x + (textoNome.width / 2) + 20;
         let posicaoYEdit = textoNome.y;
+
+
       
         const edit = this.add.image(posicaoXEdit, posicaoYEdit, 'editar')
             .setScale(0.9)
@@ -147,6 +154,8 @@ class Configuracao extends Phaser.Scene {
                 }
             });
         });
+
+
     
         let btnFechar = this.add.image(larguraJanela / 2, alturaJanela - 50, 'fechar')
             .setOrigin(0.5)

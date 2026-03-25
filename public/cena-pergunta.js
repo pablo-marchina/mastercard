@@ -110,14 +110,21 @@ class CenaPergunta extends Phaser.Scene {
 
         this.add.image(168, 564, 'wink_bolha').setScale(0.6).setDepth(100);
 
-        // Botão voltar recriado a cada questão
-        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+        this.add.image(315, 560, 'voltar')
+            .setScale(0.8)
+            .setInteractive({ useHandCursor: true })
+            .on('pointerdown', () => {
+        
         if (this.indiceQuestao > 0) {
-    // Ainda há perguntas anteriores: volta uma questão
-        this.indiceQuestao--;
-        this.montarQuestao();
+            // Ainda há perguntas anteriores: volta uma questão
+            this.indiceQuestao--;
+            this.montarQuestao(); // Colocamos isso AQUI DENTRO!
+        } else {
+            // Já estamos na primeira questão (índice 0), então volta pro mapa
+            this.scene.start('telaTrilha');
         }
-        });
+        
+    });
 
         this.time.addEvent({
             delay: 8000,
