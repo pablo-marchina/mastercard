@@ -32,7 +32,7 @@ window.onload = function () {
 
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('telaTrilha');
+        game.scene.start('telaInicial');
     });
 };
 
