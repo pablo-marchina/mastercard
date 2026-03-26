@@ -442,7 +442,7 @@ Nesta seção, será descrito o uso de funções matemáticas para configurar o 
 * this.logoAnim1 (linha 85 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
 * this.logoAnim2 (linha 86 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
 
-<img scr="assets/animMatElem.png">
+<img src="assets/animMatElem.png">
 
 ## 3.8.2. Posições iniciais:
 * this.logoAnim1: xi = -110 px  e  yi = 450 px (height/2 + 150) (linha 90 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
