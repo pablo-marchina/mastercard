@@ -79,10 +79,10 @@ class CenaPergunta extends Phaser.Scene {
         this.criarPontuacao();
    
 
-        // Botão de saída direta para abandonar a cena e voltar para a trilha
+        // Botão de saída direta para abandonar a cena e voltar
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true})
             .on('pointerdown', () => {
-                this.scene.start('telaTrilha');
+                this.scene.start('contextoFacil');
             });
 
         
@@ -140,7 +140,7 @@ class CenaPergunta extends Phaser.Scene {
             this.montarQuestao(); // Colocamos isso AQUI DENTRO!
         } else {
             // Já estamos na primeira questão (índice 0), então volta pro mapa
-            this.scene.start('telaTrilha');
+            this.scene.start('contextoFacil');
         }
         
     });
