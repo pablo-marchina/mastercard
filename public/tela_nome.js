@@ -17,7 +17,6 @@ class TelaNome extends Phaser.Scene {
         // Background
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
-        this.add.image(40, 45, 'lista').setScale(0.65);
 
         const textoTitulo = this.add.text(
             this.cameras.main.centerX,

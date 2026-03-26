@@ -66,6 +66,8 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('branco', 'assets/branco.jpg');
         this.load.image('botao', 'assets/retangulo_2.png');
         this.load.image('fundo', 'assets/fundo_azul.png');
+        this.load.image('musica_on', 'assets/musica.png')
+        this.load.image('musica_off', 'assets/musica-off.png')
         
     }
 
@@ -76,8 +78,25 @@ class TelaInicial extends Phaser.Scene {
         // Sobreposição clara
         this.add.image(182.5, 300, 'branco').setScale(3);
 
+        let btnMusicaOn = this.add.image(300, 70, 'musica_on')
+        .setScale(0.7)
+        .setInteractive();
+
+        let btnMusicaOff = this.add.image(300, 70, 'musica_off')
+            .setScale(0.7)
+            .setInteractive()
+            .setVisible(false); // começa escondido
+
+        btnMusicaOn.on('pointerdown', () => {
+            btnMusicaOn.setVisible(false);
+            btnMusicaOff.setVisible(true);
+        });
+
+        btnMusicaOff.on('pointerdown', () => {
+            btnMusicaOff.setVisible(false);
+            btnMusicaOn.setVisible(true);
+        });
         // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
-        
         const { width, height } = this.scale;
 
         //configs para a função matemática

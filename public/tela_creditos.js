@@ -5,6 +5,7 @@ class TelaCreditos extends Phaser.Scene {
 
     preload() {
         this.load.image('voltar', 'assets/voltar.png');
+
     }
 
     create() {
@@ -33,5 +34,6 @@ class TelaCreditos extends Phaser.Scene {
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaInicial');
         });
+        
     }
 }

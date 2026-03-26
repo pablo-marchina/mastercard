@@ -70,7 +70,8 @@ class TelaCarregamento extends Phaser.Scene {
 
         // Adição da barra de progresso
         const barraFundo = this.add.rectangle(182.5, 420, 250, 20, 0xcccccc);
-        const barraProgresso = this.add.rectangle(60, 420, 0, 20, 0xB60000).setOrigin(0, 0.5);
+        // Usa a mesma borda esquerda da barra cinza para o preenchimento encaixar sem deslocamento
+        const barraProgresso = this.add.rectangle(57.5, 420, 0, 20, 0xB60000).setOrigin(0, 0.5);
         // O setOrigin fixa o ponto de ancoragem na esquerda da barra, o que faz ela crescer para a direita
 
         // Tween que anima a largura da barra para preencher a barra de fundo
