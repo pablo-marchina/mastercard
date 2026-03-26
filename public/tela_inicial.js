@@ -20,7 +20,7 @@ class TelaInicial extends Phaser.Scene {
             const posX = xi + vx * t; //Função do movimento horizontal
 
             //Movimento Uniformemente Variado(MUV)[Eixo Y]
-            const ay = (2 * (yf - yi)) / (tempoTotal * tempoTotal); //aceleração retirada da formula S - So = at^2/2
+            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); //aceleração retirada da formula S - So = at^2/2
             const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
             const posY = yi + (ay * (t ** 2)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
 
@@ -44,7 +44,7 @@ class TelaInicial extends Phaser.Scene {
             const posX = xi + vx * t; //Função do movimento horizontal
 
             //Movimento Uniformemente Variado(MUV)[Eixo Y]
-            const ay = (2 * (yf - yi)) / (tempoTotal * tempoTotal); //aceleração retirada da formula S - So = at^2/2
+            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); //aceleração retirada da formula S - So = at^2/2
             const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
             const posY = yi + (ay * (t * t)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
 
@@ -80,25 +80,25 @@ class TelaInicial extends Phaser.Scene {
         
         const { width, height } = this.scale;
 
-        //configs para a animação matemática+
-        //elementos a serem animados
-        this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
-        this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); //elemento 2
+        //configs para a função matemática
+            //elementos a serem animados pela função matemática
+            this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
+            this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); //elemento 2
 
 
-        //parâmetros para a animação
-        this.posInicial1 = { x: -110, y: height/2 + 150}; //elemento 1
-        this.posInicial2 = { x: 475, y: height/2 - 250}; //elemento 2
-        this.posFinal = { x: width/2 -5, y: height/2 - 46};
-        this.duracao = 2; //tempo em segundos
+            //parâmetros para a animação
+            this.posInicial1 = { x: -110, y: height/2 + 150}; //posição inicial do elemento 1
+            this.posInicial2 = { x: 475, y: height/2 - 250}; //posição inicial do elemento 2
+            this.posFinal = { x: width/2 -5, y: height/2 - 46}; //posição final de ambos os elementos
+            this.duracao = 2; //tempo em segundos
         
-        //variáveis de contreole da animação
-        this.tempo = 0; //inicia em zero
-        this.movimento = true //definido como true para começar assim que o jogo abrir
+            //variáveis de contreole da animação
+            this.tempo = 0; //inicia em zero
+            this.movimento = true //definido como true para começar assim que o jogo abrir
 
 
 
-        // Ellipse de baixo animada com tween de subida e descida
+        // Elipse de baixo animada com tween de subida e descida
         this.elipseBaixo = this.add.image(275, 500, 'elipse').setScale(0.7);
 
         // Tween cria um movimento em loop (yoyo) infinito (repeat = -1)
