@@ -105,13 +105,13 @@ class CenaPergunta extends Phaser.Scene {
         // Escolhe uma das frases para ser exibida assim que a questão aparece
         const fraseInicial = Phaser.Utils.Array.GetRandom(this.frasesWink);
 
-        this.textoWink = this.add.text(110, 566, fraseInicial, {
+        this.textoWink = this.add.text(168, 564, fraseInicial, {
             fontFamily: 'Inclusive Sans',
             fontSize: '12px',
             color: '#000000',
             align : 'center',
-            wordWrap: { width: 150 }
-        }).setOrigin(0, 0.5).setDepth(101);
+            wordWrap: { width: 120 }
+        }).setOrigin(0.5).setDepth(101);
 
         // clique do wink
         this.botaoWink.on('pointerdown', () => {
