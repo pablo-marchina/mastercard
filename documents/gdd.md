@@ -434,9 +434,49 @@ O Masterclass utiliza interações baseadas em toque (touch) para dispositivos m
 | **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Carrega a fase correspondente à idade/etapa financeira, desde que a anterior tenha sido concluída. |
 | **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres para definir o nome do usuário no perfil. |
 
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
+## 3.8. Implementação Matemática de Animação/Movimento (sprint 4):
 
-*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
+Nesta seção, será descrito o uso de funções matemáticas para configurar o movimento vertical e horizontal de dois elementos em nosso jogo. 
+
+3.8.1. Elementos animados:
+    3.8.1.1. this.logoAnim1 (linha 85 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.1.2. this.logoAnim2 (linha 86 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+
+    <img scr="..assets/animMatElem.png">
+
+3.8.2. Posições iniciais:
+    3.8.2.1. this.logoAnim1: xi = -110 px  e  yi = 450 px (height/2 + 150) (linha 90 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.2.2. this.logoAnim2: xi = 475 px  e  yi = 50 px (height/2 - 250) (linha 91 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    
+3.8.3. Posições finais (comuns a ambos):
+    3.8.3.1. xf = 177,5 px (width/2 - 5)  e  yf = 254 px (height/2 - 46) (linha 92 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    
+3.8.4. Tempo total da animação:
+    3.8.4.1. this.duracao = 2 segundos (linha 93 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    
+3.8.5. Funções: (da linha 9 a 59 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.5.1. Velocidade no eixo x (MU): Dúvida números ou xi
+        3.8.5.1.1. this.logoAnim1: Vx = (xf - xi)/ this.duracao (linha 19 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+        3.8.5.1.2. this.logoAnim2: Vx = (xf - xi)/ this.duracao (linha 43 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.5.2. Coordenada no eixo x (MU):  Dúvida números ou xi
+        3.8.5.2.1. this.logoAnim1: posX = xi + Vx * this.tempo (linha 20 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+        3.8.5.2.2. this.logoAnim2: posX = xi + Vx * this.tempo (linha 44 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.5.3. Aceleração no eixo y (MUV):
+        3.8.5.3.1. this.logoAnim1: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 23 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+        3.8.5.3.2. this.logoAnim2: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 47 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    3.8.5.4. Velocidade no eixo y (MUV):
+        3.8.5.4.1. this.logoAnim1: vy = ay * this.tempo  (linha 24 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+        3.8.5.4.2. this.logoAnim2: vy = ay * this.tempo  (linha 48 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+    3.8.5.5. Coordenada no eixo y (MUV):
+        3.8.5.5.1. this.logoAnim1: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 25 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+        3.8.5.5.2. this.logoAnim2: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 49 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+        
+3.8.6. Referências:
+    3.8.6.1. HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de física, v. 1**: mecânica. 12. ed. Rio de Janeiro: LTC, 2023.
+    3.8.6.2. https://brasilescola.uol.com.br/fisica/introducao-cinematica.htm
+    
+3.8.7. Link do arquivo, além dos hiperlinks:
+    3.8.7.1. https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
