@@ -60,23 +60,19 @@ class TelaInicial extends Phaser.Scene {
 
     // Carregamento dos assets (imagens) necessários para a tela inicial
     preload() {
-        this.load.image('logo', 'assets/logo.png');
-        this.load.image('masterclass', 'assets/masterclass.png');
-        this.load.image('elipse', 'assets/elipse.png');
-        this.load.image('branco', 'assets/branco.jpg');
-        this.load.image('botao', 'assets/retangulo_2.png');
-        this.load.image('fundo', 'assets/fundo_azul.png');
-        this.load.image('musica_on', 'assets/musica.png')
-        this.load.image('musica_off', 'assets/musica-off.png')
-        
+        this.load.image('logo', 'assets/identidade_de_marca/logo.png');
+        this.load.image('masterclass', 'assets/identidade_de_marca/masterclass.png');
+        this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
+        this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
+        this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
+        this.load.image('musica_on', 'assets/icones_gerais/musica.png')
+        this.load.image('musica_off', 'assets/icones_gerais/musica-off.png')
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
         // Imagem de background
-        this.add.image(182.5, 300, 'fundo').setScale(1);
-        // Sobreposição clara
-        this.add.image(182.5, 300, 'branco').setScale(3);
+        this.add.image(182.5, 300, 'branco').setScale(1);
 
         let btnMusicaOn = this.add.image(300, 70, 'musica_on')
         .setScale(0.7)
@@ -118,7 +114,7 @@ class TelaInicial extends Phaser.Scene {
 
 
         // Elipse de baixo animada com tween de subida e descida
-        this.elipseBaixo = this.add.image(275, 500, 'elipse').setScale(0.7);
+        this.elipseBaixo = this.add.image(310, 520, 'elipse').setScale(0.7);
 
         // Tween cria um movimento em loop (yoyo) infinito (repeat = -1)
         this.tweens.add({

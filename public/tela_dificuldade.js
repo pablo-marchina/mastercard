@@ -6,16 +6,16 @@ class TelaDificuldade extends Phaser.Scene {
 
     // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
-        this.load.image('branco', 'assets/branco.jpg'); // Fundo branco
-        this.load.image('lista', 'assets/lista.png');// Ícone menu
-        this.load.image('cartao_facil', 'assets/cartao_facil.png'); // Cartão nível iniciante
-        this.load.image('cartao_medio', 'assets/cartao_medio.png'); // Cartão nível intermediário
-        this.load.image('cartao_dificil', 'assets/cartao_dificil.png'); // Cartão nível avançado
-        this.load.image('cadeado', 'assets/cadeado.png'); // Cadeado escuro (níveis bloqueados)
-        this.load.image('cadeado_branco', 'assets/cadeado_branco.png'); // Cadeado claro (fundo escuro)
-        this.load.image('perfil', 'assets/conta.png'); // Ícone de perfil do jogador
-        this.load.image('voltar', 'assets/voltar.png'); // Botão de voltar
-        this.load.image('retangulo', 'assets/retangulo_2.png'); // Barra decorativa do topo da tela
+        this.load.image('branco', 'assets/identidade_de_marca/branco.jpg'); // Fundo branco
+        this.load.image('cartao_facil', 'assets/cartoes_dificuldade/cartao_facil.png'); // Cartão nível iniciante
+        this.load.image('cartao_medio', 'assets/cartoes_dificuldade/cartao_medio.png'); // Cartão nível intermediário
+        this.load.image('cartao_dificil', 'assets/cartoes_dificuldade/cartao_dificil.png'); // Cartão nível avançado
+        this.load.image('cadeado', 'assets/icones_gerais/cadeado.png'); // Cadeado escuro (níveis bloqueados)
+        this.load.image('cadeado_branco', 'assets/icones_gerais/cadeado_branco.png'); // Cadeado claro (fundo escuro)
+        this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone de lista (menu)
+        this.load.image('perfil', 'assets/icones_gerais/perfil.png'); // Ícone de perfil do jogador
+        this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
+        this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -114,7 +114,7 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Ícones de navegação (topo e rodapé)
         this.add.image(40, 45, 'lista').setScale(0.65); // Ícone de menu (canto superior esquerdo)
-        this.add.image(315, 45, 'perfil').setScale(0.22); // Ícone de perfil (canto superior direito)
+        this.add.image(315, 45, 'perfil').setScale(0.07); // Ícone de perfil (canto superior direito)
 
         // Botão de voltar > retorna à tela de inserção de nome
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {

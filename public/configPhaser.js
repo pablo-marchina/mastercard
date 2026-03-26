@@ -29,6 +29,7 @@ window.onload = function () {
         game.scene.add('telaCreditos', TelaCreditos);
         game.scene.add('cenaPergunta', CenaPergunta);
         game.scene.add('configuração', Configuracao);
+        game.scene.add('contextoFacil', ContextoFacil);
 
 
         // Define qual cena será iniciada primeiro

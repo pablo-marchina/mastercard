@@ -5,11 +5,11 @@ class TelaNome extends Phaser.Scene {
 
     // Preload: assets locais desta cena
     preload() {
-        this.load.image('branco', 'assets/branco.jpg');
-        this.load.image('retangulo', 'assets/retangulo_2.png');
-        this.load.image('lista', 'assets/lista_branca.png');
-        this.load.image('botao', 'assets/retangulo_2.png');
-        this.load.image('voltar', 'assets/voltar.png');
+        this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
+        this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png');
+        this.load.image('lista', 'assets/navegacao/lista_branca.png');
+        this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
+        this.load.image('voltar', 'assets/navegacao/voltar.png');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações

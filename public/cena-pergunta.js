@@ -27,17 +27,17 @@ class CenaPergunta extends Phaser.Scene {
             });
         }
 
-        this.load.image('lista', 'assets/lista.png');
-        this.load.image('errado', 'assets/errado.png');
-        this.load.image('ok-erro', 'assets/ok-erro.png');
-        this.load.image('ok-acerto', 'assets/ok-acerto.png');
-        this.load.image('certo', 'assets/certo.png');
-        this.load.image('fundo-opcao', 'assets/fundoopcao.png');
-        this.load.image('voltar', 'assets/voltar.png');
-        this.load.image('wink_padrao', 'assets/wink_padrao.png');
-        this.load.image('wink_duvida', 'assets/wink_duvida.png');
-        this.load.image('wink_HUD', 'assets/wink_HUD.png');
-        this.load.image('wink_bolha', 'assets/mensagemWink.png');
+        this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone do menu
+        this.load.image('errado', 'assets/identidade_de_marca/errado.png'); // Imagem do pop-up de erro
+        this.load.image('ok-erro', 'assets/navegacao/ok-erro.png'); // Botão de confirmação do pop-up de erro
+        this.load.image('ok-acerto', 'assets/navegacao/ok-acerto.png'); // Botão de confirmação do pop-up de acerto
+        this.load.image('certo', 'assets/identidade_de_marca/certo.png'); // Imagem do pop-up de acerto
+        this.load.image('fundo-opcao', 'assets/navegacao/fundoopcao.png');
+        this.load.image('voltar', 'assets/navegacao/voltar.png');
+        this.load.image('wink_padrao', 'assets/identidade_de_marca/wink_padrao.png');
+        this.load.image('wink_duvida', 'assets/identidade_de_marca/wink_duvida.png');
+        this.load.image('wink_HUD', 'assets/identidade_de_marca/wink_HUD.png');
+        this.load.image('wink_bolha', 'assets/identidade_de_marca/mensagemWink.png');
     }
 
     // Create: garante a pontuação inicial e monta a primeira pergunta da cena
@@ -90,27 +90,27 @@ class CenaPergunta extends Phaser.Scene {
         this.criarBotoes(dadosQuestao);
    
         // Criamos o botão dentro do montarQuestao para que ele acompanhe cada pergunta
-        this.botaoWink = this.add.image(50, 563, 'wink_padrao').setScale(0.18).setInteractive({ useHandCursor: true});
+        this.botaoWink = this.add.image(50, 550, 'wink_padrao').setScale(0.18).setInteractive({ useHandCursor: true});
 
         // Frases aleatórias para o Wink parecer mais vivo enquanto a pergunta está aberta
         this.frasesWink = [
-            'Quer uma dica? Clique em mim!',
-            'Não está entendendo? Eu te ajudo 😉',
+            'Quer uma dica? \nClique em mim!',
+            'Não está entendendo? \nEu te ajudo!',
             'Posso te dar uma ajudinha...',
-            'Dica rápida? É só clicar aqui!',
-            'Tá com dúvida? Vem comigo!'
+            'Dica rápida? \nÉ só clicar aqui!',
+            'Tá com dúvida? \nVem comigo!'
         ];
         
 
         // Escolhe uma das frases para ser exibida assim que a questão aparece
         const fraseInicial = Phaser.Utils.Array.GetRandom(this.frasesWink);
 
-        this.textoWink = this.add.text(168, 564, fraseInicial, {
+        this.textoWink = this.add.text(168, 550, fraseInicial, {
             fontFamily: 'Inclusive Sans',
-            fontSize: '12px',
+            fontSize: '11px',
             color: '#000000',
             align : 'center',
-            wordWrap: { width: 120 }
+            wordWrap: { width: 140 }
         }).setOrigin(0.5).setDepth(101);
 
         // clique do wink
@@ -126,7 +126,7 @@ class CenaPergunta extends Phaser.Scene {
         });
 
         // Balão decorativo usado como base visual para a fala do Wink
-        this.add.image(168, 564, 'wink_bolha').setScale(0.6).setDepth(100);
+        this.add.image(168, 550, 'wink_bolha').setScale(0.6).setDepth(100);
 
         // Segundo botão de voltar com navegação interna entre perguntas já visitadas
         this.add.image(315, 560, 'voltar')
@@ -261,14 +261,14 @@ class CenaPergunta extends Phaser.Scene {
         dadosQuestao.alternativas.forEach((texto, index) => {
         // Posiciona cada botão verticalmente com espaçamento fixo entre eles
         const x = 182.5; 
-        const y = 330 + (index * 85);
+        const y = 295 + (index * 85);
 
         // Container agrupa a imagem de fundo e o texto da alternativa para movê-los juntos
         const containerAlternativa = this.add.container(x, y);
         const fundoAlternativaImage = this.add.image(0, 0, 'fundo-opcao').setScale(1.02, 1.2).setInteractive({ useHandCursor: true });
         const textoAlternativa = this.add.text(0, -5, texto, { 
             fontFamily: 'Inclusive Sans',
-            fontSize: '13px', 
+            fontSize: '12px', 
             color: '#000',
             align: 'center',
             wordWrap: { 
@@ -328,13 +328,13 @@ class CenaPergunta extends Phaser.Scene {
 
         const txtFeedbackAcerto = this.add.text(1, -25, dadosQuestao.feedback[1], {
             fontFamily: 'Inclusive Sans',
-            fontSize: '15px',
+            fontSize: '13px',
             color: '#000000',
             align: 'center',
             wordWrap: { width: 300 }
         }).setOrigin(0.5);
 
-        const btnOkAcerto = this.add.image(0, 50, 'ok-acerto').setScale(0.1).setInteractive({ useHandCursor: true });
+        const btnOkAcerto = this.add.image(0, 35, 'ok-acerto').setScale(0.1).setInteractive({ useHandCursor: true });
 
         containerAcerto.add([imgCerto, txtHeaderAcerto, txtFeedbackAcerto, btnOkAcerto]);
 
@@ -423,13 +423,13 @@ class CenaPergunta extends Phaser.Scene {
 
         const txtFeedbackErro = this.add.text(180, 630, dadosQuestao.feedback[0], {
             fontFamily: 'Inclusive Sans',
-            fontSize: '15px',
+            fontSize: '13px',
             color: '#000000',
             align: 'center',
             wordWrap: { width: 300 }
         }).setOrigin(0.5).setDepth(1001);
 
-        const btnOkErro = this.add.image(180, 700, 'ok-erro')
+        const btnOkErro = this.add.image(180, 690, 'ok-erro')
             .setScale(0.29)
             .setDepth(1002)
             .setInteractive({ useHandCursor: true });

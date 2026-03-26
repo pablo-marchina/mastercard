@@ -4,15 +4,15 @@ class Configuracao extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('fechar', 'assets/fechar.png');
-        this.load.image('fundo', 'assets/fundo.png');
-        this.load.image('conta', 'assets/conta.png');
-        this.load.image('editar', 'assets/edit.png');
-        this.load.image('som', 'assets/som.png');
-        this.load.image('som-off', 'assets/som-off.png');
-        this.load.image('musica-off', 'assets/musica-off.png');
-        this.load.image('musica', 'assets/musica.png');
-        this.load.image('acessibilidade', 'assets/acessibilidade.png')
+        this.load.image('fechar', 'assets/navegacao/fechar.png');
+        this.load.image('fundo', 'assets/identidade_de_marca/fundo.png');
+        this.load.image('conta', 'assets/icones_gerais/conta.png');
+        this.load.image('editar', 'assets/icones_gerais/edit.png');
+        this.load.image('som', 'assets/icones_gerais/som.png');
+        this.load.image('som-off', 'assets/icones_gerais/som-off.png');
+        this.load.image('musica-off', 'assets/icones_gerais/musica-off.png');
+        this.load.image('musica', 'assets/icones_gerais/musica.png');
+        this.load.image('acessibilidade', 'assets/icones_gerais/acessibilidade.png')
     }
 
    create() {
