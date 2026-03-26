@@ -39,12 +39,12 @@ class ContextoFacil extends Phaser.Scene {
             ilha4: {
                 titulo: 'Você chegou ao topo da montanha! Nesta fase, o foco é proteger tudo o que você construiu.',
                 subtitulo: 'Seu Cartão Mastercard evoluiu com você, tornando-se um verdadeiro escudo.',
-                explicacao: 'Você agora gerencia não apenas o seu dinheiro, mas também educa seus filhos através de cartões adicionais e planeja grandes reformas mantendo seus investimentos rendendo.'
+                explicacao: 'Você agora gerencia não apenas o seu dinheiro, mas planeja grandes reformas mantendo seus investimentos rendendo.'
             },
             ilha5: {
                 titulo: 'Você venceu a corrida! Agora, você possui o ativo mais valioso de todos: o Tempo.',
                 subtitulo: 'Após décadas de trabalho e uso inteligente do seu Cartão Mastercard, chegou a hora de colher os frutos.',
-                explicacao: 'Esta fase é sobre garantir que seu legado passe para a próxima geração sem sustos. O Wink te acompanhará neste último trecho para garantir que seu projeto de vida seja repleto de segurança.'
+                explicacao: 'Esta fase é sobre proteger seu legado com segurança e tranquilidade, garantindo um futuro estável para a próxima geração.'
             },
         };
 
