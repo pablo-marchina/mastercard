@@ -455,21 +455,21 @@ Nesta seção, será descrito o uso de funções matemáticas para configurar o 
 * this.duracao = 2 segundos (linha 93 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
     
 ## 3.8.5. Funções: (da linha 9 a 59 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* **Velocidade no eixo x (MU): Dúvida números ou xi**
-        1. this.logoAnim1: Vx = (xf - xi)/ this.duracao (linha 19 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-        2. this.logoAnim2: Vx = (xf - xi)/ this.duracao (linha 43 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+* **Velocidade no eixo x (MU):**
+    * this.logoAnim1: Vx = (xf - xi)/ this.duracao (linha 19 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim2: Vx = (xf - xi)/ this.duracao (linha 43 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
 * **Coordenada no eixo x (MU):**
-        1. this.logoAnim1: posX = xi + Vx * this.tempo (linha 20 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-        2. this.logoAnim2: posX = xi + Vx * this.tempo (linha 44 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim1: posX = xi + Vx * this.tempo (linha 20 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim2: posX = xi + Vx * this.tempo (linha 44 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
 * **Aceleração no eixo y (MUV):**
-        1. this.logoAnim1: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 23 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-        2. this.logoAnim2: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 47 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim1: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 23 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim2: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 47 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
 * **Velocidade no eixo y (MUV):**
-        1. this.logoAnim1: vy = ay * this.tempo  (linha 24 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-        2. this.logoAnim2: vy = ay * this.tempo  (linha 48 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+    * this.logoAnim1: vy = ay * this.tempo  (linha 24 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+    * this.logoAnim2: vy = ay * this.tempo  (linha 48 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
 * **Coordenada no eixo y (MUV):**
-        1. this.logoAnim1: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 25 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
-        2. this.logoAnim2: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 49 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+    * this.logoAnim1: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 25 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
+    * this.logoAnim2: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 49 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
         
 ## 3.8.6. Referências:
 * HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de física, v. 1**: mecânica. 12. ed. Rio de Janeiro: LTC, 2023.
