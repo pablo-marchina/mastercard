@@ -421,13 +421,42 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-\# | titulo | ocorrência | autoria
---- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | audio background | Plano de fundo do jogo | WormwoodMusic
-4 | audio erro | erro 05 | Universfield 
-5 | audio acerto | correct | chrisiex1
+A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo — moderna, leve e profissional, e oferecem feedback imediato ao jogador em cada ação relevante.
+
+**Músicas de fundo**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+1 | Quiz Master | Trilha em loop durante a navegação no mapa das Ilhas da Vida (telaTrilha) | Música | BackgroundMusicMaster | https://pixabay.com/pt/music/otimista-quiz-master-382651/
+2 | Soundtrack Genérico | Trilha em loop durante a tela de perguntas (cenaPergunta), criando tensão leve enquanto o jogador pensa | Música | Pixabay | https://pixabay.com/pt/music/search/quiz/
+
+**Efeitos sonoros – Interface**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+3 | Game Loading Sound Effect | Reproduzido durante a tela de carregamento inicial ao abrir o jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-game-loading-sound-effect-380367/
+4 | Chutter Click | Clique em botões de navegação (jogar, continuar, voltar, selecionar trilha) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-chutter-click-494024/
+5 | Som de Clique | Toque ao selecionar uma alternativa de resposta na cenaPergunta | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/ui-click/
+
+**Efeitos sonoros – Respostas**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+6 | Correct Game Show Alert | Acionado imediatamente ao jogador marcar a alternativa correta | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
+7 | Som Resposta Correta | Reforço positivo adicional exibido junto ao pop-up de parabenização do Wink | SFX | freesound_community | https://pixabay.com/pt/sound-effects/search/correct/
+8 | Incorrect Answer Game Show Alert | Acionado imediatamente ao jogador selecionar a alternativa errada | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-incorrect-answer-game-show-alert-1-504513/
+9 | Som Resposta Errada | Acompanha o pop-up de explicação do Wink após um erro, com tom mais suave que o alerta principal | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/wrong/
+
+**Efeitos sonoros – Progressão e Conquistas**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+10 | Musical Cartoon Game Upgrade | Desbloqueio de nível de dificuldade (Iniciante → Intermediário → Avançado) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/musical-cartoon-game-upgrade-494470/
+11 | Ilha Concluída | Acionado ao completar todas as perguntas de uma Ilha da Vida | SFX | Universfield | https://pixabay.com/sound-effects/game-level-complete-143022/
+12 | Game Bonus | Som de bônus ao completar uma fase sem nenhum erro (acerto perfeito) | SFX | Universfield | https://pixabay.com/sound-effects/game-bonus-144751/
+13 | Video Game – Bonus | Acúmulo de saldo simbólico (R$ fictícios) ao acertar uma questão | SFX | Universfield | https://pixabay.com/sound-effects/video-game-bonus-323603/
+14 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
+15 | Correct Game Show Alert (Tela Inicial) | Jingle de abertura ao passar pela splash screen, sinalizando o início da experiência | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
