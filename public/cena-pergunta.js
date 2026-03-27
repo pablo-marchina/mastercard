@@ -48,10 +48,10 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('wink_HUD', 'assets/identidade_de_marca/wink_HUD.png');
         this.load.image('wink_bolha', 'assets/identidade_de_marca/mensagemWink.png');
         
-        // Carregamento dos áudios reintroduzido
+        /*/ Carregamento dos áudios reintroduzido
         this.load.audio('som-errada', 'assets/sons/som-errada.mp3');
         this.load.audio('som-correta', 'assets/sons/som-correta.mp3');
-        this.load.audio('ilha-concluida', 'assets/sons/ilha-concluida.mp3');
+        this.load.audio('ilha-concluida', 'assets/sons/ilha-concluida.mp3');*/
     }
 
     // Create: garante a pontuação inicial e monta a primeira pergunta da cena
@@ -331,12 +331,11 @@ class CenaPergunta extends Phaser.Scene {
 
     // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
-        
-        // --- TRAVA DO SOM DE ACERTO ---
+        /*// --- TRAVA DO SOM DE ACERTO ---
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-correta', { volume: 0.8 });
-        }
+        }*/
 
         // Destaca o botão clicado com cor verde para indicar acerto
         botaoAlternativaImage.setTint(0x00FF00);
@@ -414,11 +413,11 @@ class CenaPergunta extends Phaser.Scene {
                 this.montarQuestao();
             } else {
 
-                // --- TRAVA DO SOM DE ILHA CONCLUÍDA ---
+                /*// --- TRAVA DO SOM DE ILHA CONCLUÍDA ---
                 let sfxPermitidoFinal = this.registry.get('sfx_ligado');
                 if (sfxPermitidoFinal !== false) {
                     this.sound.play('ilha-concluida', { volume: 0.8 });
-                }
+                }*/
 
                 // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
                 let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
@@ -437,11 +436,11 @@ class CenaPergunta extends Phaser.Scene {
     // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente
     respostaErrada(botaoAlternativaImage) {
         
-        // --- TRAVA DO SOM DE ERRO ---
+       /*// --- TRAVA DO SOM DE ERRO ---
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-errada', { volume: 0.8 });
-        }
+        }*/
 
         // Destaca o botão clicado com cor vermelha para indicar erro
         botaoAlternativaImage.setTint(0xE63946);

@@ -67,27 +67,27 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
         this.load.image('musica_on', 'assets/icones_gerais/musica.png');
         this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
-        this.load.audio('musica', 'assets/sons/soundtrack.mp3');
+        //this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
 
-        this.game.events.on('alterarMusica', (estadoLigado) => {
-            if (estadoLigado) {
-                this.musicaBGM.resume(); // ou .play()
-            } else {
-                this.musicaBGM.pause();
-            }
-        });
+        //this.game.events.on('alterarMusica', (estadoLigado) => {
+            //if (estadoLigado) {
+                //this.musicaBGM.resume(); // ou .play()
+            //} else {
+                //this.musicaBGM.pause();
+            //}
+        //});
 
         // Imagem de background
         this.add.image(182.5, 300, 'branco').setScale(1);
 
-        let musicaOn = true;
+        //let musicaOn = true;
 
         // 2. Cria o botão e já deixa interativo com o cursor de mãozinha
-        const btnMusica = this.add.image(300, 70, 'musica_on')
+        /*const btnMusica = this.add.image(300, 70, 'musica_on')
             .setScale(0.7)
             .setInteractive({ useHandCursor: true });
 
@@ -116,7 +116,7 @@ class TelaInicial extends Phaser.Scene {
                 
                 musicaOn = true;
             }
-        });
+        });*/
 
         // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
         const { width, height } = this.scale;
