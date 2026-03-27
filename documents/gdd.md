@@ -421,7 +421,7 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo — moderna, leve e profissional, e oferecem feedback imediato ao jogador em cada ação relevante.
+A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo e oferecem feedback imediato ao jogador em cada ação relevante.
 
 **Músicas de fundo**
 
