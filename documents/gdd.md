@@ -619,6 +619,18 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # <a name="c7"></a>7. Referências (sprint 5)
 
+SERASA EXPERIAN. Mapa da Inadimplência e Renegociação de Dívidas no Brasil: Fevereiro 2026. São Paulo, 2026. Disponível em: Mapa de inadimplência e renegociação de dívidas no Brasil da Serasa.. 
+
+BANCO CENTRAL DO BRASIL. Estatísticas de Juros e Crédito (Relatório Mensal). Brasília, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. 
+
+CETIC.BR. Pesquisa TIC Domicílios 2025/2026: Uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. 
+
+PGB (Pesquisa Game Brasil). Pesquisa Game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. 
+
+BRAND FINANCE. Banking 500 & Global 500 2026. Londres, 2026. Disponível em: Banking | Reports | Brandirectory. 
+
+MARKET.US. Game-Based Learning Market Report (Global Forecast). 2026. Disponível em: https://market.us/report/game-based-learning-market/. 
+
 ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026. <br>
 
 BANCO CENTRAL DO BRASIL. Estatísticas monetárias e de crédito. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. Acesso em: 20 fev. 2026. <br>
