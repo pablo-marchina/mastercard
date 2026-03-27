@@ -32,8 +32,8 @@ class ContextoFacil extends Phaser.Scene {
             },
             ilha3: {
                 titulo: 'A vida adulta chegou com tudo! Agora você tem responsabilidades reais.',
-                subtitulo: 'O banco te enviou o seu primeiro Cartão de Crédito Mastercard.',
-                explicacao: 'Entre faturas que chegam, pontos que acumulam e o seu Score que sobe ou desce, o Wink te guiará para usar o crédito para construir sonhos, e não dívidas.'
+                subtitulo: 'O banco te enviou o seu primeiro Cartão de Crédito Mastercard, um novo passo na sua jornada financeira.',
+                explicacao: 'Entre faturas que chegam, pontos que acumulam e o seu Score que sobe ou desce, o Wink te guiará nessa aventura.'
             },
             ilha4: {
                 titulo: 'Você chegou ao topo da montanha! Nesta fase, o foco é proteger tudo o que você construiu.',
@@ -43,7 +43,7 @@ class ContextoFacil extends Phaser.Scene {
             ilha5: {
                 titulo: 'Você venceu a corrida! Agora, você possui o ativo mais valioso de todos: o Tempo.',
                 subtitulo: 'Após décadas de trabalho e uso inteligente do seu Cartão Mastercard, chegou a hora de colher os frutos.',
-                explicacao: 'Esta fase é sobre proteger seu legado com segurança e tranquilidade, garantindo um futuro estável para a próxima geração.'
+                explicacao: 'Esta fase é sobre proteger seu legado com segurança, garantindo um futuro estável para a próxima geração.'
             },
         };
 
