@@ -18,6 +18,10 @@ class CenaPergunta extends Phaser.Scene {
         this.usouDicaQuestaoAtual = false;
         // Referência do texto da HUD para atualizar a pontuação em tela
         this.textoPontuacao = null;
+        // Esta flag centraliza a trava de interação das alternativas sem precisar alterar o visual dos botões
+        this.alternativasBloqueadas = false;
+        // O timer fica salvo para ser encerrado ao trocar de pergunta, evitando que um cooldown antigo afete a próxima rodada
+        this.timerBloqueioAlternativas = null;
     }
 
     // Preload: carrega os fundos das perguntas e os elementos visuais da interface
@@ -71,6 +75,14 @@ class CenaPergunta extends Phaser.Scene {
         // Limpa as flags da questão para o cálculo da próxima pontuação começar do zero
         this.errouQuestaoAtual = false;
         this.usouDicaQuestaoAtual = false;
+        // A nova pergunta sempre começa liberada, porque a espera de 6 segundos vale apenas dentro da questão atual
+        this.alternativasBloqueadas = false;
+
+        if (this.timerBloqueioAlternativas) {
+            // Cancelar o timer anterior impede que um desbloqueio atrasado aconteça depois que a tela já mudou de contexto
+            this.timerBloqueioAlternativas.remove(false);
+            this.timerBloqueioAlternativas = null;
+        }
 
         // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessá-los
         if (!perguntas[this.modo] || !perguntas[this.modo][this.ilha]) {
@@ -231,10 +243,28 @@ class CenaPergunta extends Phaser.Scene {
         this.atualizarPontuacao(pontuacaoAtual + pontosGanhos);
     }
 
+    bloquearTentativasTemporariamente() {
+        // Ativamos a trava imediatamente para impedir novas escolhas enquanto o tempo de penalidade está correndo
+        this.alternativasBloqueadas = true;
+
+        if (this.timerBloqueioAlternativas) {
+            // Se já existir um cooldown em andamento, reiniciamos a contagem para não acumular timers paralelos
+            this.timerBloqueioAlternativas.remove(false);
+        }
+
+        // O desbloqueio acontece sozinho após 6 segundos, sem feedback visual, como pedido para manter a tela limpa
+        this.timerBloqueioAlternativas = this.time.delayedCall(6000, () => {
+            this.alternativasBloqueadas = false;
+            this.timerBloqueioAlternativas = null;
+        });
+    }
+
     // Abre o pop-up de dica e marca que a questão já teve ajuda do Wink
     mostrarDica(textoDica) {
         // Marca a dica como usada para reduzir a recompensa da questão
         this.usouDicaQuestaoAtual = true;
+        // Pedir dica também dispara a espera, para que a ajuda do Wink tenha um custo de tempo na tentativa atual
+        this.bloquearTentativasTemporariamente();
 
         // O bloqueador impede clique no restante da cena enquanto a dica está aberta
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6).setInteractive().setDepth(2000);
@@ -320,6 +350,11 @@ class CenaPergunta extends Phaser.Scene {
 
             // Ao clicar, verifica se o índice da alternativa corresponde à resposta correta
             fundoAlternativaImage.on('pointerdown', () => {
+                if (this.alternativasBloqueadas) {
+                    // Ignoramos o clique em silêncio para cumprir a regra sem introduzir indicador visual extra
+                    return;
+                }
+
                 if (index === dadosQuestao.correta) {
                     this.respostaCorreta(fundoAlternativaImage);
                 } else {
@@ -422,10 +457,15 @@ class CenaPergunta extends Phaser.Scene {
                 // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
                 let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
                 let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
+                const totalIlhasDoModo = Object.keys(perguntas[this.modo] || {}).length;
 
                 // Atualiza o nível desbloqueado no registry se o jogador avançou além do máximo anterior
                 if (numeroIlhaAtual >= nivelMaximoAlcancado) {
                     this.registry.set('nivelDesbloqueado', numeroIlhaAtual);
+                }
+
+                if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
+                    this.registry.set('mostrarCenaEmConstrucao', true);
                 }
 
                 this.scene.start('telaTrilha');
@@ -446,6 +486,8 @@ class CenaPergunta extends Phaser.Scene {
         botaoAlternativaImage.setTint(0xE63946);
         // Marca o erro para reduzir a pontuação caso o acerto venha depois
         this.errouQuestaoAtual = true;
+        // O erro também reinicia o cooldown, impedindo que o jogador teste outra opção imediatamente em seguida
+        this.bloquearTentativasTemporariamente();
 
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up de erro
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6)
