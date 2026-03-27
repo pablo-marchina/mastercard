@@ -162,14 +162,14 @@ class Configuracao extends Phaser.Scene {
         btnFechar.on('pointerout', () => { btnFechar.setScale(0.1); });  
 
         btnFechar.on('pointerdown', () => {
-            // Se o cara fechar a tela enquanto o input estiver aberto, destroi o HTML pra não ficar flutuando
+            // Se fechar a tela enquanto o input estiver aberto, destroi o HTML pra não ficar flutuando
             if (this.inputNome) {
                 this.inputNome.remove();
             }
             this.scene.stop(); 
         });
 
-        // --- SISTEMA DE MÚSICA E EFEITOS SONOROS ---
+        // sistema de aúdio ainda não funcional, para ser aprimorado na próxima sprint
 
         // Lê o estado atual (se não existir, o padrão é true/ligado)
         let estadoMusica = this.registry.get('musica_ligada') !== false;

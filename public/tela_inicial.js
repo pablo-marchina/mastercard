@@ -72,7 +72,7 @@ class TelaInicial extends Phaser.Scene {
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-
+        //configuração de som que será adicionada na proxima sprint
         //this.game.events.on('alterarMusica', (estadoLigado) => {
             //if (estadoLigado) {
                 //this.musicaBGM.resume(); // ou .play()
@@ -86,31 +86,27 @@ class TelaInicial extends Phaser.Scene {
 
         //let musicaOn = true;
 
-        // 2. Cria o botão e já deixa interativo com o cursor de mãozinha
         /*const btnMusica = this.add.image(300, 70, 'musica_on')
             .setScale(0.7)
             .setInteractive({ useHandCursor: true });
 
-        // 3. O TOQUE DE MESTRE: Dê um nome específico para a música (ex: this.musicaBGM)
         this.musicaBGM = this.sound.add('musica', { 
             loop: true,
             volume: 0.2 // Você já pode definir o volume direto aqui na criação!
         });
 
-        // Dá o play
         this.musicaBGM.play();
 
-        // 4. Evento de clique (usando arrow function "() =>" para o Phaser não se perder)
+      
         btnMusica.on('pointerdown', () => {
             if (musicaOn) {
-                // Se estava ligado, pausa a música e troca pra imagem de Mudo
+                
                 this.musicaBGM.pause(); 
                 btnMusica.setTexture('musica_off').setScale(0.7); 
                 
-                // CORREÇÃO AQUI: era "soundOn", o correto é "musicaOn"
                 musicaOn = false; 
             } else {
-                // Se estava desligado, volta a música e troca pra imagem de Som
+               
                 this.musicaBGM.resume(); 
                 btnMusica.setTexture('musica_on').setScale(0.7); 
                 

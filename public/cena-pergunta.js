@@ -52,7 +52,7 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('wink_HUD', 'assets/identidade_de_marca/wink_HUD.png');
         this.load.image('wink_bolha', 'assets/identidade_de_marca/mensagemWink.png');
         
-        /*/ Carregamento dos áudios reintroduzido
+        /*/ Carregamento dos áudios para ajeitar na próxima sprint
         this.load.audio('som-errada', 'assets/sons/som-errada.mp3');
         this.load.audio('som-correta', 'assets/sons/som-correta.mp3');
         this.load.audio('ilha-concluida', 'assets/sons/ilha-concluida.mp3');*/
@@ -367,7 +367,7 @@ class CenaPergunta extends Phaser.Scene {
 
     // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
-        /*// --- TRAVA DO SOM DE ACERTO ---
+        /*//configuração de aúdio a ser adicionada para próxima sprint
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-correta', { volume: 0.8 });
@@ -477,7 +477,7 @@ class CenaPergunta extends Phaser.Scene {
     // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente
     respostaErrada(botaoAlternativaImage) {
         
-       /*// --- TRAVA DO SOM DE ERRO ---
+       /*//configuração de aúdio a ser adicionada para próxima sprint
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-errada', { volume: 0.8 });

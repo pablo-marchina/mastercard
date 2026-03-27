@@ -17,37 +17,19 @@ class TelaEmConstrucao extends Phaser.Scene {
             .setScale(0)
             .setAlpha(0);
 
-        const fundoPopup = this.add.rectangle(0, 0, 300, 340, 0xffffff)
-            .setStrokeStyle(3, 0xB60000);
 
-        const imagemConstrucao = this.add.image(0, -65, 'emConstrucao')
-            .setScale(0.38);
+        const imagemConstrucao = this.add.image(0, -15, 'emConstrucao')
+            .setScale(0.5);
 
-        const txtTitulo = this.add.text(0, 45, 'Voce concluiu toda a trilha disponivel!', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '18px',
-            color: '#B60000',
-            align: 'center',
-            wordWrap: { width: 250 }
-        }).setOrigin(0.5);
-
-        const txtDescricao = this.add.text(0, 105, 'O restante do game ainda esta em construcao. Em breve teremos mais fases para continuar essa jornada.', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '15px',
-            color: '#000000',
-            align: 'center',
-            wordWrap: { width: 245 }
-        }).setOrigin(0.5);
-
-        const btnOk = this.add.text(0, 145, 'OK', {
+        const btnOk = this.add.text(0, 190, 'OK', {
             fontFamily: 'Inclusive Sans',
             fontSize: '16px',
             color: '#ffffff',
             backgroundColor: '#B60000',
-            padding: { x: 26, y: 10 }
+            padding: { x: 17, y: 3 }
         }).setOrigin(0.5).setInteractive({ useHandCursor: true });
 
-        containerPopup.add([fundoPopup, imagemConstrucao, txtTitulo, txtDescricao, btnOk]);
+        containerPopup.add([imagemConstrucao, btnOk]);
 
         this.tweens.add({
             targets: containerPopup,
