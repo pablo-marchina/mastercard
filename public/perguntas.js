@@ -196,15 +196,16 @@ const perguntas = {
             {
                 fundo: 'iniciante_i3_q4',
                 alternativas: [
-                    'O restante da dívida desaparece como um bônus de fidelidade.',
-                    'Seu limite de crédito aumenta automaticamente no mês seguinte.',
-                    'O restante da dívida vai para o mês que vem com juros altíssimos (o famoso Crédito Rotativo).'
+                    'Parcelar no máximo de vezes possível, ignorando o valor final com juros.',
+                    'Pagar à vista com a reserva e usar o cartão apenas para compras supérfluas.',
+                    'Passar o valor no cartão e usar a reserva para quitar a fatura total no vencimento, ganhando tempo e milhas.'
                 ],
                 correta: 2,
-                dica: 'O banco não perdoa dívidas de graça. Pense em qual alternativa descreve o que acontece de verdade.',
+                dica: 'O cartão é seu aliado nos imprevistos! Se você tem a reserva, use o prazo do cartão a seu favor, mas garanta que o dinheiro estará lá no dia do vencimento.',
                 feedback: [
-                    'A dívida não some! O rotativo cobra juros altíssimos sobre o que ficou devendo.',
-                    'Pagar o mínimo é o começo de uma bola de neve! Sempre tente pagar o valor total.'
+                    'Parcelar com juros ou pagar o mínimo cria uma bola de neve. O segredo é usar o cartão para ganhar prazo e quitar o total com sua reserva no vencimento.',
+                    'Você usou o prazo do seu Mastercard a seu favor, enquanto seu dinheiro continuou rendendo na reserva. Isso é inteligência financeira pura!'
+                    
                 ]
             },
             {
