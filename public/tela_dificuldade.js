@@ -13,7 +13,6 @@ class TelaDificuldade extends Phaser.Scene {
         this.load.image('cadeado', 'assets/icones_gerais/cadeado.png'); // Cadeado escuro (níveis bloqueados)
         this.load.image('cadeado_branco', 'assets/icones_gerais/cadeado_branco.png'); // Cadeado claro (fundo escuro)
         this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone de lista (menu)
-        this.load.image('perfil', 'assets/icones_gerais/perfil.png'); // Ícone de perfil do jogador
         this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
         this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
     }
@@ -114,7 +113,6 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Ícones de navegação (topo e rodapé)
         this.add.image(40, 45, 'lista').setScale(0.65); // Ícone de menu (canto superior esquerdo)
-        this.add.image(315, 45, 'perfil').setScale(0.07); // Ícone de perfil (canto superior direito)
 
         // Botão de voltar > retorna à tela de inserção de nome
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {

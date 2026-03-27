@@ -65,33 +65,59 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
-        this.load.image('musica_on', 'assets/icones_gerais/musica.png')
-        this.load.image('musica_off', 'assets/icones_gerais/musica-off.png')
+        this.load.image('musica_on', 'assets/icones_gerais/musica.png');
+        this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
+        this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
+
+        this.game.events.on('alterarMusica', (estadoLigado) => {
+            if (estadoLigado) {
+                this.musicaBGM.resume(); // ou .play()
+            } else {
+                this.musicaBGM.pause();
+            }
+        });
+
         // Imagem de background
         this.add.image(182.5, 300, 'branco').setScale(1);
 
-        let btnMusicaOn = this.add.image(300, 70, 'musica_on')
-        .setScale(0.7)
-        .setInteractive();
+        let musicaOn = true;
 
-        let btnMusicaOff = this.add.image(300, 70, 'musica_off')
+        // 2. Cria o botão e já deixa interativo com o cursor de mãozinha
+        const btnMusica = this.add.image(300, 70, 'musica_on')
             .setScale(0.7)
-            .setInteractive()
-            .setVisible(false); // começa escondido
+            .setInteractive({ useHandCursor: true });
 
-        btnMusicaOn.on('pointerdown', () => {
-            btnMusicaOn.setVisible(false);
-            btnMusicaOff.setVisible(true);
+        // 3. O TOQUE DE MESTRE: Dê um nome específico para a música (ex: this.musicaBGM)
+        this.musicaBGM = this.sound.add('musica', { 
+            loop: true,
+            volume: 0.2 // Você já pode definir o volume direto aqui na criação!
         });
 
-        btnMusicaOff.on('pointerdown', () => {
-            btnMusicaOff.setVisible(false);
-            btnMusicaOn.setVisible(true);
+        // Dá o play
+        this.musicaBGM.play();
+
+        // 4. Evento de clique (usando arrow function "() =>" para o Phaser não se perder)
+        btnMusica.on('pointerdown', () => {
+            if (musicaOn) {
+                // Se estava ligado, pausa a música e troca pra imagem de Mudo
+                this.musicaBGM.pause(); 
+                btnMusica.setTexture('musica_off').setScale(0.7); 
+                
+                // CORREÇÃO AQUI: era "soundOn", o correto é "musicaOn"
+                musicaOn = false; 
+            } else {
+                // Se estava desligado, volta a música e troca pra imagem de Som
+                this.musicaBGM.resume(); 
+                btnMusica.setTexture('musica_on').setScale(0.7); 
+                
+                musicaOn = true;
+            }
         });
+
         // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
         const { width, height } = this.scale;
 

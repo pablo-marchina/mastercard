@@ -12,7 +12,6 @@ class ContextoFacil extends Phaser.Scene {
     preload() {
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
         this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png');
-        this.load.image('lista', 'assets/icones_gerais/lista.png');
         this.load.image('voltar', 'assets/navegacao/voltar.png');
     }
 
@@ -54,7 +53,6 @@ class ContextoFacil extends Phaser.Scene {
         // Elementos visuais
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
-        this.add.image(40, 45, 'lista').setScale(0.65);
 
         const textoTitulo = this.add.text(
             this.cameras.main.centerX, 165,
