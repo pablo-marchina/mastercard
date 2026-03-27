@@ -186,6 +186,11 @@ class TelaTrilha extends Phaser.Scene {
         sequenciaNiveis.forEach((item, index) => {
             configurarNivel(item, index);
         });
+
+        if (this.registry.get('mostrarCenaEmConstrucao')) {
+            this.registry.set('mostrarCenaEmConstrucao', false);
+            this.scene.launch('telaEmConstrucao');
+        }
     }
 
     // Exibe o pop-up com o resumo da ilha ao clicar no ícone do nível
@@ -304,4 +309,5 @@ class TelaTrilha extends Phaser.Scene {
             fecharPopup();
         });
     }
+
 };
