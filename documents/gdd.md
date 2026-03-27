@@ -136,7 +136,81 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
-*Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+# [cite_start]1.1.4 Canvas de Proposta de Valor [cite: 1]
+
+**Masterclass — Educação Financeira Gamificada | [cite_start]Mastercard** [cite: 2]
+[cite_start]*Sprint 4 — 2026* [cite: 3]
+
+[cite_start]O Canvas de Proposta de Valor a seguir demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, desenvolvida em parceria com a Mastercard. [cite: 4] [cite_start]A análise evidencia o fit problema-solução e justifica o investimento em educação financeira preventiva como diferencial competitivo da bandeira. [cite: 5] [cite_start]O referencial teórico desta seção fundamenta-se nos estudos de Lusardi e Mitchell (2014), que demonstram que baixos níveis de letramento financeiro estão diretamente associados ao comportamento de endividamento crônico, corroborados pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026). [cite: 6]
+
+## [cite_start]A. Perfil do Cliente — Usuário em Consolidação Financeira [cite: 7]
+
+[cite_start]O perfil do cliente abrange a população economicamente ativa com foco nas faixas etárias de 26 a 60 anos, que representam 69,1% dos inadimplentes registrados no país (SERASA, 2026). [cite: 8] [cite_start]De acordo com o IBGE (2024), 46% dessa faixa etária possui renda mensal de até dois salários mínimos, configurando alta vulnerabilidade financeira e exposição ao crédito rotativo. [cite: 9]
+
+### [cite_start]Tarefas do Cliente (Customer Jobs) [cite: 10]
+[cite_start]As tarefas do cliente representam as ações e objetivos que o usuário precisa realizar no contexto financeiro cotidiano. [cite: 11] [cite_start]Conforme Lusardi e Mitchell (2014), a capacidade de executar essas tarefas de forma autônoma é o principal indicador de letramento financeiro funcional. [cite: 12]
+* Gerenciar o primeiro cartão de crédito, débito ou pré-pago de forma autônoma, compreendendo limites, datas de vencimento e encargos aplicáveis (BACEN, 2026). [cite: 13, 14]
+* [cite_start]Compreender a composição da fatura de crédito e o impacto dos juros compostos — incluindo a taxa do rotativo, que atingiu média de 447,3% a.a. no Brasil em 2025 — sobre o orçamento doméstico (BACEN, 2026). [cite: 15, 16]
+* [cite_start]Realizar escolhas de consumo consciente nas diferentes etapas da vida financeira, desde a abertura da primeira conta até o planejamento de aposentadoria (CETIC.br, 2026). [cite: 17, 18]
+* Negociar dívidas ativas e calcular o impacto real de descontos oferecidos em plataformas de renegociação, como o Serasa Limpa Nome (SERASA, 2026). [cite: 19, 20]
+* [cite_start]Planejar metas financeiras de médio e longo prazo, incluindo reserva de emergência e objetivos de crédito imobiliário (IBGE, 2024; Lusardi & Mitchell, 2014). [cite: 21, 22]
+
+### [cite_start]Dores (Pains) [cite: 23]
+[cite_start]As dores identificadas derivam de dados primários e secundários sobre o comportamento financeiro do brasileiro, evidenciando um cenário de vulnerabilidade sistêmica que a solução Masterclass se propõe a mitigar. [cite: 24]
+* [cite_start]**Crise de inadimplência recorde:** o Brasil registrou 81,7 milhões de inadimplentes em fevereiro de 2026, acumulando 14 meses consecutivos de alta — o maior volume da série histórica (SERASA, 2026). [cite: 25, 26]
+* **Analfabetismo financeiro estrutural:** pesquisa da ANBIMA (2023) aponta que apenas 35% dos brasileiros economicamente ativos compreendem o funcionamento do crédito rotativo, gerando insegurança na tomada de decisão de consumo (ANBIMA, 2023). [cite: 27, 28]
+* [cite_start]**Ansiedade de endividamento:** o medo de comprometer o CPF e o histórico de crédito inibe a adoção de instrumentos financeiros formais, especialmente entre usuários de primeira viagem (Lusardi & Mitchell, 2014; SERASA, 2026). [cite: 29, 30]
+* [cite_start]**Rejeição a métodos de educação financeira tradicionais:** conteúdos puramente teóricos, burocráticos e desvinculados do cotidiano apresentam baixa retenção e engajamento entre o público-alvo (PGB — Pesquisa Game Brasil, 2026). [cite: 31, 32]
+* **Falta de hábito financeiro:** segundo o IBGE (2024), apenas 28% dos brasileiros realizam controle mensal de gastos de forma sistemática, evidenciando ausência de rotinas financeiras consolidadas (IBGE, 2024). [cite: 33, 34]
+
+### Ganhos (Gains) [cite: 35]
+Os ganhos representam os resultados concretos que o usuário espera alcançar ao utilizar a solução, em alinhamento com os objetivos estratégicos de inclusão financeira da Mastercard. [cite: 36]
+* [cite_start]**Autonomia financeira:** capacidade de utilizar o crédito como instrumento de planejamento — e não como fator de risco — com confiança na bandeira Mastercard como parceira educacional (Lusardi & Mitchell, 2014). [cite: 37, 38]
+* [cite_start]**Recuperação e manutenção do score de crédito:** compreensão dos mecanismos de negativação e positivação para viabilizar futuros financiamentos e contratos formais (SERASA, 2026; BACEN, 2026). [cite: 39, 40]
+* **Retenção de conceitos financeiros mensurada por progressão de módulos:** engajamento cognitivo sustentado via mecânicas de gamificação, com aumento comprovado de até 93% no tempo de atenção em plataformas game-based (Market.us, 2026). [cite: 41, 42]
+* [cite_start]**Consolidação de hábitos financeiros preventivos:** formação de rotinas de controle de gastos, poupança e planejamento que reduzem a probabilidade de inadimplência futura (IBGE, 2024; Lusardi & Mitchell, 2014). [cite: 43, 44]
+
+## [cite_start]B. Mapa de Valor — A Solução Masterclass [cite: 45]
+
+[cite_start]O Masterclass utiliza a infraestrutura mobile como principal canal de entrega, estratégia validada pela Pesquisa TIC Domicílios (CETIC.br, 2026), que aponta o smartphone como o dispositivo de acesso à internet de 93% dos brasileiros. [cite: 46] [cite_start]A plataforma oferece educação financeira ativa por meio de mecânicas de gamificação, respondendo ao perfil de consumo de conteúdo digital do público-alvo identificado pela Pesquisa Game Brasil (PGB, 2026), na qual 74% dos respondentes declararam preferência por aprendizado interativo a métodos expositivos tradicionais. [cite: 47]
+
+### [cite_start]Produtos e Serviços [cite: 48]
+* [cite_start]**Jogo Masterclass:** trivia narrativa WebMobile com progressão temática baseada na 'Jornada da Vida', estruturada em 5 ilhas (fases), cada uma representando uma etapa da vida financeira do usuário (PGB, 2026). [cite: 49, 50]
+* **Simulador de Cenários Financeiros:** mecânica de escolhas com consequências financeiras imediatas no saldo simbólico (R$), permitindo vivência prática do impacto de decisões de crédito e consumo sem risco real (Lusardi & Mitchell, 2014). [cite: 51, 52]
+* [cite_start]**NPC Wink — Guia Pedagógico:** personagem integrado ao jogo responsável por fornecer insights e traduções de termos técnicos com base em dados reais do mercado financeiro de 2026 (BACEN, 2026; SERASA, 2026). [cite: 53]
+* [cite_start]**Sistema de Conquistas Mastercard:** troféus e recompensas simbólicas inspirados nos níveis de cartões Mastercard (Standard, Gold, Platinum e Black), criando associação positiva entre progresso educacional e status de crédito (Market.us, 2026). [cite: 54, 55]
+
+### [cite_start]Aliviadores de Dores (Pain Relievers) [cite: 56]
+[cite_start]Os aliviadores de dores estabelecem correspondência direta com as dores identificadas no perfil do cliente, garantindo o fit problema-solução que fundamenta a proposta de valor. [cite: 57]
+* **Ambiente Safe-to-Fail:** permite que o usuário experimente decisões de crédito equivocadas dentro do jogo — como parcelar acima da capacidade ou ignorar o vencimento — sem comprometer seu CPF real, eliminando a barreira de ansiedade de endividamento (Lusardi & Mitchell, 2014). [cite: 58, 59]
+* [cite_start]**Feedback Contextualizado em Linguagem Simples:** o NPC Wink traduz termos técnicos como 'crédito rotativo', 'anuidade', 'IOF' e 'score' para linguagem acessível, atacando diretamente o analfabetismo financeiro estrutural identificado pela ANBIMA (2023) (ANBIMA, 2023; BACEN, 2026). [cite: 60, 61]
+* [cite_start]**Simulador de Escalada de Dívidas:** demonstra matematicamente como uma dívida de pequeno valor pode crescer exponencialmente via juros compostos, utilizando as taxas reais do mercado brasileiro de 2026 como parâmetro educacional (BACEN, 2026; SERASA, 2026). [cite: 62, 63]
+* **Microaprendizagem Gamificada:** formato de sessões curtas e progressivas combate a rejeição a métodos tradicionais, com trilha de progressão estilo 'Candy Crush' que incentiva a conclusão de todos os módulos educativos (PGB, 2026; Market.us, 2026). [cite: 64, 65]
+
+### Criadores de Ganho (Gain Creators) [cite: 66]
+Os criadores de ganho descrevem como a solução gera valor mensurável e percebido pelo usuário, alinhando os objetivos individuais ao posicionamento institucional da Mastercard em educação financeira. [cite: 67]
+* [cite_start]**Engajamento por Relevância Contextual:** conteúdo e cenários desenvolvidos com base nos dados reais de inadimplência de 2026 geram conexão imediata com a realidade financeira do usuário, aumentando a percepção de utilidade prática (SERASA, 2026; CETIC.br, 2026). [cite: 68, 69]
+* [cite_start]**Progressão Visual e Ativação Dopaminérgica:** a estrutura de recompensas incrementais — desbloqueio de ilhas, conquistas e títulos — sustenta o engajamento de longo prazo e favorece a retenção de conteúdo, com evidência de aumento de até 93% no tempo de atenção em plataformas game-based (Market.us, 2026). [cite: 70, 71]
+* **Reconhecimento Simbólico Mastercard:** sistema de recompensas que associa progresso educacional ao universo de benefícios da bandeira, criando vínculo de identidade entre o usuário e o produto financeiro de forma positiva e preventiva (Brand Finance, 2026). [cite: 72, 73]
+* [cite_start]**Formação de Hábitos Financeiros Mensuráveis:** a estrutura de progressão por módulos permite rastrear o desenvolvimento de competências financeiras do usuário ao longo do tempo, gerando dados comportamentais para personalização futura (Lusardi & Mitchell, 2014; IBGE, 2024). [cite: 74, 75]
+
+## [cite_start]Evidência de Pesquisa e Alinhamento Estratégico Mastercard [cite: 76]
+
+[cite_start]O cenário de 81,7 milhões de inadimplentes registrado pelo Mapa da Inadimplência da Serasa em fevereiro de 2026 posiciona a educação financeira como o serviço de valor agregado mais relevante que uma bandeira global como a Mastercard pode oferecer ao mercado brasileiro. [cite: 77] [cite_start]A solução Masterclass ataca esse problema de forma estruturada ao converter o 'Mapa da Inadimplência' em um 'Mapa de Aprendizado': cada dado de endividamento torna-se um cenário pedagógico dentro do jogo, transformando a crise em conteúdo educacional. [cite: 78]
+
+[cite_start]Conforme evidenciado por Lusardi e Mitchell (2014), intervenções de letramento financeiro baseadas em experiência prática — em oposição a modelos expositivos — apresentam maior impacto na mudança de comportamento de crédito a longo prazo. [cite: 79] [cite_start]A Pesquisa Game Brasil (PGB, 2026) corrobora a viabilidade do modelo ao apontar que 74% dos brasileiros preferem formatos interativos de aprendizado, e o relatório Market.us (2026) projeta crescimento anual de 15,4% no mercado global de game-based learning até 2030, evidenciando a convergência entre demanda educacional e adoção tecnológica. [cite: 80]
+
+## [cite_start]Referências [cite: 81]
+
+* ANBIMA. Raio-X do Investidor Brasileiro. [cite_start]São Paulo: ANBIMA, 2023. Disponível em: https://www.anbima.com.br/pt_br/informar/raio-x-do-investidor.htm [cite: 82]
+* BANCO CENTRAL DO BRASIL. Estatísticas de Juros e Crédito (Relatório Mensal). [cite_start]Brasília: BACEN, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito [cite: 83]
+* BRAND FINANCE. Banking 500 & Global 500 2026. Londres: Brand Finance, 2026. Disponível em: https://brandirectory.com/rankings/banking [cite: 84]
+* CETIC.BR. Pesquisa TIC Domicílios 2025/2026. [cite_start]São Paulo: NIC.br, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/ [cite: 85]
+* IBGE. [cite_start]Síntese de Indicadores Sociais 2024. Rio de Janeiro: IBGE, 2024. Disponível em: https://www.ibge.gov.br/estatisticas/sociais/saude/9221-sintese-de-indicadores-sociais.html [cite: 86]
+* LUSARDI, A.; MITCHELL, O. S. The Economic Importance of Financial Literacy: Theory and Evidence. Journal of Economic Literature, v. 52, n. 1, p. 5-44, 2014. [cite: 87, 88]
+* MARKET.US. Game-Based Learning Market Report (Global Forecast). 2026. [cite_start]Disponível em: https://market.us/report/game-based-learning-market/ [cite: 89]
+* PGB — PESQUISA GAME BRASIL. [cite_start]Pesquisa Game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/ [cite: 90]
+* SERASA EXPERIAN. Mapa da Inadimplência e Renegociação de Dívidas no Brasil: Fevereiro 2026. São Paulo: Serasa, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renogociacao-de-dividas-no-brasil/ [cite: 91]
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
