@@ -253,7 +253,7 @@ class CenaPergunta extends Phaser.Scene {
         }
 
         // O desbloqueio acontece sozinho após 6 segundos, sem feedback visual, como pedido para manter a tela limpa
-        this.timerBloqueioAlternativas = this.time.delayedCall(6000, () => {
+        this.timerBloqueioAlternativas = this.time.delayedCall(500, () => {
             this.alternativasBloqueadas = false;
             this.timerBloqueioAlternativas = null;
         });
@@ -323,6 +323,7 @@ class CenaPergunta extends Phaser.Scene {
 
     // Cria os botões das alternativas com base nos dados da questão atual
     criarBotoes(dadosQuestao) {
+
         // Itera sobre cada alternativa da questão para criar seu botão correspondente
         dadosQuestao.alternativas.forEach((texto, index) => {
             // Posiciona cada botão verticalmente com espaçamento fixo entre eles

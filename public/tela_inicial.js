@@ -65,8 +65,8 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
-        this.load.image('musica_on', 'assets/icones_gerais/musica.png');
-        this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
+        //this.load.image('musica_on', 'assets/icones_gerais/musica.png');
+        //this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
         //this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
