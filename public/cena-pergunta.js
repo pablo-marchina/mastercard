@@ -423,10 +423,15 @@ class CenaPergunta extends Phaser.Scene {
                 // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
                 let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
                 let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
+                const totalIlhasDoModo = Object.keys(perguntas[this.modo] || {}).length;
 
                 // Atualiza o nível desbloqueado no registry se o jogador avançou além do máximo anterior
                 if (numeroIlhaAtual >= nivelMaximoAlcancado) {
                     this.registry.set('nivelDesbloqueado', numeroIlhaAtual);
+                }
+
+                if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
+                    this.registry.set('mostrarCenaEmConstrucao', true);
                 }
 
                 this.scene.start('telaTrilha');
