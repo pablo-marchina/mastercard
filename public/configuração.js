@@ -16,13 +16,13 @@ class Configuracao extends Phaser.Scene {
     }
 
    create() {
-
-
+        // Esse bloqueador escurece o jogo ao fundo e impede clique fora da janela
         const bloqueadorFundo = this.add.rectangle(199.5, 300, 365, 600, 0x000000, 0.6)
             .setInteractive() 
             .setOrigin(0.5);
 
 
+        // Recupera o nome salvo anteriormente para preencher a tela de perfil
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
 
@@ -34,6 +34,7 @@ class Configuracao extends Phaser.Scene {
             
         const tela = this.add.image(larguraJanela / 2, alturaJanela - 260, 'fundo').setScale(0.75);
        
+        // Centraliza a câmera da cena para funcionar como modal sobre o jogo principal
         let posX = (larguraJogo - larguraJanela) / 2;
         let posY = (alturaJogo - alturaJanela) / 2;
 
@@ -89,10 +90,10 @@ class Configuracao extends Phaser.Scene {
         edit.on('pointerout', () => { edit.setScale(0.9); });  
 
         edit.on('pointerdown', () => {
-            
-           
+            // Impede a criação de vários inputs HTML caso o botão seja clicado mais de uma vez
         if (document.getElementById('inputNomeJogador')) return;
 
+            // O nome é editado com um input HTML porque o Phaser não oferece esse campo nativamente
             this.inputNome = document.createElement("input");
             this.inputNome.id = 'inputNomeJogador'; 
             this.inputNome.type = "text";
@@ -100,10 +101,12 @@ class Configuracao extends Phaser.Scene {
             this.inputNome.maxLength = 15;
             this.inputNome.style.textAlign = "center";
             
+            // Converte a posição do texto do Phaser para a posição real do input na página
             let posXcentro = posX + textoNome.x;
             let posYinput = posY + textoNome.y;
 
             const updateInputPosition = () => {
+                // Usa o tamanho atual do canvas para corrigir a posição do input em diferentes escalas
                 const canvasBounds = this.game.canvas.getBoundingClientRect();
                 const scaleX = canvasBounds.width / larguraJogo; 
                 const scaleY = canvasBounds.height / alturaJogo; 
@@ -113,6 +116,7 @@ class Configuracao extends Phaser.Scene {
                 const left = canvasBounds.left + (posXcentro * scaleX) - (120 * scaleX);
                 const top = canvasBounds.top + (posYinput * scaleY) - (22.5 * scaleY) + (ajusteParaBaixo * scaleY);
 
+                this.inputNome.style.left = left + "px";
                 this.inputNome.style.top = top + "px";
                 this.inputNome.style.width = (240 * scaleX) + "px";
                 this.inputNome.style.height = (45 * scaleY) + "px";
@@ -129,6 +133,7 @@ class Configuracao extends Phaser.Scene {
 
         updateInputPosition();
 
+            // Reposiciona o input se o canvas mudar de tamanho para ele não ficar desalinhado
             this.scale.on('resize', updateInputPosition);
 
             document.body.appendChild(this.inputNome);
@@ -141,12 +146,12 @@ class Configuracao extends Phaser.Scene {
                     let novoNome = this.inputNome.value.trim();
                     
                     if (novoNome !== "") {
-    
+                        // Atualiza o texto visível e também salva o nome para uso nas outras cenas
                         textoNome.setText(novoNome);
                         
                         this.registry.set('nomeJogador', novoNome);
                         
-             
+                        // Recalcula a posição do lápis porque a largura do nome pode mudar
                         edit.x = textoNome.x + (textoNome.width / 2) + 20;
                     }
                     
@@ -203,7 +208,7 @@ class Configuracao extends Phaser.Scene {
         this.btnDaltonismo = this.add.image(larguraJanela / 2, 480, 'acessibilidade').setScale(0.7).setInteractive({ useHandCursor: true });
 
         this.btnDaltonismo.on('pointerdown', () => {
-  
+        // Lê o modo atual, avança para o próximo e volta ao zero ao chegar no fim da lista
         let modoAtual = this.registry.get('modoDaltonismo') || 0;
         
     
@@ -215,6 +220,7 @@ class Configuracao extends Phaser.Scene {
 
         this.registry.set('modoDaltonismo', proximoModo);
 
+        // O filtro é aplicado direto no canvas para afetar todas as cenas do jogo
         let canvasDoJogo = this.game.canvas;
 
         if (proximoModo === 0) {
