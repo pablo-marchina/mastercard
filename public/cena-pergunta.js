@@ -233,8 +233,14 @@ class CenaPergunta extends Phaser.Scene {
 
         // Lê o saldo atual antes de aplicar a recompensa da questão
         const pontuacaoAtual = this.registry.get('pontuacao') || 0;
-        // Define a recompensa menor quando houve erro anterior ou uso de dica
-        const pontosGanhos = (this.errouQuestaoAtual || this.usouDicaQuestaoAtual) ? 5 : 10;
+        // Prioriza a menor recompensa quando houve erro; se só houve dica, mantém a recompensa intermediária
+        let pontosGanhos = 10;
+
+        if (this.errouQuestaoAtual) {
+            pontosGanhos = 3;
+        } else if (this.usouDicaQuestaoAtual) {
+            pontosGanhos = 5;
+        }
 
         // Marca a questão como já pontuada para bloquear ganhos duplicados
         questoesPontuadas[chaveQuestao] = true;
