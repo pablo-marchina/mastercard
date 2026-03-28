@@ -588,12 +588,9 @@ Para garantir a responsividade, programamos uma lógica matemática que escuta o
 
 Por fim, embora o projeto já atue como um MVP sólido, nosso objetivo para a próxima sprint é entregar uma experiência ainda mais fluida e profissional. Nossas prioridades incluem a criação de animações de transição entre as cenas, a correção de bugs remanescentes e a integração oficial com o sistema do Mastercard Surpreenda. A etapa de finalização do jogo também contemplará a inserção completa do banco de perguntas, feedbacks e dicas, além de melhorias na linguagem e do ajuste do conteúdo para garantir maior diversidade.
 
-<<<<<<< HEAD
 
 <img src="../assets/Prints-GDD4-4.png">
 
-=======
->>>>>>> 2068a2cdd57682f0e30983c2fe262df1caf79e17
 ## 4.5. Revisão do MVP (sprint 5)
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
