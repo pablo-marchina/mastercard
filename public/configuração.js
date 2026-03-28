@@ -4,27 +4,25 @@ class Configuracao extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('fechar', 'assets/fechar.png');
-        this.load.image('fundo', 'assets/fundo.png');
-        this.load.image('conta', 'assets/conta.png');
-        this.load.image('editar', 'assets/edit.png');
-        this.load.image('som', 'assets/som.png');
-        this.load.image('som-off', 'assets/som-off.png');
-        this.load.image('musica-off', 'assets/musica-off.png');
-        this.load.image('musica', 'assets/musica.png');
-        this.load.image('acessibilidade', 'assets/acessibilidade.png')
+        this.load.image('fechar', 'assets/navegacao/fechar.png');
+        this.load.image('fundo', 'assets/identidade_de_marca/fundo.png');
+        this.load.image('conta', 'assets/icones_gerais/conta.png');
+        this.load.image('editar', 'assets/icones_gerais/edit.png');
+        this.load.image('som', 'assets/icones_gerais/som.png');
+        this.load.image('som-off', 'assets/icones_gerais/som-off.png');
+        this.load.image('musica-off', 'assets/icones_gerais/musica-off.png');
+        this.load.image('musica', 'assets/icones_gerais/musica.png');
+        this.load.image('acessibilidade', 'assets/icones_gerais/acessibilidade.png')
     }
 
-   create() {
-
-
+    create() {
+        // Esse bloqueador escurece o jogo ao fundo e impede clique fora da janela
         const bloqueadorFundo = this.add.rectangle(199.5, 300, 365, 600, 0x000000, 0.6)
             .setInteractive() 
             .setOrigin(0.5);
 
-
+        // Recupera o nome salvo anteriormente para preencher a tela de perfil
         const nome = this.registry.get('nomeJogador') || 'Jogador';
-
 
         let larguraJogo = this.sys.game.config.width;
         let alturaJogo = this.sys.game.config.height;
@@ -34,6 +32,7 @@ class Configuracao extends Phaser.Scene {
             
         const tela = this.add.image(larguraJanela / 2, alturaJanela - 260, 'fundo').setScale(0.75);
        
+        // Centraliza a câmera da cena para funcionar como modal sobre o jogo principal
         let posX = (larguraJogo - larguraJanela) / 2;
         let posY = (alturaJogo - alturaJanela) / 2;
 
@@ -66,7 +65,6 @@ class Configuracao extends Phaser.Scene {
             strokeThickness: 0.8,
         }).setOrigin(0.5);
 
-
         this.add.image(larguraJanela / 2, 200, 'conta').setScale(0.6);
 
         let textoNome = this.add.text(larguraJanela / 2, 250, `${nome}`, { 
@@ -78,8 +76,6 @@ class Configuracao extends Phaser.Scene {
 
         let posicaoXEdit = textoNome.x + (textoNome.width / 2) + 20;
         let posicaoYEdit = textoNome.y;
-
-
       
         const edit = this.add.image(posicaoXEdit, posicaoYEdit, 'editar')
             .setScale(0.9)
@@ -89,10 +85,10 @@ class Configuracao extends Phaser.Scene {
         edit.on('pointerout', () => { edit.setScale(0.9); });  
 
         edit.on('pointerdown', () => {
-            
-           
-        if (document.getElementById('inputNomeJogador')) return;
+            // Impede a criação de vários inputs HTML caso o botão seja clicado mais de uma vez
+            if (document.getElementById('inputNomeJogador')) return;
 
+            // O nome é editado com um input HTML porque o Phaser não oferece esse campo nativamente
             this.inputNome = document.createElement("input");
             this.inputNome.id = 'inputNomeJogador'; 
             this.inputNome.type = "text";
@@ -100,10 +96,12 @@ class Configuracao extends Phaser.Scene {
             this.inputNome.maxLength = 15;
             this.inputNome.style.textAlign = "center";
             
+            // Converte a posição do texto do Phaser para a posição real do input na página
             let posXcentro = posX + textoNome.x;
             let posYinput = posY + textoNome.y;
 
             const updateInputPosition = () => {
+                // Usa o tamanho atual do canvas para corrigir a posição do input em diferentes escalas
                 const canvasBounds = this.game.canvas.getBoundingClientRect();
                 const scaleX = canvasBounds.width / larguraJogo; 
                 const scaleY = canvasBounds.height / alturaJogo; 
@@ -113,6 +111,7 @@ class Configuracao extends Phaser.Scene {
                 const left = canvasBounds.left + (posXcentro * scaleX) - (120 * scaleX);
                 const top = canvasBounds.top + (posYinput * scaleY) - (22.5 * scaleY) + (ajusteParaBaixo * scaleY);
 
+                this.inputNome.style.left = left + "px";
                 this.inputNome.style.top = top + "px";
                 this.inputNome.style.width = (240 * scaleX) + "px";
                 this.inputNome.style.height = (45 * scaleY) + "px";
@@ -127,13 +126,12 @@ class Configuracao extends Phaser.Scene {
             this.inputNome.style.zIndex = "10";
             this.inputNome.style.outline = "2px solid #333";
 
-        updateInputPosition();
+            updateInputPosition();
 
+            // Reposiciona o input se o canvas mudar de tamanho para ele não ficar desalinhado
             this.scale.on('resize', updateInputPosition);
 
             document.body.appendChild(this.inputNome);
-            
-            
             this.inputNome.focus();
 
             this.inputNome.addEventListener('keydown', (event) => {
@@ -141,12 +139,12 @@ class Configuracao extends Phaser.Scene {
                     let novoNome = this.inputNome.value.trim();
                     
                     if (novoNome !== "") {
-    
+                        // Atualiza o texto visível e também salva o nome para uso nas outras cenas
                         textoNome.setText(novoNome);
                         
                         this.registry.set('nomeJogador', novoNome);
                         
-             
+                        // Recalcula a posição do lápis porque a largura do nome pode mudar
                         edit.x = textoNome.x + (textoNome.width / 2) + 20;
                     }
                     
@@ -155,8 +153,6 @@ class Configuracao extends Phaser.Scene {
             });
         });
 
-
-    
         let btnFechar = this.add.image(larguraJanela / 2, alturaJanela - 50, 'fechar')
             .setOrigin(0.5)
             .setScale(0.1)
@@ -166,80 +162,86 @@ class Configuracao extends Phaser.Scene {
         btnFechar.on('pointerout', () => { btnFechar.setScale(0.1); });  
 
         btnFechar.on('pointerdown', () => {
-            // Se o cara fechar a tela enquanto o input estiver aberto, destroi o HTML pra não ficar flutuando
+            // Se fechar a tela enquanto o input estiver aberto, destroi o HTML pra não ficar flutuando
             if (this.inputNome) {
                 this.inputNome.remove();
             }
             this.scene.stop(); 
         });
 
-                
-        
-        this.btnMusica = this.add.image(160, 360, 'musica').setScale(0.8);
+        // sistema de aúdio ainda não funcional, para ser aprimorado na próxima sprint
+
+        // Lê o estado atual (se não existir, o padrão é true/ligado)
+        let estadoMusica = this.registry.get('musica_ligada') !== false;
+        let estadoSom = this.registry.get('sfx_ligado') !== false;
+
+        // Cria o botão de música já com a imagem correta baseada no estado atual
+        this.btnMusica = this.add.image(160, 360, estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
         this.btnMusica.setInteractive({ useHandCursor: true });
 
         this.btnMusica.on('pointerdown', () => {
-            // Lógica de Toggle: verifica a chave da textura para aleternar entre os estados ligado/ desligado
-            if (this.btnMusica.texture.key === 'musica') {
-                this.btnMusica.setTexture('musica-off').setScale(0.8);
-            } else {
-                this.btnMusica.setTexture('musica').setScale(0.8);
-            }
+            // Inverte o estado
+            estadoMusica = !estadoMusica;
+            
+            // Salva no registry para o resto do jogo saber
+            this.registry.set('musica_ligada', estadoMusica);
+            
+            // Atualiza a imagem do botão
+            this.btnMusica.setTexture(estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
+
+            // Dispara um evento global caso a cena principal precise pausar/tocar a música na mesma hora
+            this.game.events.emit('alterarMusica', estadoMusica);
         });
 
-        this.btnSom = this.add.image(240, 360, 'som').setScale(0.8);
+        // Cria o botão de efeitos sonoros (SFX) com a imagem correta
+        this.btnSom = this.add.image(240, 360, estadoSom ? 'som' : 'som-off').setScale(0.8);
         this.btnSom.setInteractive({ useHandCursor: true });
 
         this.btnSom.on('pointerdown', () => {
-            // Lógica de Toggle: verifica a chave da textura para aleternar entre os estados ligado/ desligado
-            if (this.btnSom.texture.key === 'som') {
-                this.btnSom.setTexture('som-off').setScale(0.8);
-            } else {
-                this.btnSom.setTexture('som').setScale(0.8);
-            }
+            // Inverte o estado
+            estadoSom = !estadoSom;
+            
+            // Salva no registry para as Cenas de Pergunta lerem
+            this.registry.set('sfx_ligado', estadoSom);
+            
+            // Atualiza a imagem do botão
+            this.btnSom.setTexture(estadoSom ? 'som' : 'som-off').setScale(0.8);
         });
 
+        // --- SISTEMA DE ACESSIBILIDADE ---
 
         this.btnDaltonismo = this.add.image(larguraJanela / 2, 480, 'acessibilidade').setScale(0.7).setInteractive({ useHandCursor: true });
 
         this.btnDaltonismo.on('pointerdown', () => {
-  
-        let modoAtual = this.registry.get('modoDaltonismo') || 0;
+            // Lê o modo atual, avança para o próximo e volta ao zero ao chegar no fim da lista
+            let modoAtual = this.registry.get('modoDaltonismo') || 0;
+            let proximoModo = modoAtual + 1;
         
-    
-        let proximoModo = modoAtual + 1;
-    
-        if (proximoModo > 3) {
-            proximoModo = 0;
-        }
+            if (proximoModo > 3) {
+                proximoModo = 0;
+            }
 
-        this.registry.set('modoDaltonismo', proximoModo);
+            this.registry.set('modoDaltonismo', proximoModo);
 
-        let canvasDoJogo = this.game.canvas;
+            // O filtro é aplicado direto no canvas para afetar todas as cenas do jogo
+            let canvasDoJogo = this.game.canvas;
 
-        if (proximoModo === 0) {
-            canvasDoJogo.style.filter = 'none'; 
-            btnDaltonismo.setAlpha(1); 
-        } 
-        else if (proximoModo === 1) {
-    
-            canvasDoJogo.style.filter = 'hue-rotate(45deg) contrast(1.1)'; 
-            btnDaltonismo.setAlpha(0.8); //protanopia
-         
-        }
-        else if (proximoModo === 2) {
-            
-            canvasDoJogo.style.filter = 'sepia(40%) hue-rotate(-30deg) contrast(1.2)'; 
-            btnDaltonismo.setAlpha(0.6); //deutranopia
-    
-        }
-        else if (proximoModo === 3) {
-        
-            canvasDoJogo.style.filter = 'hue-rotate(180deg) saturate(1.5)'; 
-            btnDaltonismo.setAlpha(0.4); //tritanopia
-        
-        }
-    });
-        }
-        
+            if (proximoModo === 0) {
+                canvasDoJogo.style.filter = 'none'; 
+                this.btnDaltonismo.setAlpha(1); 
+            } 
+            else if (proximoModo === 1) {
+                canvasDoJogo.style.filter = 'hue-rotate(45deg) contrast(1.1)'; 
+                this.btnDaltonismo.setAlpha(0.8); // protanopia
+            }
+            else if (proximoModo === 2) {
+                canvasDoJogo.style.filter = 'sepia(40%) hue-rotate(-30deg) contrast(1.2)'; 
+                this.btnDaltonismo.setAlpha(0.6); // deuteranopia
+            }
+            else if (proximoModo === 3) {
+                canvasDoJogo.style.filter = 'hue-rotate(180deg) saturate(1.5)'; 
+                this.btnDaltonismo.setAlpha(0.4); // tritanopia
+            }
+        });
+    }
 }

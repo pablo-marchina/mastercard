@@ -8,21 +8,21 @@ class TelaTrilha extends Phaser.Scene {
 
     // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
-        this.load.image('fundo_mapa', 'assets/tela.trilha.jpg'); // Imagem de fundo do mapa
-        this.load.image('lista', 'assets/lista.png'); // Ícone de menu (para contraste com fundo escuro)
-        this.load.image('voltar', 'assets/voltar.png'); // Botão de voltar
-        this.load.image('retangulo_2', 'assets/retangulo_2.png'); // Barra decorativa do topo da tela
+        this.load.image('fundo_mapa', 'assets/identidade_de_marca/tela.trilha.jpg'); // Imagem de fundo do mapa
+        this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone de menu (para contraste com fundo escuro)
+        this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
+        this.load.image('retangulo_2', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
 
         // Mantendo o circulo para os níveis temporários, se precisar
-        this.load.image('circulo', 'assets/circulo.png');
+        this.load.image('circulo', 'assets/icones_gerais/circulo.png');
 
         // Assets visuais de cada nível da trilha
-        this.load.image('part_01', 'assets/part_01.png'); // Ícone calculadora
-        this.load.image('part_02', 'assets/part_02.png'); // Ícone banco
-        this.load.image('part_03', 'assets/part_03.png'); // Ícone brasão
-        this.load.image('part_04', 'assets/part_04.png'); // Ícone sinal de mais
-        this.load.image('part_05', 'assets/part_05.png'); // Ícone gráfico
-        this.load.image('part_06', 'assets/part_06.png'); // Ícone porquinho
+        this.load.image('part_01', 'assets/icones_trilha/part_01.png'); // Ícone calculadora
+        this.load.image('part_02', 'assets/icones_trilha/part_02.png'); // Ícone banco
+        this.load.image('part_03', 'assets/icones_trilha/part_03.png'); // Ícone brasão
+        this.load.image('part_04', 'assets/icones_trilha/part_04.png'); // Ícone sinal de mais
+        this.load.image('part_05', 'assets/icones_trilha/part_05.png'); // Ícone gráfico
+        this.load.image('part_06', 'assets/icones_trilha/part_06.png'); // Ícone porquinho
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -138,28 +138,28 @@ class TelaTrilha extends Phaser.Scene {
         const dadosNiveis = [
             {
                 key: 'part_06', x: 200, y: 580, // 1º na sequência - início da trilha
-                titulo: 'Ilha 1 - Primeiro Cartão!',
-                descricao: 'Parabéns! Você acabou de completar 14 anos e ganhou seu primeiro cartão pré-pago da Mastercard.'
+                titulo: 'Fase 1 | Pré-adolescente \n(14-16 anos)',
+                descricao: 'Você acabou de completar 14 anos e ganhou seu primeiro cartão pré-pago da Mastercard. \n\nCom grandes poderes, vêm grandes responsabilidades!'
             },
             {
                 key: 'part_01', x: 85, y: 415, // 2º na sequência - asfalto inferior esquerdo
-                titulo: 'Ilha 2 - Calculadora',
-                descricao: 'Você aprendeu a organizar suas finanças e calcular seus gastos mensais.'
+                titulo: 'Fase 2 | Final da Adolescência \n(16-19 anos)',
+                descricao: 'Você está crescendo e o cartão de débito é sua nova ferramenta. \n\nSerá que você está pronto para o próximo nível, o cartão de crédito?'
             },
             {
                 key: 'part_03', x: 230, y: 320, // 3º na sequência - centro-esquerda
-                titulo: 'Ilha 3 - Brasão',
-                descricao: 'Você conquistou seu brasão financeiro dominando os conceitos de poupança.'
+                titulo: 'Fase 3 | Jovem Adulto \n(20-40 anos)',
+                descricao: 'Crédito, dívidas e independência financeira. \n\nAs decisões ficam mais complexas e as consequências, também.'
             },
             {
                 key: 'part_04', x: 266, y: 216, // 4º na sequência - curva para a direita
-                titulo: 'Ilha 4 - Saúde',
-                descricao: 'Você aprendeu a importância de reservar dinheiro para emergências e saúde.'
+                titulo: 'Fase 4 | Adulto \n(40-65 anos)',
+                descricao: 'Chegou a hora de encarar o endividamento de frente e planejar os próximos anos com consciência.'
             },
             {
                 key: 'part_05', x: 120, y: 170, // 5º na sequência - topo da trilha
-                titulo: 'Ilha 5 - Investimentos',
-                descricao: 'Parabéns! Você chegou ao topo dominando os fundamentos de investimentos.'
+                titulo: 'Fase 5 | Aposentadoria \n(65+ anos)',
+                descricao: 'A reta final da jornada. \n\nFoco em projeto de vida, endividamento e como garantir tranquilidade no futuro.'
             },
         ];
 
@@ -186,6 +186,11 @@ class TelaTrilha extends Phaser.Scene {
         sequenciaNiveis.forEach((item, index) => {
             configurarNivel(item, index);
         });
+
+        if (this.registry.get('mostrarCenaEmConstrucao')) {
+            this.registry.set('mostrarCenaEmConstrucao', false);
+            this.scene.launch('telaEmConstrucao');
+        }
     }
 
     // Exibe o pop-up com o resumo da ilha ao clicar no ícone do nível
@@ -210,7 +215,7 @@ class TelaTrilha extends Phaser.Scene {
         // Título da ilha em vermelho escuro para destaque
         const txtTitulo = this.add.text(0, -110, titulo, {
             fontFamily: 'Inclusive Sans',
-            fontSize: '16px',
+            fontSize: '15px',
             color: '#B60000',
             align: 'center',
             wordWrap: { width: 260 }
@@ -222,7 +227,7 @@ class TelaTrilha extends Phaser.Scene {
         // Texto descritivo da ilha
         const txtDescricao = this.add.text(0, 0, descricao, {
             fontFamily: 'Inclusive Sans',
-            fontSize: '14px',
+            fontSize: '13px',
             color: '#000000',
             align: 'center',
             wordWrap: { width: 250 }
@@ -291,7 +296,7 @@ class TelaTrilha extends Phaser.Scene {
                     let ilhaEscolhida = 'ilha' + (index + 1);
                     // Recupera a dificuldade escolhida antes de montar a cena de perguntas
                     const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
-                    this.scene.start('cenaPergunta', {
+                    this.scene.start('contextoFacil', {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });
@@ -304,4 +309,5 @@ class TelaTrilha extends Phaser.Scene {
             fecharPopup();
         });
     }
+
 };

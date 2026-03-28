@@ -136,7 +136,35 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
-*Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+Masterclass — Educação Financeira Gamificada 
+
+O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
+
+![Canvas do Jogo](assets/imagem_canvas.jpeg)
+
+A. Perfil do Cliente — Usuário em Consolidação Financeira
+
+O perfil do cliente engloba a população economicamente ativa, focando principalmente nas faixas etárias de 26 a 60 anos, que hoje representam 69,1% dos inadimplentes registrados no país segundo a Serasa (2026). De acordo com o IBGE (2024), 46% dessa faixa etária tem renda mensal de até dois salários mínimos, o que configura uma alta vulnerabilidade financeira e grande exposição ao crédito rotativo.
+
+Tarefas do Cliente (Customer Jobs) As tarefas do cliente são as ações e os objetivos que ele precisa realizar em seu cotidiano financeiro. Conforme Lusardi e Mitchell (2014), conseguir executar essas tarefas de forma autônoma é o principal indicador de um letramento financeiro funcional. Na prática, o usuário precisa gerenciar seu primeiro cartão (seja de crédito, débito ou pré-pago) de forma independente, compreendendo os limites, as datas de vencimento e os encargos (BACEN, 2026). Além disso, deve compreender a composição da sua fatura e o impacto dos juros compostos no orçamento doméstico, especialmente a taxa do rotativo, que chegou a uma média de 447,3% a.a. no Brasil em 2025 (BACEN, 2026). Outras tarefas fundamentais incluem realizar escolhas de consumo consciente ao longo da vida (CETIC.br, 2026), negociar dívidas ativas calculando o impacto real de descontos em plataformas como o Serasa Limpa Nome (SERASA, 2026), e planejar metas de médio e longo prazo, como a criação de uma reserva de emergência e objetivos de crédito imobiliário (IBGE, 2024; Lusardi & Mitchell, 2014).
+
+Dores (Pains) As dores do cliente refletem um cenário de vulnerabilidade sistêmica no comportamento financeiro do brasileiro, que o Masterclass busca mitigar. Entre as principais dores está a crise de inadimplência recorde: o Brasil atingiu 81,7 milhões de inadimplentes em fevereiro de 2026 (SERASA, 2026). Há também um claro analfabetismo financeiro estrutural, onde apenas 35% compreendem o crédito rotativo, gerando insegurança (ANBIMA, 2023). O usuário sofre com a ansiedade de endividamento e o medo de comprometer o CPF, o que inibe o uso de instrumentos formais (Lusardi & Mitchell, 2014; SERASA, 2026). Somam-se a isso a rejeição aos métodos de educação financeira tradicionais, que são vistos como burocráticos e têm baixa retenção (PGB, 2026), e a falta de hábito financeiro, já que apenas 28% realizam o controle mensal de gastos sistematicamente (IBGE, 2024).
+
+Ganhos (Gains) Os ganhos representam os resultados que o usuário espera alcançar, alinhados à estratégia de inclusão financeira da Mastercard. O principal ganho é a autonomia financeira, permitindo usar o crédito como instrumento de planejamento, tendo a Mastercard como parceira (Lusardi & Mitchell, 2014). O cliente também espera a recuperação e manutenção do seu score de crédito para viabilizar financiamentos futuros (SERASA, 2026; BACEN, 2026). Através das mecânicas de gamificação, espera-se uma alta retenção de conceitos financeiros, com um aumento de até 93% no tempo de atenção (Market.us, 2026). Por fim, busca-se a consolidação de hábitos financeiros preventivos, como o controle de gastos e a poupança, reduzindo as chances de inadimplência (IBGE, 2024; Lusardi & Mitchell, 2014).
+
+B. Mapa de Valor — A Solução Masterclass
+
+A solução utiliza a infraestrutura mobile como principal canal, validada pelo fato de que o smartphone é o meio de acesso à internet para 93% dos brasileiros (CETIC.br, 2026). A plataforma foca em educação ativa através da gamificação, respondendo à preferência de 74% do público por aprendizados interativos em vez de métodos expositivos tradicionais (PGB, 2026).
+
+Produtos e Serviços O núcleo da solução é o Jogo Masterclass, uma trivia narrativa WebMobile baseada na 'Jornada da Vida', dividida em 5 ilhas que representam as etapas financeiras do usuário (PGB, 2026). A plataforma conta com um Simulador de Cenários Financeiros, onde as escolhas afetam um saldo simbólico, permitindo viver o impacto de decisões sem risco real (Lusardi & Mitchell, 2014). Para auxiliar na jornada, existe o NPC Wink, um guia pedagógico que traduz termos técnicos usando dados reais do mercado de 2026 (BACEN, 2026; SERASA, 2026). O engajamento é reforçado pelo Sistema de Conquistas Mastercard, que oferece troféus baseados nos níveis dos cartões (Standard, Gold, Platinum e Black), associando o progresso educacional ao status de crédito (Market.us, 2026).
+
+Aliviadores de Dores (Pain Relievers) Os aliviadores atuam diretamente nas dores do cliente. O Ambiente Safe-to-Fail permite que o usuário tome decisões financeiras erradas no jogo sem comprometer seu CPF real, eliminando a ansiedade do endividamento (Lusardi & Mitchell, 2014). O NPC Wink fornece feedback contextualizado em linguagem simples, traduzindo termos complexos e combatendo o analfabetismo estrutural (ANBIMA, 2023; BACEN, 2026). O Simulador de Escalada de Dívidas mostra de forma matemática como juros compostos afetam pequenas dívidas, usando taxas reais de 2026 (BACEN, 2026; SERASA, 2026). Além disso, a microaprendizagem gamificada em sessões curtas estilo 'Candy Crush' combate a rejeição aos métodos de ensino tradicionais (PGB, 2026; Market.us, 2026).
+
+Criadores de Ganho (Gain Creators) Os criadores de ganho geram valor mensurável e alinham o usuário ao posicionamento da Mastercard. O engajamento por relevância contextual utiliza dados reais de inadimplência de 2026 para criar cenários práticos e úteis (SERASA, 2026; CETIC.br, 2026). A progressão visual e a ativação dopaminérgica, por meio de recompensas incrementais, sustentam o engajamento de longo prazo (Market.us, 2026). O reconhecimento simbólico Mastercard associa o esforço educativo aos benefícios da bandeira, criando um vínculo positivo de identidade (Brand Finance, 2026). Esse processo resulta na formação de hábitos financeiros mensuráveis, permitindo rastrear o desenvolvimento do usuário e gerar dados para futuras personalizações (Lusardi & Mitchell, 2014; IBGE, 2024).
+
+Evidência de Pesquisa e Alinhamento Estratégico Mastercard
+Com 81,7 milhões de inadimplentes no Brasil em fevereiro de 2026, a educação financeira torna-se o serviço de valor agregado mais importante que a Mastercard pode oferecer. O Masterclass converte os dados da crise do 'Mapa da Inadimplência' em cenários de aprendizado prático dentro do jogo. Intervenções práticas como essa possuem um impacto muito maior na mudança de comportamento a longo prazo, conforme apontam Lusardi e Mitchell (2014). Esse modelo é viável e promissor, apoiado pela preferência nacional por formatos interativos (PGB, 2026) e pela projeção de crescimento anual de 15,4% no mercado global de game-based learning até 2030 (Market.us, 2026)
+
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
@@ -393,13 +421,42 @@ Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuraç�
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-\# | titulo | ocorrência | autoria
---- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | audio background | Plano de fundo do jogo | WormwoodMusic
-4 | audio erro | erro 05 | Universfield 
-5 | audio acerto | correct | chrisiex1
+A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo e oferecem feedback imediato ao jogador em cada ação relevante.
+
+**Músicas de fundo**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+1 | Quiz Master | Trilha em loop durante a navegação no mapa das Ilhas da Vida (telaTrilha) | Música | BackgroundMusicMaster | https://pixabay.com/pt/music/otimista-quiz-master-382651/
+2 | Soundtrack Genérico | Trilha em loop durante a tela de perguntas (cenaPergunta), criando tensão leve enquanto o jogador pensa | Música | Pixabay | https://pixabay.com/pt/music/search/quiz/
+
+**Efeitos sonoros – Interface**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+3 | Game Loading Sound Effect | Reproduzido durante a tela de carregamento inicial ao abrir o jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-game-loading-sound-effect-380367/
+4 | Chutter Click | Clique em botões de navegação (jogar, continuar, voltar, selecionar trilha) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-chutter-click-494024/
+5 | Som de Clique | Toque ao selecionar uma alternativa de resposta na cenaPergunta | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/ui-click/
+
+**Efeitos sonoros – Respostas**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+6 | Correct Game Show Alert | Acionado imediatamente ao jogador marcar a alternativa correta | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
+7 | Som Resposta Correta | Reforço positivo adicional exibido junto ao pop-up de parabenização do Wink | SFX | freesound_community | https://pixabay.com/pt/sound-effects/search/correct/
+8 | Incorrect Answer Game Show Alert | Acionado imediatamente ao jogador selecionar a alternativa errada | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-incorrect-answer-game-show-alert-1-504513/
+9 | Som Resposta Errada | Acompanha o pop-up de explicação do Wink após um erro, com tom mais suave que o alerta principal | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/wrong/
+
+**Efeitos sonoros – Progressão e Conquistas**
+
+\# | Título | Ocorrência | Tipo | Autor | Link
+--- | --- | --- | --- | --- | ---
+10 | Musical Cartoon Game Upgrade | Desbloqueio de nível de dificuldade (Iniciante → Intermediário → Avançado) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/musical-cartoon-game-upgrade-494470/
+11 | Ilha Concluída | Acionado ao completar todas as perguntas de uma Ilha da Vida | SFX | Universfield | https://pixabay.com/sound-effects/game-level-complete-143022/
+12 | Game Bonus | Som de bônus ao completar uma fase sem nenhum erro (acerto perfeito) | SFX | Universfield | https://pixabay.com/sound-effects/game-bonus-144751/
+13 | Video Game – Bonus | Acúmulo de saldo simbólico (R$ fictícios) ao acertar uma questão | SFX | Universfield | https://pixabay.com/sound-effects/video-game-bonus-323603/
+14 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
+15 | Correct Game Show Alert (Tela Inicial) | Jingle de abertura ao passar pela splash screen, sinalizando o início da experiência | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
@@ -590,6 +647,18 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 *Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
 # <a name="c7"></a>7. Referências (sprint 5)
+
+SERASA EXPERIAN. Mapa da Inadimplência e Renegociação de Dívidas no Brasil: Fevereiro 2026. São Paulo, 2026. Disponível em: Mapa de inadimplência e renegociação de dívidas no Brasil da Serasa.. 
+
+BANCO CENTRAL DO BRASIL. Estatísticas de Juros e Crédito (Relatório Mensal). Brasília, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. 
+
+CETIC.BR. Pesquisa TIC Domicílios 2025/2026: Uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. 
+
+PGB (Pesquisa Game Brasil). Pesquisa Game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. 
+
+BRAND FINANCE. Banking 500 & Global 500 2026. Londres, 2026. Disponível em: Banking | Reports | Brandirectory. 
+
+MARKET.US. Game-Based Learning Market Report (Global Forecast). 2026. Disponível em: https://market.us/report/game-based-learning-market/. 
 
 ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026. <br>
 

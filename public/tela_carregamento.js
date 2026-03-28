@@ -5,10 +5,10 @@ class TelaCarregamento extends Phaser.Scene {
 
     // Carrega os assets necessários para a tela de carregamento
     preload() {
-        this.load.image('logo', 'assets/logo.png');
-        this.load.image('masterclass', 'assets/masterclass.png');
-        this.load.image('elipse', 'assets/elipse.png');
-        this.load.image('branco', 'assets/branco.jpg');
+        this.load.image('logo', 'assets/identidade_de_marca/logo.png');
+        this.load.image('masterclass', 'assets/identidade_de_marca/masterclass.png');
+        this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
+        this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
