@@ -22,6 +22,10 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
+        // A trilha intermediária só pode ser acessada a partir desta pontuação mínima
+        const pontuacaoAtual = this.registry.get('pontuacao') || 0;
+        const pontosMinimosIntermediario = 150;
+        const intermediarioDesbloqueado = pontuacaoAtual >= pontosMinimosIntermediario;
 
         // Background do jogo
         this.add.image(182.5, 300, 'branco'); // Fundo branco centralizado
@@ -44,6 +48,7 @@ class TelaDificuldade extends Phaser.Scene {
             resolution: 2 // Renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
         }).setOrigin(0.5);
         const cadeadoImage = this.add.image(60, 30, 'cadeado').setScale(0.7);
+        cadeadoImage.setVisible(!intermediarioDesbloqueado);
 
         // Adiciona os objetos ao container na ordem correta de renderização
         cartaoIntermediario.add([intermediarioImage, textoIntermediario, cadeadoImage]);
@@ -102,6 +107,25 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Mesma animação para o cartão intermediário
         cartaoIntermediario.on('pointerdown', () => {
+            if (intermediarioDesbloqueado) {
+                this.registry.set('modoDificuldade', 'intermediario');
+
+                this.tweens.add({
+                    targets: cartaoIntermediario,
+                    scale: 0.2,
+                    duration: 100,
+                    yoyo: true,
+                    onComplete: () => {
+                        this.cameras.main.fadeOut(700);
+
+                        this.cameras.main.once('camerafadeoutcomplete', () => {
+                            this.scene.start('telaTrilha');
+                        });
+                    }
+                });
+                return;
+            }
+
             this.tweens.add({
                 targets: cartaoIntermediario,
                 x: '+=10',
