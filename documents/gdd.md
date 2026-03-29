@@ -491,50 +491,171 @@ O Masterclass utiliza interações baseadas em toque (touch) para dispositivos m
 | **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Carrega a fase correspondente à idade/etapa financeira, desde que a anterior tenha sido concluída. |
 | **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres para definir o nome do usuário no perfil. |
 
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4):
+## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
-Nesta seção, será descrito o uso de funções matemáticas para configurar o movimento vertical e horizontal de dois elementos em nosso jogo. 
+Nesta seção, é descrita a modelagem matemática e a implementação em código da animação de dois elementos gráficos presentes na tela inicial do jogo. O movimento ocorre simultaneamente nos eixos x e y: o eixo x segue **Movimento Uniforme (MU)** e o eixo y segue **Movimento Uniformemente Variado (MUV)** com velocidade inicial nula.
 
-### 3.8.1. Elementos animados:
-* this.logoAnim1 (linha 85 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* this.logoAnim2 (linha 86 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
+### 3.8.1. Elementos animados
+
+Os elementos animados são as duas metades da logo do jogo, que partem de posições opostas da tela e convergem para o centro durante a abertura da tela inicial.
+
+* `this.logoAnim1` — [linha 85 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L85)
+* `this.logoAnim2` — [linha 86 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L86)
 
 <img src="assets/animMatElem.png">
 
-### 3.8.2. Posições iniciais:
-* this.logoAnim1: xi = -110 px  e  yi = 450 px (height/2 + 150) (linha 90 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* this.logoAnim2: xi = 475 px  e  yi = 50 px (height/2 - 250) (linha 91 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    
-### 3.8.3. Posições finais (comuns a ambos):
-* xf = 177,5 px (width/2 - 5)  e  yf = 254 px (height/2 - 46) (linha 92 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    
-### 3.8.4. Tempo total da animação:
-* this.duracao = 2 segundos (linha 93 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    
-### 3.8.5. Funções:
-* **Velocidade no eixo x (MU):**
-    * this.logoAnim1: Vx = (xf - xi)/ this.duracao (linha 19 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    * this.logoAnim2: Vx = (xf - xi)/ this.duracao (linha 43 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* **Coordenada no eixo x (MU):**
-    * this.logoAnim1: posX = xi + Vx * this.tempo (linha 20 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    * this.logoAnim2: posX = xi + Vx * this.tempo (linha 44 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* **Aceleração no eixo y (MUV):**
-    * this.logoAnim1: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 23 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    * this.logoAnim2: ay = (2 * (yf - yi)) / (this.duracao ** 2)  (linha 47 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-* **Velocidade no eixo y (MUV):**
-    * this.logoAnim1: vy = ay * this.tempo  (linha 24 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js))
-    * this.logoAnim2: vy = ay * this.tempo  (linha 48 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
-* **Coordenada no eixo y (MUV):**
-    * this.logoAnim1: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 25 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
-    * this.logoAnim2: posY = yi + (ay * (this.tempo ** 2)) / 2  (linha 49 do arquivo [tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)) 
-        
-### 3.8.6. Referências:
-* HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de física, v. 1**: mecânica. 12. ed. Rio de Janeiro: LTC, 2023.
-* https://brasilescola.uol.com.br/fisica/introducao-cinematica.htm
-    
-### 3.8.7. Link do arquivo, além dos hiperlinks:
-* https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js
+### 3.8.2. Parâmetros de entrada da função
 
+A lógica de animação recebe os seguintes parâmetros, definidos no método `create()` da cena e utilizados a cada frame no método `update()`:
+
+| \# | Parâmetro | Tipo | Descrição |
+| --- | --- | --- | --- |
+| 1 | `xi`, `yi` | `number` | Posição inicial do elemento gráfico (px) |
+| 2 | `xf`, `yf` | `number` | Posição final do elemento gráfico (px) |
+| 3 | `this.duracao` | `number` | Duração total da animação em segundos |
+| 4 | `this.logoAnim1` / `this.logoAnim2` | `Phaser.GameObjects.Image` | O elemento gráfico a ser animado |
+
+Os valores concretos utilizados nesta implementação são definidos nas [linhas 90–93 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L90).
+
+**Posições iniciais:**
+
+* `this.logoAnim1`: `xi = -110 px` e `yi = 450 px` (equivalente a `height/2 + 150`)
+* `this.logoAnim2`: `xi = 475 px` e `yi = 50 px` (equivalente a `height/2 - 250`)
+
+**Posições finais (comuns a ambos):**
+
+* `xf = 177,5 px` (equivalente a `width/2 - 5`) e `yf = 254 px` (equivalente a `height/2 - 46`)
+
+**Duração total:**
+
+* `this.duracao = 2 s`
+
+### 3.8.3. Modelagem matemática
+
+#### 3.8.3.1. Eixo x — Movimento Uniforme (MU)
+
+No MU, a velocidade é constante ao longo de todo o percurso. Para que o elemento percorra exatamente a distância `(xf - xi)` no tempo total `T`, a velocidade deve ser:
+
+**Velocidade constante no eixo x:**
+```
+Vx = (xf - xi) / T
+```
+
+Sendo `Vx` constante, a posição em qualquer instante `t` é:
+
+**Posição no eixo x em função do tempo:**
+```
+x(t) = xi + Vx * t
+```
+
+Substituindo `Vx`:
+```
+x(t) = xi + ((xf - xi) / T) * t
+```
+
+**Aplicação numérica — `this.logoAnim1`:**
+```
+Vx = (177,5 - (-110)) / 2 = 287,5 / 2 = 143,75 px/s
+x(t) = -110 + 143,75 * t
+```
+
+**Aplicação numérica — `this.logoAnim2`:**
+```
+Vx = (177,5 - 475) / 2 = -297,5 / 2 = -148,75 px/s
+x(t) = 475 + (-148,75) * t
+```
+
+#### 3.8.3.2. Eixo y — Movimento Uniformemente Variado (MUV) com velocidade inicial nula
+
+No MUV com `v0 = 0`, o elemento parte do repouso e acelera uniformemente. Para encontrar a aceleração necessária, parte-se da equação geral do deslocamento:
+```
+yf = yi + v0*T + (1/2) * a * T²
+```
+
+Como `v0 = 0`:
+```
+yf - yi = (1/2) * a * T²
+```
+
+Isolando `a`, obtém-se:
+
+**Aceleração no eixo y:**
+```
+a = 2 * (yf - yi) / T²
+```
+
+**Velocidade no eixo y em função do tempo** (partindo do repouso, `v0 = 0`):
+```
+vy(t) = a * t
+```
+
+**Posição no eixo y em função do tempo:**
+```
+y(t) = yi + (1/2) * a * t²
+```
+
+**Aplicação numérica — `this.logoAnim1`:**
+```
+a  = 2 * (254 - 450) / 2² = 2 * (-196) / 4 = -98 px/s²
+vy(t) = -98 * t
+y(t)  = 450 - 49 * t²
+```
+
+**Aplicação numérica — `this.logoAnim2`:**
+```
+a  = 2 * (254 - 50) / 2² = 2 * 204 / 4 = 102 px/s²
+vy(t) = 102 * t
+y(t)  = 50 + 51 * t²
+```
+
+### 3.8.4. Implementação em código e saídas do console
+
+A lógica de animação é executada no método `update()` a cada frame, enquanto `this.tempo < this.duracao`. O tempo acumulado é incrementado via delta do Phaser: `this.tempo += delta / 1000`.
+
+A seguir, o trecho correspondente ao `this.logoAnim1` ([linhas 19–26 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L19)):
+```js
+// Eixo x — MU: velocidade constante
+const vx = (xf - xi) / this.duracao;
+const posX = xi + vx * this.tempo;
+
+// Eixo y — MUV com v0 = 0: aceleração constante
+const ay = (2 * (yf - yi)) / (this.duracao ** 2);
+const vy = ay * this.tempo;
+const posY = yi + (ay * (this.tempo ** 2)) / 2;
+
+// Atualiza a posição do elemento gráfico na tela
+this.logoAnim1.setPosition(posX, posY);
+
+// Impressão a cada frame para verificação e validação da modelagem
+console.log(`[MU  | logoAnim1] t=${this.tempo.toFixed(3)}s | Vx=${vx.toFixed(3)} px/s | x=${posX.toFixed(3)} px`);
+console.log(`[MUV | logoAnim1] t=${this.tempo.toFixed(3)}s | ay=${ay.toFixed(3)} px/s² | vy=${vy.toFixed(3)} px/s | y=${posY.toFixed(3)} px`);
+```
+
+O mesmo padrão é aplicado ao `this.logoAnim2` ([linhas 43–50 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L43)).
+
+**Exemplo de saída esperada no console** (primeiros e último frames de `this.logoAnim1`):
+```
+[MU  | logoAnim1] t=0.016s | Vx=143.750 px/s | x=-107.700 px
+[MUV | logoAnim1] t=0.016s | ay=-98.000 px/s² | vy=-1.568 px/s | y=449.987 px
+[MU  | logoAnim1] t=0.033s | Vx=143.750 px/s | x=-105.256 px
+[MUV | logoAnim1] t=0.033s | ay=-98.000 px/s² | vy=-3.234 px/s | y=449.947 px
+...
+[MU  | logoAnim1] t=2.000s | Vx=143.750 px/s | x=177.500 px
+[MUV | logoAnim1] t=2.000s | ay=-98.000 px/s² | vy=-196.000 px/s | y=254.000 px
+```
+
+Ao final da animação (`t = T = 2s`), os valores coincidem exatamente com as posições finais definidas (`xf = 177,5 px` e `yf = 254 px`), validando a modelagem implementada.
+
+### 3.8.5. Referências
+
+* HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de física, v. 1**: mecânica. 12. ed. Rio de Janeiro: LTC, 2023.
+* BRASIL ESCOLA. Introdução à Cinemática. Disponível em: https://brasilescola.uol.com.br/fisica/introducao-cinematica.htm. Acesso em: mar. 2026.
+
+### 3.8.6. Link do arquivo
+
+* [tela_inicial.js — repositório GitLab](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js)
+    * Lógica de animação do `this.logoAnim1`: linhas 19–26
+    * Lógica de animação do `this.logoAnim2`: linhas 43–50
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
