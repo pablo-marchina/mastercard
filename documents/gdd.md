@@ -349,11 +349,11 @@ O arco completo simula o amadurecimento financeiro de um cidadão brasileiro mé
 
 ### 3.2.1. Controláveis
 
-Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira.
+Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira. Isso potencializa o impacto formativo da experiência, conforme indicado por estudos de aprendizagem ativa (Lusardi & Mitchell, 2014): a internalização de conceitos financeiros é maior quando o aprendiz se coloca como agente da decisão.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
+O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. 
 
 <img src="../assets/wink.png">
 
