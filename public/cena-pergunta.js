@@ -472,10 +472,18 @@ class CenaPergunta extends Phaser.Scene {
                 }
 
                 if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    this.registry.set('mostrarCenaEmConstrucao', true);
+                    // Concluiu todas as ilhas da fase iniciante:
+                    // volta para a trilha e abre o overlay de parabéns em cima
+                    this.scene.start('telaTrilha');
+                    this.scene.launch('telaParabens1');
+                } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
+                    // Concluiu todas as ilhas da fase intermediária:
+                    // volta para a trilha e abre o overlay de parabéns intermediário
+                    this.scene.start('telaTrilha');
+                    this.scene.launch('telaParabens2');
+                } else {
+                    this.scene.start('telaTrilha');
                 }
-
-                this.scene.start('telaTrilha');
             }
         });
     }

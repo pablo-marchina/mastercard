@@ -22,10 +22,9 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
-        // A trilha intermediária só pode ser acessada a partir desta pontuação mínima
-        const pontuacaoAtual = this.registry.get('pontuacao') || 0;
-        const pontosMinimosIntermediario = 150;
-        const intermediarioDesbloqueado = pontuacaoAtual >= pontosMinimosIntermediario;
+        // Desbloqueio controlado por flags dedicadas, definidas pelas telas de parabéns
+        const intermediarioDesbloqueado = this.registry.get('intermediarioDesbloqueado') === true;
+        const avancadoDesbloqueado = this.registry.get('avancadoDesbloqueado') === true;
 
         // Background do jogo
         this.add.image(182.5, 300, 'branco'); // Fundo branco centralizado
@@ -77,6 +76,7 @@ class TelaDificuldade extends Phaser.Scene {
             resolution: 2 // renderiza o texto em dobro de resolução, evitando que fique borrado em telas de alta densidade
         }).setOrigin(0.5);
         const cadeadoImage2 = this.add.image(60, 30, 'cadeado_branco').setScale(0.7);
+        cadeadoImage2.setVisible(!avancadoDesbloqueado);
 
         // Adiciona os objetos ao container na ordem correta de renderização
         cartaoAvancado.add([avancadoImage, textoAvancado, cadeadoImage2]);
@@ -94,8 +94,27 @@ class TelaDificuldade extends Phaser.Scene {
             delay: 1800
         });
 
-        // Feedback de clique para o cartão avançado: quando clicar ele balança um pouco na horizontal
+        // Feedback de clique para o cartão avançado: navega se desbloqueado, senão balança
         cartaoAvancado.on('pointerdown', () => {
+            if (avancadoDesbloqueado) {
+                this.registry.set('modoDificuldade', 'avancado');
+
+                this.tweens.add({
+                    targets: cartaoAvancado,
+                    scale: 0.2,
+                    duration: 100,
+                    yoyo: true,
+                    onComplete: () => {
+                        this.cameras.main.fadeOut(700);
+
+                        this.cameras.main.once('camerafadeoutcomplete', () => {
+                            this.scene.start('telaTrilha');
+                        });
+                    }
+                });
+                return;
+            }
+
             this.tweens.add({
                 targets: cartaoAvancado,
                 x: '+=10', // Desliza para a direita
