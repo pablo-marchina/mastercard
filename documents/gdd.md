@@ -106,29 +106,42 @@ Corrida Tecnológica: A competição exige investimentos constantes em tokeniza�
 
 <img src="assets/image.png">
 
-**1.1.2.1. Forças**
-- Marca global com credibilidade forte: A Mastercard é uma bandeira reconhecida internacionalmente sendo ainda maior que a Visa no Brasil (~60% do mercado). A marca foi avaliada em $22.495 bilhões pela Brand Finance em 2025, esse nível de reconhecimento é construído por décadas e pode ser usado para atrair usuários ao aplicativo. 
-- Rede ampla de parceiros e integração com bancos: O modelo da Mastercard é baseado em parcerias com banco emissores e adquirentes, o que facilita a integração do jogo com instituições que já utilizam a bandeira como o Banco do Brasil, Bradesco, Itaú, Santander, BTG Pactual, Inter, NuBank, e outros (Mastercard). 
-- Coerência visual e identidade da empresa: Estudos de branding pela Harvard Business Review (2013) indicam que a consistência visual aumenta a confiança e retenção de clientes durante o uso. Ademais, a padronização visual da Mastercard e aplicativo reforça o reconhecimento da marca e fortalece o posicionamento do jogo como produto oficial afiliado.
-- Capacidade tecnológica de ferramentas e integração com a bandeira: A expertise tecnológica da Mastercard facilita a conexão do jogo com a realidade através do uso de bancos e operações financeiras reais como pedir um empréstimo em um banco parceiro, simular o pagamento de uma fatura, e antecipação de parcelas para liberação de limite. 
+1.1.2. Matriz SWOT
+A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, bem como as oportunidades e ameaças externas do mercado de educação financeira gamificada em 2026.
 
-**1.1.2.2. Oportunidades**
-- Baixo nível de educação financeira: O Brasil possui uma grande lacuna de educação financeira. De acordo com a FEBRABAN, 40% dos brasileiros sabem pouco e 15% não sabem nada de educação financeira, enquanto 72% das famílias brasileiras dizem ter dificuldade em fechar as contas do mês (IBGE). Esse ambiente cria demanda para uma solução de educação financeira digital. 
-- Crescimento da gamificação como ferramenta educacional: De acordo com a Market.us (2025/2026, Game-Based Learning Market Report), mais de 72% dos jovens apresentam maior engajamento quando o conteúdo é ensinado por formatos gamificados, em comparação com métodos tradicionais. Além disso, até 93% do tempo em sala pode ser utilizado de forma produtiva quando jogos educacionais estruturados são integrados ao plano de aula, aumentando foco, participação e retenção de conhecimento. Nesse contexto, um jogo de educação financeira afiliado à Mastercard se beneficia diretamente dessa tendência, ao combinar conteúdos técnicos com mecânicas de progressão, recompensas e feedback imediato, alinhando educação financeira à lógica contemporânea de aprendizagem interativa.
-- Uso indevido de cartões: Reportagens do Banco Central (Estatísticas Monetárias e de Crédito, Janeiro 2026) mostram que a inadimplência no crédito rotativo ultrapassou 60%, indicando que mais da metade dos consumidores não consegue quitar suas dívidas no prazo e permanece com saldo em atraso nessa modalidade. Assim, a população brasileira está em necessidade de alfabetização financeira, seja do funcionamento de cartões ou hábitos financeiros saudáveis para pagar suas dívidas e construir seu capital. 
-- Potencial de diferenciação da empresa: O mercado de games de educação financeira é relativamente inexplorado, no Brasil tendo apenas o Financial Football da Visa. Outros como o Aprender Valor do Banco Central e Meu Bolso Em Dia possuem menor ênfase em mecânicas de progressão, narrativa ou simulação imersiva e são focados no aprendizado pedagógico. Dessa maneira há um espaço claro para a diferenciação por uma plataforma que une profundidade técnica com experiência realística gamificada, algo que o Financial Football não tem. 
-- Redução da geração “nem-nem”: Dados do IBGE indicam que a proporção de jovens de 15 a 29 anos que não estudam nem trabalham (geração “nem-nem”) atingiu os menores níveis da última década nos dados mais recentes da PNAD Contínua: 19,7% (Outubro, 2025). Essa redução indica maior inserção educacional e produtiva dos jovens na economia, ampliando o potencial de alcance de soluções de educação financeira gamificada. 
+1.1.2.1. Forças (Strengths)
+Credibilidade Global da Marca: Reconhecimento internacional e liderança no mercado brasileiro (~60%), com marca avaliada em $22,4 bilhões (Brand Finance, 2025).
 
-**1.1.2.3. Fraquezas**
-- Dependência de parceiros por credibilidade: O aplicativo é extremamente dependente na associação com a Mastercard, e sem essa parceria o aplicativo poderia perder sua credibilidade como ferramenta educacional financeira. Sem essa parceria formal, o aplicativo poderia reduzir a confiança dos usuários e a aceitação por instituições educacionais ou financeiras, além de enfraquecer o valor de possíveis certificados como diferencial competitivo.
-- Modelo B2B (não direto ao cliente): A Mastercard opera principalmente via instituições financeiras, portanto para oferecer recompensas como cashbacks e benefícios financeiros o jogo precisaria: ser promovido por bancos emissores e integrado a seus aplicativos (exige aprovação política e regulatória) ou depender de campanhas conjuntas entre a bandeira e os bancos.
-- Falta de recompensas tangíveis: A impossibilidade atual de implementação de um banco de dados não permite associação com qualquer sistema da Mastercard, como pontos do Mastercard Surpreenda como recompensa. Além disso, benefícios tangíveis como recompensas, descontos e certificados Mastercard dependem, além da bandeira, da adesão de bancos emissores parceiros, reduzindo a autonomia estratégica do projeto. Sem isso, o aplicativo pode oferecer apenas reconhecimento in-game como títulos e cosméticos, diminuindo sua atratividade para o público. 
+Capacidade de Integração B2B: Rede consolidada com grandes emissores (Itaú, Bradesco, Nubank, etc.), facilitando a escalabilidade do projeto via instituições financeiras.
 
-**1.1.2.4. Ameaças**
-- Surgimento de novas Fintechs de educação financeira: Bancos digitais como Nubank, C6 Bank, Neon e a fintech PicPay operam diretamente no modelo B2C e possuem milhões de usuários. Muitas dessas empresas já oferecem conteúdos educativos dentro de seus próprios aplicativos e recompensas financeiras (C6 Experience do C6 e Nunos do Nubank), aumentando a concorrência por atenção e fidelização de jovens e jovens adultos.  
-- Desintermediação por sistemas account-to-account (A2A): O Pix tornou-se o meio de pagamento mais utilizado no país, superando cartões em volume de transações (BCB, Dezembro 2025). Como ele opera no modelo A2A, sem intermediação de bandeiras, o Pix reduz a dependência do cartão em transações cotidianas, o que pode diminuir a centralidade estratégica da Mastercard e, consequentemente, o interesse do público em aprofundar conhecimentos específicos sobre crédito e bandeiras tradicionais.
-- Risco de percepção comercial excessiva: Pesquisas publicadas pela Harvard Business Review demonstram que consumidores, especialmente jovens (nosso público alvo), tendem a rejeitar iniciativas percebidas como marketing velado. Se o jogo for interpretado como incentivo ao uso de cartões em vez de ferramenta educacional imparcial, pode haver perda de menor adesão do público-alvo e credibilidade
-- Possível baixo engajamento devido a perguntas conceituais: A solução desenvolvida pela equipe vai exigir do jogador responder perguntas conceituais aplicadas em cenários reais, o que pode ser considerado menos atrativo do que uma solução imersão completa ou completamente gamificada. 
+Expertise Tecnológica: Capacidade de integrar simulações de operações reais (empréstimos, faturas, limites) à mecânica do jogo, aumentando o realismo educativo.
+
+Consistência de Branding: Identidade visual sólida que gera confiança e retenção, essencial para produtos que lidam com simulação financeira.
+
+1.1.2.2. Fraquezas (Weaknesses)
+Dependência de Intermediários (Modelo B2B): A necessidade de adesão dos bancos emissores para oferecer recompensas reais (cashback/pontos) limita a autonomia direta sobre o usuário final.
+
+Distanciamento do Consumidor Final (B2C): Como a Mastercard não emite cartões diretamente, a promoção do jogo depende de parcerias políticas e regulatórias com terceiros.
+
+Complexidade na Conversão de Benefícios: Dificuldade em integrar sistemas de fidelidade (como o Mastercard Surpreenda) de forma nativa e automática em plataformas de terceiros.
+
+1.1.2.3. Oportunidades (Opportunities)
+Lacuna de Educação Financeira: 40% dos brasileiros possuem baixo conhecimento financeiro (FEBRABAN), criando uma demanda massiva por ferramentas de alfabetização.
+
+Tendência de Gamificação: Crescimento do mercado de Game-Based Learning, com 72% dos jovens apresentando maior engajamento em formatos interativos (Market.us, 2026).
+
+Combate à Inadimplência: O alto índice de atrasos no crédito rotativo (>60%) justifica o investimento em soluções que promovam hábitos saudáveis de uso de cartão.
+
+Diferenciação Competitiva: Espaço para uma plataforma que una profundidade técnica e simulação imersiva, superando modelos puramente pedagógicos ou simplistas.
+
+1.1.2.4. Ameaças (Threats)
+Desintermediação pelo Pix (A2A): A dominância dos pagamentos instantâneos pode reduzir o interesse do público em aprender as mecânicas específicas de cartões e bandeiras.
+
+Concorrência de Fintechs Nativas: Programas educativos de players B2C (como C6 Experience e Nunos) que já possuem milhões de usuários ativos em suas interfaces.
+
+Risco de Rejeição a "Marketing Velado": Percepção do público jovem de que a iniciativa é um incentivo ao consumo/endividamento em vez de uma ferramenta educacional imparcial.
+
+Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em cenários que exigem esforço conceitual e técnico aplicado, frente a jogos puramente casuais.
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
