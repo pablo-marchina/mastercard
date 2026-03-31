@@ -339,9 +339,11 @@ O jogo todo demora entre 2 e 3 horas, com cada fase durando entre 30m e 45m
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-O Masterclass utiliza uma abordagem UI-driven (orientada por interface), na qual a experiência é centrada na interação com menus, botões e elementos visuais, sem a necessidade de movimentação 3D ou controle direto de avatares.
+O Masterclass é um jogo de trivia narrativa que conduz o jogador por uma jornada financeira simulada ao longo das diferentes fases da vida. A experiência é estruturada 3 trilhas: Iniciante, Intermediário e Avançado, com dificuldade crescente, todos dividos em "Ilhas da Vida". Cada ilha representa um período etário, da pré-adolescência à aposentadoria, e introduz progressivamente os produtos e conceitos do ecossistema Mastercard: cartão pré-pago, junto com conceitos iniciais e hábitos financeiros saudáveis, débito e crédito.
 
-Embora não apresente uma narrativa linear clássica (com início, meio e fim cinematográficos), o jogo utiliza o conceito de cenários contextuais. A progressão do jogador ocorre através das "Ilhas da Vida": representações visuais de fases que agrupam cards de perguntas baseadas em situações reais do cotidiano financeiro. Essa estrutura garante que, embora a jogabilidade seja focada em interface, exista uma sensação de jornada e evolução conforme o jogador navega pelos desafios de complexidade crescente.
+A narrativa é construída por cenários contextuais apresentados em cards de perguntas escritos em primeira pessoa. Ao responder cada questão, o jogador ocupa o papel de protagonista de sua própria jornada financeira, tomando decisões que afetam um saldo simbólico e desbloqueiam fases subsequentes. Assim, a progressão é condicionada ao desempenho: avançar de trilha requer uma taxa de acerto mínima, sendo direta ou indireta (errar ou pedir dica e depois acertar, ao custo de pontuação reduzida).
+
+O arco completo simula o amadurecimento financeiro de um cidadão brasileiro médio, desde os primeiros contatos com diheiro na adolescência até o planejamento da aposentadoria, passando por desafios padrãos como o primeiro emprego, compras semanais ou até endividamento. 
 
 ## 3.2. Personagens (sprints 2 e 3)
 
