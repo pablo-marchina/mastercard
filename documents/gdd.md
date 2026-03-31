@@ -44,11 +44,19 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-A Mastercard é uma empresa que atua no setor de serviços financeiros e meios de pagamento. Inserida na indústria financeira global, a organização opera principalmente como bandeira de cartões, estabelecendo parcerias B2B com outras instituições financeiras que utilizam sua tecnologia para processar pagamentos.
+A indústria global de meios de pagamento passa por uma fase de disrupção tecnológica, deixando de ser um sistema centrado em cartões físicos para se tornar um ecossistema de pagamentos digitais e fluxos de dados. Este setor é caracterizado por uma rede complexa de interdependência entre bancos emissores, credenciadores (adquirentes), estabelecimentos comerciais e consumidores finais.
 
-Além disso, a Mastercard desenvolve soluções digitais voltadas para consumidores finais e empresas, oferecendo serviços relacionados a crédito, débito, pré-pago, pagamentos digitais e inclusão financeira. Sua atuação vai além da simples intermediação de transações, envolvendo também análise de dados, cibersegurança e desenvolvimento de tecnologias para o ecossistema financeiro.
+O mercado é altamente concentrado e competitivo, dominado por gigantes globais como Visa e Mastercard, que operam como infraestruturas críticas (bandeiras). No cenário brasileiro, a Elo mantém relevância local, enquanto a ascensão de fintechs (como Nubank, Inter e Stone) e o avanço das Big Techs (Apple Pay, Google Pay e WhatsApp Pay) redefinem a experiência do usuário, desafiando o modelo tradicional de intermediação e exigindo constante inovação em segurança e velocidade.
 
-A abrangência de suas atividades é internacional, com presença global em diversos países, conectando consumidores, instituições financeiras, e empresas por meio de uma ampla rede de pagamentos digitais.
+A dinâmica do setor está sendo moldada por três grandes tendências que alteram o comportamento de consumo e a receita das empresas:
+
+Sistemas de Pagamento Instantâneo: A consolidação do Pix no Brasil e do Open Finance permite transações diretas entre contas (A2A), reduzindo custos e pressionando as margens das taxas de intercâmbio tradicionais.
+
+Digitalização e Segurança: A migração massiva para o e-commerce impulsionou tecnologias de tokenização e biometria para combate a fraudes, tornando a cibersegurança um produto tão importante quanto o processamento financeiro em si.
+
+Inclusão e Multicanalidade: O setor evolui para soluções que integram crédito, débito e pré-pago em ambientes omnichannel (físico e digital integrados).
+
+Inserida neste contexto, a Mastercard opera como uma organização de tecnologia voltada ao setor financeiro. Sua atuação principal é o modelo B2B, estabelecendo a rede que permite que outras instituições utilizem sua tecnologia para processar pagamentos globalmente. A empresa transcende a simples intermediação ao oferecer soluções de análise de dados e cibersegurança, posicionando-se não apenas como uma "bandeira", mas como uma provedora de infraestrutura para a economia digital global.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
@@ -303,23 +311,23 @@ Nesta seção 2, serão apresentados alguns detalhes do jogo, como o objetivo pa
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-O objetivo do Masterclass é promover o desenvolvimento da educação financeira dos jogadores por meio de um jogo com situações imersivas que simulam decisões recorrentes que ocorrem ao longo da vida. O objetivo do jogo é que ao final da experiência, o jogador tenha um de como funcionam as diferentes formas de pagamentos, cartões de crédito, débito e pré-pago, e compreender a dimensão das consequências de suas decisões financeiras. O jogo procura incentivar o pensamento crítico e a tomada de decisão consciente, ajudando o usuário em sua vida financeira, ensinando conceitos importantes da educação financeira.
+O objetivo do Masterclass é promover o desenvolvimento da educação financeira por meio de situações imersivas que simulam decisões recorrentes ao longo da 'Trilha da Vida'. A meta principal é que, ao final da experiência, o jogador tenha uma compreensão clara de como funcionam as diferentes formas de pagamento (cartões de crédito, débito e pré-pago) e entenda a dimensão das consequências de suas decisões.
 
-Assim, o sucesso do jogo é quando o jogador termina a experiência com maior conhecimento sobre o funcionamento dos meios de pagamento e maior capacidade de tomar decisões financeiras conscientes, mostrando que aprendizado adquirido durante o jogo pode ser usado para situações reais.
+Dentro da mecânica do jogo, esse aprendizado é testado pelo objetivo de avançar pelas fases cronológicas mantendo um saldo positivo para desbloquear as melhores categorias de cartões Mastercard. Assim, o sucesso do jogo se dá quando o usuário termina a jornada não apenas conquistando o nível máximo no jogo, mas adquirindo o pensamento crítico necessário para tomar decisões financeiras conscientes em situações reais.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-Nosso jogo se enquadra no gênero de trívia narrativo, visto que se trata de um jogo de perguntas e respostas, com uma progressão entre as fases e questões que narram uma história de vida, com o jogador se colocando no lugar da vida dessa pessoa.
+O Masterclass enquadra-se no gênero de Trívia Narrativa, combinando a mecânica clássica de perguntas e respostas com uma estrutura de progressão baseada na 'Jornada da Vida'. O diferencial desta abordagem é o protagonismo direto: o jogador não apenas responde perguntas, mas assume o papel principal em uma narrativa cronológica dividida em ilhas, onde cada dilema financeiro simula situações reais que impactam seu saldo simbólico e determinam sua evolução no sistema de cartões Mastercard.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-Nosso jogo foi desenvolvido para a plataforma WebMobile, pois, dessa maneira, conseguimos desenvolver o jogo para ser utilizado no celular, tornando-o mais acessível ao público, e, mais especificamente, no navegador, por questões técnicas.
+O jogo foi desenvolvido para a plataforma WebMobile, com execução direta no navegador. A escolha pelo formato mobile visa maximizar a acessibilidade, adequando-se ao facto de que 78% do público-alvo utiliza o smartphone como dispositivo principal de acesso. A opção técnica pelo ambiente Web foi adotada para contornar restrições de instalação de software, permitindo acesso imediato multiplataforma (Android e iOS) sem a necessidade de descarregar aplicações.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-1 jogador
+Single-player (Um jogador), focado na jornada de progressão e aprendizagem individual.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
@@ -333,7 +341,7 @@ Em conjunto, essas referências contribuem para três pilares do Masterclass: (1
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-O jogo todo demora entre 2 e 3 horas, com cada fase durando entre 30m e 45m
+*Sessão que será atualizada após a instrução de playtest com a Bruna*
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
@@ -349,11 +357,11 @@ O arco completo simula o amadurecimento financeiro de um cidadão brasileiro mé
 
 ### 3.2.1. Controláveis
 
-Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira.
+Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira. Isso potencializa o impacto formativo da experiência, conforme indicado por estudos de aprendizagem ativa (Lusardi & Mitchell, 2014): a internalização de conceitos financeiros é maior quando o aprendiz se coloca como agente da decisão.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
+O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. 
 
 <img src="../assets/wink.png">
 
