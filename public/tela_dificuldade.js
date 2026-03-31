@@ -96,7 +96,11 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Feedback de clique para o cartão avançado: navega se desbloqueado, senão balança
         cartaoAvancado.on('pointerdown', () => {
+            //Impedir bug de múltiplos cliques destivando a interatividade
+            cartaoAvancado.disableInteractive();
+
             if (avancadoDesbloqueado) {
+                //Salva na memória do jogo a dificuldade em que ele está
                 this.registry.set('modoDificuldade', 'avancado');
 
                 this.tweens.add({
@@ -115,19 +119,29 @@ class TelaDificuldade extends Phaser.Scene {
                 return;
             }
 
-            this.tweens.add({
-                targets: cartaoAvancado,
-                x: '+=10', // Desliza para a direita
-                yoyo: true, // E volta, criando efeito vai-e-vem
-                repeat: 4, // Repete isso 4 vezes
-                duration: 50
-            });
+            else{
+                this.tweens.add({
+                    targets: cartaoAvancado,
+                    x: '+=10', // Desliza para a direita
+                    yoyo: true, // E volta, criando efeito vai-e-vem
+                    repeat: 4, // Repete isso 4 vezes
+                    duration: 50,
+                    onComplete: () => {
+                        //Reativar o clique depois de completar a animação
+                        cartaoAvancado.setInteractive({ useHandCursor: true });
+                    }
+                });
+            }
         });
 
         // Mesma animação para o cartão intermediário
         cartaoIntermediario.on('pointerdown', () => {
+            //Impedir bug de múltiplos cliques destivando a interatividade
+            cartaoIntermediario.disableInteractive();
+
             if (intermediarioDesbloqueado) {
-                this.registry.set('modoDificuldade', 'intermediario');
+                //Salva na memória do jogo a dificuldade em que ele está
+                this.registry.set('modoDificuldade', 'intermediario'); 
 
                 this.tweens.add({
                     targets: cartaoIntermediario,
@@ -145,13 +159,20 @@ class TelaDificuldade extends Phaser.Scene {
                 return;
             }
 
-            this.tweens.add({
-                targets: cartaoIntermediario,
-                x: '+=10',
-                yoyo: true,
-                repeat: 4,
-                duration: 50
-            });
+            else{
+                this.tweens.add({
+                    targets: cartaoIntermediario,
+                    x: '+=10',
+                    yoyo: true,
+                    repeat: 4,
+                    duration: 50,
+                    onComplete: () => {
+                        //Reativar o clique depois de completar a animação
+                        cartaoIntermediario.setInteractive({ useHandCursor: true });
+                    }
+                });
+            }
+
         });
 
         // Ícones de navegação (topo e rodapé)
@@ -190,8 +211,12 @@ class TelaDificuldade extends Phaser.Scene {
 
         // Ao clicar no card iniciante
         cartaoIniciante.on('pointerdown', () => {
-        // Salva o modo escolhido no registry para ser usado pela cena de perguntas
-        this.registry.set('modoDificuldade', 'iniciante');
+            //Impedir o bug de múltiplos cliques destivando a interatividade
+            cartaoIniciante.disableInteractive();
+            
+            // Salva o modo escolhido no registry para ser usado pela cena de perguntas
+            this.registry.set('modoDificuldade', 'iniciante');
+            
             // Animação de "pulso" > encolhe o card e volta ao tamanho original (yoyo)
             this.tweens.add({
                 targets: cartaoIniciante,
