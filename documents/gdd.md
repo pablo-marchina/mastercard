@@ -303,23 +303,23 @@ Nesta seção 2, serão apresentados alguns detalhes do jogo, como o objetivo pa
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-O objetivo do Masterclass é promover o desenvolvimento da educação financeira dos jogadores por meio de um jogo com situações imersivas que simulam decisões recorrentes que ocorrem ao longo da vida. O objetivo do jogo é que ao final da experiência, o jogador tenha um de como funcionam as diferentes formas de pagamentos, cartões de crédito, débito e pré-pago, e compreender a dimensão das consequências de suas decisões financeiras. O jogo procura incentivar o pensamento crítico e a tomada de decisão consciente, ajudando o usuário em sua vida financeira, ensinando conceitos importantes da educação financeira.
+O objetivo do Masterclass é promover o desenvolvimento da educação financeira por meio de situações imersivas que simulam decisões recorrentes ao longo da 'Trilha da Vida'. A meta principal é que, ao final da experiência, o jogador tenha uma compreensão clara de como funcionam as diferentes formas de pagamento (cartões de crédito, débito e pré-pago) e entenda a dimensão das consequências de suas decisões.
 
-Assim, o sucesso do jogo é quando o jogador termina a experiência com maior conhecimento sobre o funcionamento dos meios de pagamento e maior capacidade de tomar decisões financeiras conscientes, mostrando que aprendizado adquirido durante o jogo pode ser usado para situações reais.
+Dentro da mecânica do jogo, esse aprendizado é testado pelo objetivo de avançar pelas fases cronológicas mantendo um saldo positivo para desbloquear as melhores categorias de cartões Mastercard. Assim, o sucesso do jogo se dá quando o usuário termina a jornada não apenas conquistando o nível máximo no jogo, mas adquirindo o pensamento crítico necessário para tomar decisões financeiras conscientes em situações reais.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-Nosso jogo se enquadra no gênero de trívia narrativo, visto que se trata de um jogo de perguntas e respostas, com uma progressão entre as fases e questões que narram uma história de vida, com o jogador se colocando no lugar da vida dessa pessoa.
+O Masterclass enquadra-se no gênero de Trívia Narrativa, combinando a mecânica clássica de perguntas e respostas com uma estrutura de progressão baseada na 'Jornada da Vida'. O diferencial desta abordagem é o protagonismo direto: o jogador não apenas responde perguntas, mas assume o papel principal em uma narrativa cronológica dividida em ilhas, onde cada dilema financeiro simula situações reais que impactam seu saldo simbólico e determinam sua evolução no sistema de cartões Mastercard.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-Nosso jogo foi desenvolvido para a plataforma WebMobile, pois, dessa maneira, conseguimos desenvolver o jogo para ser utilizado no celular, tornando-o mais acessível ao público, e, mais especificamente, no navegador, por questões técnicas.
+O jogo foi desenvolvido para a plataforma WebMobile, com execução direta no navegador. A escolha pelo formato mobile visa maximizar a acessibilidade, adequando-se ao facto de que 78% do público-alvo utiliza o smartphone como dispositivo principal de acesso. A opção técnica pelo ambiente Web foi adotada para contornar restrições de instalação de software, permitindo acesso imediato multiplataforma (Android e iOS) sem a necessidade de descarregar aplicações.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-1 jogador
+Single-player (Um jogador), focado na jornada de progressão e aprendizagem individual.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
@@ -333,7 +333,7 @@ Em conjunto, essas referências contribuem para três pilares do Masterclass: (1
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-O jogo todo demora entre 2 e 3 horas, com cada fase durando entre 30m e 45m
+*Sessão que será atualizada após a instrução de playtest com a Bruna*
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
