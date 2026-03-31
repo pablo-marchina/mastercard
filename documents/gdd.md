@@ -44,11 +44,19 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-A Mastercard é uma empresa que atua no setor de serviços financeiros e meios de pagamento. Inserida na indústria financeira global, a organização opera principalmente como bandeira de cartões, estabelecendo parcerias B2B com outras instituições financeiras que utilizam sua tecnologia para processar pagamentos.
+A indústria global de meios de pagamento passa por uma fase de disrupção tecnológica, deixando de ser um sistema centrado em cartões físicos para se tornar um ecossistema de pagamentos digitais e fluxos de dados. Este setor é caracterizado por uma rede complexa de interdependência entre bancos emissores, credenciadores (adquirentes), estabelecimentos comerciais e consumidores finais.
 
-Além disso, a Mastercard desenvolve soluções digitais voltadas para consumidores finais e empresas, oferecendo serviços relacionados a crédito, débito, pré-pago, pagamentos digitais e inclusão financeira. Sua atuação vai além da simples intermediação de transações, envolvendo também análise de dados, cibersegurança e desenvolvimento de tecnologias para o ecossistema financeiro.
+O mercado é altamente concentrado e competitivo, dominado por gigantes globais como Visa e Mastercard, que operam como infraestruturas críticas (bandeiras). No cenário brasileiro, a Elo mantém relevância local, enquanto a ascensão de fintechs (como Nubank, Inter e Stone) e o avanço das Big Techs (Apple Pay, Google Pay e WhatsApp Pay) redefinem a experiência do usuário, desafiando o modelo tradicional de intermediação e exigindo constante inovação em segurança e velocidade.
 
-A abrangência de suas atividades é internacional, com presença global em diversos países, conectando consumidores, instituições financeiras, e empresas por meio de uma ampla rede de pagamentos digitais.
+A dinâmica do setor está sendo moldada por três grandes tendências que alteram o comportamento de consumo e a receita das empresas:
+
+Sistemas de Pagamento Instantâneo: A consolidação do Pix no Brasil e do Open Finance permite transações diretas entre contas (A2A), reduzindo custos e pressionando as margens das taxas de intercâmbio tradicionais.
+
+Digitalização e Segurança: A migração massiva para o e-commerce impulsionou tecnologias de tokenização e biometria para combate a fraudes, tornando a cibersegurança um produto tão importante quanto o processamento financeiro em si.
+
+Inclusão e Multicanalidade: O setor evolui para soluções que integram crédito, débito e pré-pago em ambientes omnichannel (físico e digital integrados).
+
+Inserida neste contexto, a Mastercard opera como uma organização de tecnologia voltada ao setor financeiro. Sua atuação principal é o modelo B2B, estabelecendo a rede que permite que outras instituições utilizem sua tecnologia para processar pagamentos globalmente. A empresa transcende a simples intermediação ao oferecer soluções de análise de dados e cibersegurança, posicionando-se não apenas como uma "bandeira", mas como uma provedora de infraestrutura para a economia digital global.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
