@@ -65,34 +65,34 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
-        //this.load.image('musica_on', 'assets/icones_gerais/musica.png');
-        //this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
-        //this.load.audio('musica', 'assets/sons/soundtrack.mp3');
+        this.load.image('musica_on', 'assets/icones_gerais/musica.png');
+        this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
+        this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-        //configuração de som que será adicionada na proxima sprint
-        //this.game.events.on('alterarMusica', (estadoLigado) => {
-            //if (estadoLigado) {
-                //this.musicaBGM.resume(); // ou .play()
-            //} else {
-                //this.musicaBGM.pause();
-            //}
-        //});
+
+        this.game.events.on('alterarMusica', (estadoLigado) => {
+            if (estadoLigado) {
+                this.musicaBGM.resume(); // ou .play()
+            } else {
+                this.musicaBGM.pause();
+            }
+        });
 
         // Imagem de background
         this.add.image(182.5, 300, 'branco').setScale(1);
 
-        //let musicaOn = true;
+        let musicaOn = true;
 
-        /*const btnMusica = this.add.image(300, 70, 'musica_on')
+        const btnMusica = this.add.image(300, 70, 'musica_on')
             .setScale(0.7)
             .setInteractive({ useHandCursor: true });
 
         this.musicaBGM = this.sound.add('musica', { 
             loop: true,
-            volume: 0.2 // Você já pode definir o volume direto aqui na criação!
+            volume: 0.2  
         });
 
         this.musicaBGM.play();
@@ -112,13 +112,12 @@ class TelaInicial extends Phaser.Scene {
                 
                 musicaOn = true;
             }
-        });*/
+        });
 
-        // Recupera as dimensões atuais do canvas configuradas no jogo para posicionamento dinâmico
+        
         const { width, height } = this.scale;
 
-        //configs para a função matemática
-            //elementos a serem animados pela função matemática
+       
             this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
             this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); //elemento 2
 
