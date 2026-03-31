@@ -60,46 +60,47 @@ Inserida neste contexto, a Mastercard opera como uma organização de tecnologia
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-**1.1.1.1.1. Análise da Ameaça de Novos Entrantes: Baixa**
+1.1.1.1.1. Ameaça de Novos Entrantes: Baixa
 
-A ameaça de novos entrantes no setor de bandeiras é relativamente baixa, principalmente devido às elevadas barreiras de entrada estruturais, econômicas e regulatórias. A Mastercard opera em escala global (220 países) e possui uma rede consolidada de bancos emissores, adquirentes, estabelecimentos comerciais e parceiros tecnológicos. 
+A ameaça é limitada por barreiras de entrada estruturais e econômicas massivas. A escala global da Mastercard (220 países) cria um efeito de rede onde o valor da bandeira aumenta proporcionalmente ao número de usuários e estabelecimentos, desestimulando novos players.
 
-A entrada nesse mercado exige investimentos massivos em infraestrutura tecnológica, segurança cibernética, sistemas antifraude, compliance regulatório internacional (incluindo normas como PCI-DSS e exigências de bancos centrais) e construção de marca. O efeito de rede também é um dos principais obstáculos: quanto mais instituições utilizam uma bandeira, mais valiosa ela se torna.
+Barreiras de Capital e Regulatórias: Exige investimentos vultosos em infraestrutura tecnológica, cibersegurança (PCI-DSS) e compliance com múltiplos Bancos Centrais.
 
-Em 2025, o valor da marca da Mastercard ultrapassou $22.495 bilhões segundo a Brand Finance (Janeiro, 2026). Esse tipo de reconhecimento é construído por décadas, portanto em um mercado já consolidado com gigantes como o Mastercard, Visa e Elo, novos entrantes se tornam menos prováveis de suceder. 
+Valor de Marca: Em 2025, a marca foi avaliada em $22,4 bilhões (Brand Finance). A confiança acumulada por décadas em um mercado consolidado por gigantes (Visa, Mastercard, Elo) torna a entrada de novos concorrentes de rede improvável e de alto risco.
 
+1.1.1.1.2. Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta
 
-**1.1.1.1.2. Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
+A força dos substitutos é o principal vetor de pressão competitiva, impulsionada pela desintermediação tecnológica.
 
-A ameaça de substitutos é moderada a alta, impulsionada principalmente pela evolução tecnológica no setor financeiro. Sistemas de pagamentos instantâneos (RTP), como o Pix no Brasil e o UPI na Índia, permitem transferências diretas e, muitas vezes, com custo reduzido, contornando completamente as redes tradicionais de cartões. 
+Pagamentos Instantâneos (RTP): Sistemas como Pix (Brasil) e UPI (Índia) permitem transferências A2A diretas, contornando as taxas de intercâmbio das bandeiras.
 
-Além disso, o rápido avanço do Open Banking viabiliza pagamentos account-to-account (A2A), permitindo transferências entre contas sem intermediação de bandeiras. Stablecoins e integrações com criptomoedas também representam uma ameaça crescente, especialmente em pagamentos internacionais, ao oferecer liquidação rápida e custos potencialmente menores. 
+Open Finance e Criptoativos: O avanço do Open Banking facilita pagamentos diretos em conta, enquanto stablecoins oferecem liquidação internacional rápida.
 
-Embora esses substitutos ampliem a concorrência e pressionem o volume transacionado em cartões, a Mastercard e outras bandeiras ainda mantêm forte relevância devido à sua ampla aceitação global, segurança e padronização mundial. 
+Fator de Retenção: A ameaça é mitigada pela aceitação global universal e pela padronização de segurança que os substitutos locais ainda não replicam totalmente em escala mundial.
 
-**1.1.1.1.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
+1.1.1.1.3. Poder de Barganha dos Fornecedores: Baixo
 
-O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Portanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
+A Mastercard detém alta dominância sobre sua cadeia de suprimentos devido à sua escala e estratégia de verticalização.
 
-Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
+Desenvolvimento Interno: Segundo Michael Fraccaro (CHRO), 60% dos projetos são realizados internamente (2025), reduzindo a dependência de fornecedores de tecnologia externos.
 
-**1.1.1.1.4. Análise do Poder de Barganha dos Clientes: Moderado**
+Diversificação: O porte global da empresa permite a fragmentação de contratos de infraestrutura digital e cibersegurança, impedindo que um único fornecedor exerça pressão sobre as margens da companhia.
 
-Os principais clientes da Mastercard Incorporated não são os consumidores finais, mas sim bancos emissores, instituições financeiras e grandes adquirentes. Essas organizações movimentam altos volumes financeiros e, portanto, possuem poder de negociação sobre taxas, contratos e condições comerciais. 
+1.1.1.1.4. Poder de Barganha dos Clientes: Moderado
 
-O poder de barganha está sujeito ao tipo de cliente Mastercard. Bancos emissores, por terem relativa facilidade de trocar de bandeiras, apresentam alto poder de negociação e exigem da bandeira incentivos comerciais e suporte tecnológico para manter a parceria. Por outro lado, as empresas credenciadoras e adquirentes (empresas de maquininha) não podem simplesmente deixar de oferecer determinadas bandeiras sem comprometer a aceitação dos estabelecimentos comerciais e perder clientes devido a falta de compatibilidade e cobertura de mercado, o que diminui o seu poder de barganha.
+O poder de barganha é assimétrico e depende do volume transacionado e do perfil do cliente.
 
-Esse poder tende a se ampliar diante de propostas legislativas como o Credit Card Competition Act, que prevê que bancos com mais de US$100 bilhões em ativos ofereçam aos comerciantes alternativas de redes além das tradicionais (The Credit Card Competition Act 2023, Durbin). Caso implementada, tal medida pode reduzir parcialmente o poder estrutural exercido pela Mastercard e pela Visa, ao aumentar as opções disponíveis no mercado. 
+Bancos Emissores: Possuem alto poder, pois podem migrar portfólios para concorrentes (Visa/Elo), exigindo incentivos e suporte tecnológico.
 
-Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As taxas pagas às redes de pagamento atingiram aproximadamente US$187,2 bilhões no último ano (Statista, Dezembro 2025), configurando-se como o segundo maior custo operacional do varejo. Considerando que as taxas de intercâmbio normalmente variam entre 2% e 3% do valor da transação (Banco Central do Brasil, Janeiro 2026), mesmo reduções aparentemente pequenas produzem impactos financeiros relevantes quando aplicadas a grandes volumes de vendas.
+Adquirentes e Comerciantes: Possuem poder moderado a baixo, dada a necessidade crítica de aceitar a bandeira para não perder vendas. No entanto, pressões legislativas como o Credit Card Competition Act e o custo operacional das taxas (US$187,2 bi em 2025, via Statista) têm fortalecido a busca por alternativas e negociações de taxas de intercâmbio.
 
-A substituição completa da bandeira para os clientes da Mastercard implicaria elevados custos operacionais, riscos tecnológicos e possíveis perdas de aceitação no mercado global. Dessa forma, embora o poder de barganha dos clientes esteja em ascensão, ele permanece moderado, dada a escala e a relevância estratégica da rede Mastercard.
+1.1.1.1.5. Rivalidade entre Concorrentes: Alta
 
-**1.1.1.1.5. Análise da Rivalidade entre os Concorrentes Existentes: Alta**
+A rivalidade é intensa e centrada em inovação e diferenciação tecnológica.
 
-A rivalidade no setor é alta e intensa. No Brasil, a Mastercard domina aproximadamente 60% do mercado de bandeiras, com a Visa em segundo lugar e o Elo em terceiro (NORBR). A disputa ocorre principalmente em inovação tecnológica, segurança de dados, expansão internacional, parcerias estratégicas e taxas cobradas. 
+Disputa de Market Share: No Brasil, a Mastercard lidera com ~60% (NORBR), mas enfrenta concorrência agressiva da Visa em inovação e da Elo em nichos locais.
 
-Como o setor financeiro está em constante transformação digital, as empresas precisam investir continuamente em novas soluções, como pagamentos por aproximação, tokenização e inteligência artificial. A alta rivalidade exige diferenciação estratégica constante e forte investimento em tecnologia para manter participação de mercado.
+Corrida Tecnológica: A competição exige investimentos constantes em tokenização, IA e pagamentos por aproximação. Como os serviços são tecnicamente similares, a disputa se dá pela eficiência da rede, parcerias estratégicas com bancos e redução de atrito na jornada do consumidor.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
