@@ -5,54 +5,51 @@ class TelaInicial extends Phaser.Scene {
         super({ key: 'telaInicial' });
     };
 
-    //Função da movimentação
+    // Função da movimentação
     movimentoLogo(elemento, t){
-        //Criar atalhos para facilitar a escrita das formulas
-        //if por conta das diferentes posições iniciais
+        // Criar atalhos para facilitar a escrita das formulas
+        // if por conta das diferentes posições iniciais
         if (elemento === this.logoAnim1){
             const { x: xi, y: yi } = this.posInicial1;
             const { x: xf, y: yf } = this.posFinal;
             const tempoTotal = this.duracao;
             
+            // Movimento uniforme(MU)[Eixo X]
+            const vx = (xf - xi) / tempoTotal; // Velocidade horizontal (v = DeltaS/DeltaT)
+            const posX = xi + vx * t; // Função do movimento horizontal
 
-            //Movimento uniforme(MU)[Eixo X]
-            const vx = (xf - xi) / tempoTotal; //Velocidade horizontal (v = DeltaS/DeltaT)
-            const posX = xi + vx * t; //Função do movimento horizontal
+            // Movimento Uniformemente Variado(MUV)[Eixo Y]
+            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); // aceleração retirada da formula S - So = at^2/2
+            const vy = ay * t; // Função para a velocidade vertical (V = Vo + at)(Vo = 0)
+            const posY = yi + (ay * (t ** 2)) / 2; // Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
 
-            //Movimento Uniformemente Variado(MUV)[Eixo Y]
-            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); //aceleração retirada da formula S - So = at^2/2
-            const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
-            const posY = yi + (ay * (t ** 2)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
-
-            //Aplicar no elemento
+            // Aplicar no elemento
             elemento.x = posX;
             elemento.y = posY; 
 
-            //console logs 
+            // console logs 
             console.log("Logo animada inferior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
             console.log("Logo animada inferior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
         }
-
         else if (elemento === this.logoAnim2){
             const { x: xi, y: yi } = this.posInicial2;
             const { x: xf, y: yf } = this.posFinal;
             const tempoTotal = this.duracao;
             
+            // Movimento uniforme(MU)[Eixo X]
+            const vx = (xf - xi) / tempoTotal; // Velocidade horizontal (v = DeltaS/DeltaT)
+            const posX = xi + vx * t; // Função do movimento horizontal
 
-            //Movimento uniforme(MU)[Eixo X]
-            const vx = (xf - xi) / tempoTotal; //Velocidade horizontal (v = DeltaS/DeltaT)
-            const posX = xi + vx * t; //Função do movimento horizontal
+            // Movimento Uniformemente Variado(MUV)[Eixo Y]
+            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); // aceleração retirada da formula S - So = at^2/2
+            const vy = ay * t; // Função para a velocidade vertical (V = Vo + at)(Vo = 0)
+            const posY = yi + (ay * (t * t)) / 2; // Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
 
-            //Movimento Uniformemente Variado(MUV)[Eixo Y]
-            const ay = (2 * (yf - yi)) / (tempoTotal ** 2); //aceleração retirada da formula S - So = at^2/2
-            const vy = ay * t; //Função para a velocidade vertical (V = Vo + at)(Vo = 0)
-            const posY = yi + (ay * (t * t)) / 2; //Função para a posição vertical (S = So + Vot + (at^2)/2) (Vo = 0)
-
-            //Aplicar no elemento
+            // Aplicar no elemento
             elemento.x = posX;
             elemento.y = posY; 
 
-            //console logs
+            // console logs
             console.log("Logo animada superior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
             console.log("Logo animada superior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
         };
@@ -67,11 +64,20 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
         this.load.image('musica_on', 'assets/icones_gerais/musica.png');
         this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
+        
+        // ASSETS CORRIGIDOS: Adicionado o carregamento dos botões de som que faltavam
+        this.load.image('som', 'assets/icones_gerais/som.png');
+        this.load.image('som_desligado', 'assets/icones_gerais/som-off.png');
+        
         this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
+        // CORREÇÃO: Limpa o evento global quando a cena for fechada para evitar memory leak
+        this.events.on('shutdown', () => {
+            this.game.events.off('alterarMusica');
+        });
 
         this.game.events.on('alterarMusica', (estadoLigado) => {
             if (estadoLigado) {
@@ -95,44 +101,39 @@ class TelaInicial extends Phaser.Scene {
             volume: 0.2  
         });
 
-        this.musicaBGM.play();
+        // CORREÇÃO: Aguarda o primeiro clique na tela para tocar a música (contorna bloqueio dos navegadores)
+        this.input.once('pointerdown', () => {
+            if (musicaOn && !this.musicaBGM.isPlaying) {
+                this.musicaBGM.play();
+            }
+        });
 
-      
         btnMusica.on('pointerdown', () => {
             if (musicaOn) {
-                
                 this.musicaBGM.pause(); 
                 btnMusica.setTexture('musica_off').setScale(0.7); 
-                
                 musicaOn = false; 
             } else {
-               
                 this.musicaBGM.resume(); 
                 btnMusica.setTexture('musica_on').setScale(0.7); 
-                
                 musicaOn = true;
             }
         });
 
-        
         const { width, height } = this.scale;
 
-       
-            this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
-            this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); //elemento 2
+        this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
+        this.logoAnim2 = this.add.image(415, height/2 - 250, 'logo'); // elemento 2
 
-
-            //parâmetros para a animação
-            this.posInicial1 = { x: -110, y: height/2 + 150}; //posição inicial do elemento 1
-            this.posInicial2 = { x: 475, y: height/2 - 250}; //posição inicial do elemento 2
-            this.posFinal = { x: width/2 -5, y: height/2 - 46}; //posição final de ambos os elementos
-            this.duracao = 2; //tempo em segundos
-        
-            //variáveis de contreole da animação
-            this.tempo = 0; //inicia em zero
-            this.movimento = true //definido como true para começar assim que o jogo abrir
-
-
+        // parâmetros para a animação
+        this.posInicial1 = { x: -110, y: height/2 + 150}; // posição inicial do elemento 1
+        this.posInicial2 = { x: 475, y: height/2 - 250}; // posição inicial do elemento 2
+        this.posFinal = { x: width/2 -5, y: height/2 - 46}; // posição final de ambos os elementos
+        this.duracao = 2; // tempo em segundos
+    
+        // variáveis de controle da animação
+        this.tempo = 0; // inicia em zero
+        this.movimento = true // definido como true para começar assim que o jogo abrir
 
         // Elipse de baixo animada com tween de subida e descida
         this.elipseBaixo = this.add.image(310, 520, 'elipse').setScale(0.7);
@@ -162,8 +163,6 @@ class TelaInicial extends Phaser.Scene {
             repeat: -1,
             ease: 'Sine.easeInOut'
         });
-
-
 
         // A logo principal primeiro é adicionada fora da vista e depois faz tween de entrada
         // Adiciona imagem do logo deslocada pra baixo
@@ -204,7 +203,7 @@ class TelaInicial extends Phaser.Scene {
         // Cria o texto centralizado dentro do botão
         let botaoTexto = this.add.text(0, -3, 'Jogar', {
             fontFamily: 'Inclusive Sans',
-            fontSize: '22px', // Diminuí um pouco a fonte também
+            fontSize: '22px', 
             color: '#ffffff',
             resolution: 2,
         }).setOrigin(0.5);
@@ -290,24 +289,21 @@ class TelaInicial extends Phaser.Scene {
 
     update(){
         if (this.movimento) {
-            //Phaser tem uma taxa de 60FPS no update
-            //Somar o tempo de um frame em seg à variável tempo das funções matemáticas
+            // Phaser tem uma taxa de 60FPS no update
+            // Somar o tempo de um frame em seg à variável tempo das funções matemáticas
             this.tempo += 1 / 60;
 
-            //Chamar a função criada para as animações matemáticas
-            this.movimentoLogo(this.logoAnim1, this.tempo); //elemento usado: Logo 1
-            this.movimentoLogo(this.logoAnim2, this.tempo); //elemento usado: Logo 2
+            // Chamar a função criada para as animações matemáticas
+            this.movimentoLogo(this.logoAnim1, this.tempo); // elemento usado: Logo 1
+            this.movimentoLogo(this.logoAnim2, this.tempo); // elemento usado: Logo 2
 
-            //Parar o movimento ao fim da duração
+            // Parar o movimento ao fim da duração
             if (this.tempo >= this.duracao){
                 this.movimento = false;
-                this.tempo = 0; //Resetar para uma outra vez
+                this.tempo = 0; // Resetar para uma outra vez
                 this.logoAnim1.setVisible(false);
                 this.logoAnim2.setVisible(false);
             }
         }
-        
-
-      
     }
 }
