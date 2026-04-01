@@ -15,6 +15,7 @@ class TelaDificuldade extends Phaser.Scene {
         this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone de lista (menu)
         this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
         this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
+        this.load.audio('erro', 'assets/sons/erro.mp3');
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -129,7 +130,12 @@ class TelaDificuldade extends Phaser.Scene {
                     onComplete: () => {
                         //Reativar o clique depois de completar a animação
                         cartaoAvancado.setInteractive({ useHandCursor: true });
-                    }
+                        let permissaoSom = this.registry.get('sfx_ligado');
+                        if (permissaoSom !== false) {
+                            // Toca o som como SFX, configurando um volume agradável (0.0 a 1.0)
+                            this.sound.play('erro');
+                            }
+                        }
                 });
             }
         });
@@ -169,6 +175,11 @@ class TelaDificuldade extends Phaser.Scene {
                     onComplete: () => {
                         //Reativar o clique depois de completar a animação
                         cartaoIntermediario.setInteractive({ useHandCursor: true });
+                        let permissaoSom = this.registry.get('sfx_ligado');
+                        if (permissaoSom !== false) {
+                            // Toca o som como SFX, configurando um volume agradável (0.0 a 1.0)
+                            this.sound.play('erro');
+                        }
                     }
                 });
             }

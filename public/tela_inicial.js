@@ -65,11 +65,12 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('musica_on', 'assets/icones_gerais/musica.png');
         this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
         this.load.audio('musica', 'assets/sons/soundtrack.mp3');
+        this.load.audio('clique', 'assets/sons/clique.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-        // CORREÇÃO: Limpa o evento global quando a cena for fechada para evitar memory leak
+        // CORREÇÃO: Limpa o evento global quando  a cena for fechada para evitar memory leak
         this.events.on('shutdown', () => {
             this.game.events.off('alterarMusica');
         });
@@ -239,6 +240,7 @@ class TelaInicial extends Phaser.Scene {
                 yoyo: true,
                 onComplete: () => {
                     this.scene.start('telaCarregamento');
+                    this.sound.play('clique');
                 }
             });
         });

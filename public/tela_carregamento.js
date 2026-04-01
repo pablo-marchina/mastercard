@@ -9,6 +9,7 @@ class TelaCarregamento extends Phaser.Scene {
         this.load.image('masterclass', 'assets/identidade_de_marca/masterclass.png');
         this.load.image('elipse', 'assets/identidade_de_marca/elipse.png');
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
+        this.load.audio('carregamento', 'assets/sons/loading.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
@@ -17,6 +18,19 @@ class TelaCarregamento extends Phaser.Scene {
         this.add.image(182.5, 300, 'branco').setScale(3);
         this.add.image(300, 530, 'elipse').setScale(0.8);
         this.add.image(65, 70, 'elipse').setScale(0.8).setFlip(1, 1);
+
+        // Primeiro, adicionamos o áudio a uma variável
+        const somCarregamento = this.sound.add('carregamento');
+
+        // Criamos um marcador cortando o áudio
+        somCarregamento.addMarker({
+            name: 'meu_corte',
+            start: 0,   // O tempo em segundos onde o áudio vai COMEÇAR (ex: aos 2.5s)
+            duration: 3 // Por quanto tempo ele vai TOCAR (ex: vai tocar por 4s e depois parar)
+        });
+
+      
+        somCarregamento.play('meu_corte');
 
         // Texto com pontos animados
         const textoCarregando = this.add.text(182.5, 380, 'Carregando possibilidades', { 
@@ -64,7 +78,7 @@ class TelaCarregamento extends Phaser.Scene {
         });
 
         // Mantém a tela de carregamento visível por pelo menos 1.5s antes de transicionar
-        this.time.delayedCall(1500, () => {
+        this.time.delayedCall(3000, () => {
             this.scene.start('telaNome'); // Encerra a cena e inicia a próxima
         });
 
