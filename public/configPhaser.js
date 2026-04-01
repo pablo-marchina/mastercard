@@ -34,6 +34,6 @@ window.onload = function () {
         game.scene.add('telaParabens2', TelaParabens2);
 
         // Define qual cena será iniciada primeiro
-        game.scene.start('telaTrilha');
+        game.scene.start('telaInicial');
     });
 };

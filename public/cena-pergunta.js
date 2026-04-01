@@ -371,13 +371,11 @@ class CenaPergunta extends Phaser.Scene {
     }
 
     // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
-
-    // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-correta', { volume: 0.8 });
-        } // <- Retirei o */ perdido daqui
+        } 
 
         // Destaca o botão clicado com cor verde para indicar acerto
         botaoAlternativaImage.setTint(0x00FF00);
