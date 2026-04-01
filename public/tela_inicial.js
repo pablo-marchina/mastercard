@@ -64,7 +64,7 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
         this.load.image('musica_on', 'assets/icones_gerais/musica.png');
         this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
-        //this.load.audio('musica', 'assets/sons/soundtrack.mp3');
+        this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
     // Criação dos elementos da cena e configuração de interações/animações
@@ -86,7 +86,7 @@ class TelaInicial extends Phaser.Scene {
         this.add.image(182.5, 300, 'branco').setScale(1);
 
         // Inicializa o registry com o estado padrão (ligado)
-        /*if (this.registry.get('musica_ligada') === undefined) {
+        if (this.registry.get('musica_ligada') === undefined) {
             this.registry.set('musica_ligada', true);
         }
 
@@ -118,12 +118,12 @@ class TelaInicial extends Phaser.Scene {
             }
         });
 
-        // Botão local da TelaInicial também atualiza o registry
+       
         btnMusica.on('pointerdown', () => {
             musicaOn = !musicaOn;
             this.registry.set('musica_ligada', musicaOn);
             this.game.events.emit('alterarMusica', musicaOn); // Emite para sincronizar tudo
-        });*/
+        });
         
         const { width, height } = this.scale;
 
