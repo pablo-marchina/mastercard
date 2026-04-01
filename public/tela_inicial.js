@@ -64,11 +64,6 @@ class TelaInicial extends Phaser.Scene {
         this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
         this.load.image('musica_on', 'assets/icones_gerais/musica.png');
         this.load.image('musica_off', 'assets/icones_gerais/musica-off.png');
-        
-        // ASSETS CORRIGIDOS: Adicionado o carregamento dos botões de som que faltavam
-        this.load.image('som', 'assets/icones_gerais/som.png');
-        this.load.image('som_desligado', 'assets/icones_gerais/som-off.png');
-        
         this.load.audio('musica', 'assets/sons/soundtrack.mp3');
     }
 
@@ -90,36 +85,45 @@ class TelaInicial extends Phaser.Scene {
         // Imagem de background
         this.add.image(182.5, 300, 'branco').setScale(1);
 
-        let musicaOn = true;
+        // Inicializa o registry com o estado padrão (ligado)
+        if (this.registry.get('musica_ligada') === undefined) {
+            this.registry.set('musica_ligada', true);
+        }
 
-        const btnMusica = this.add.image(300, 70, 'musica_on')
+        let musicaOn = this.registry.get('musica_ligada');
+
+        const btnMusica = this.add.image(300, 70, musicaOn ? 'musica_on' : 'musica_off')
             .setScale(0.7)
             .setInteractive({ useHandCursor: true });
 
-        this.musicaBGM = this.sound.add('musica', { 
-            loop: true,
-            volume: 0.2  
-        });
+        this.musicaBGM = this.sound.add('musica', { loop: true, volume: 0.2 });
+        this.registry.set('instanciaMusica', this.musicaBGM);
 
-        // CORREÇÃO: Aguarda o primeiro clique na tela para tocar a música (contorna bloqueio dos navegadores)
         this.input.once('pointerdown', () => {
             if (musicaOn && !this.musicaBGM.isPlaying) {
                 this.musicaBGM.play();
             }
         });
 
-        btnMusica.on('pointerdown', () => {
-            if (musicaOn) {
-                this.musicaBGM.pause(); 
-                btnMusica.setTexture('musica_off').setScale(0.7); 
-                musicaOn = false; 
+        // Listener do evento global — agora registrado imediatamente, não só após clique
+        this.game.events.on('alterarMusica', (estadoLigado) => {
+            musicaOn = estadoLigado;
+            this.registry.set('musica_ligada', estadoLigado); // Sincroniza o registry
+            if (estadoLigado) {
+                this.musicaBGM.resume();
+                btnMusica.setTexture('musica_on').setScale(0.7);
             } else {
-                this.musicaBGM.resume(); 
-                btnMusica.setTexture('musica_on').setScale(0.7); 
-                musicaOn = true;
+                this.musicaBGM.pause();
+                btnMusica.setTexture('musica_off').setScale(0.7);
             }
         });
 
+        // Botão local da TelaInicial também atualiza o registry
+        btnMusica.on('pointerdown', () => {
+            musicaOn = !musicaOn;
+            this.registry.set('musica_ligada', musicaOn);
+            this.game.events.emit('alterarMusica', musicaOn); // Emite para sincronizar tudo
+        });
         const { width, height } = this.scale;
 
         this.logoAnim1 = this.add.image(-50, height/2 + 150, 'logo'); // elemento 1
@@ -271,18 +275,6 @@ class TelaInicial extends Phaser.Scene {
                     this.scene.start('telaCreditos');
                 }
             });
-        });
-
-        this.somBotao = this.add.image(300, 55, 'som').setScale(0.04);
-        this.somBotao.setInteractive({ useHandCursor: true });
-
-        this.somBotao.on('pointerdown', () => {
-            // Lógica de Toggle: verifica a chave da textura para aleternar entre os estados ligado/ desligado
-            if (this.somBotao.texture.key === 'som') {
-                this.somBotao.setTexture('som_desligado').setScale(0.04);
-            } else {
-                this.somBotao.setTexture('som').setScale(0.04);
-            }
         });
 
     }

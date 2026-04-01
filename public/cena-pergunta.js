@@ -52,10 +52,9 @@ class CenaPergunta extends Phaser.Scene {
         this.load.image('wink_HUD', 'assets/identidade_de_marca/wink_HUD.png');
         this.load.image('wink_bolha', 'assets/identidade_de_marca/mensagemWink.png');
         
-        /*/ Carregamento dos áudios para ajeitar na próxima sprint
         this.load.audio('som-errada', 'assets/sons/som-errada.mp3');
         this.load.audio('som-correta', 'assets/sons/som-correta.mp3');
-        this.load.audio('ilha-concluida', 'assets/sons/ilha-concluida.mp3');*/
+        this.load.audio('ilha-concluida', 'assets/sons/ilha-concluida.mp3');
     }
 
     // Create: garante a pontuação inicial e monta a primeira pergunta da cena
@@ -372,12 +371,13 @@ class CenaPergunta extends Phaser.Scene {
     }
 
     // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
+
+    // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
-        /*//configuração de aúdio a ser adicionada para próxima sprint
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-correta', { volume: 0.8 });
-        }*/
+        } // <- Retirei o */ perdido daqui
 
         // Destaca o botão clicado com cor verde para indicar acerto
         botaoAlternativaImage.setTint(0x00FF00);
@@ -454,12 +454,11 @@ class CenaPergunta extends Phaser.Scene {
                 // Ainda há perguntas na ilha atual: monta a próxima questão
                 this.montarQuestao();
             } else {
-
-                /*// --- TRAVA DO SOM DE ILHA CONCLUÍDA ---
+                // CORREÇÃO LÓGICA: Tudo daqui pra baixo agora está DENTRO do else!
                 let sfxPermitidoFinal = this.registry.get('sfx_ligado');
                 if (sfxPermitidoFinal !== false) {
                     this.sound.play('ilha-concluida', { volume: 0.8 });
-                }*/
+                }
 
                 // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
                 let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
@@ -473,29 +472,27 @@ class CenaPergunta extends Phaser.Scene {
 
                 if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
                     // Concluiu todas as ilhas da fase iniciante:
-                    // volta para a trilha e abre o overlay de parabéns em cima
                     this.scene.start('telaTrilha');
                     this.scene.launch('telaParabens1');
                 } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
                     // Concluiu todas as ilhas da fase intermediária:
-                    // volta para a trilha e abre o overlay de parabéns intermediário
                     this.scene.start('telaTrilha');
                     this.scene.launch('telaParabens2');
                 } else {
                     this.scene.start('telaTrilha');
                 }
-            }
+            } // Fechamento do else
         });
     }
 
     // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente
     respostaErrada(botaoAlternativaImage) {
         
-       /*//configuração de aúdio a ser adicionada para próxima sprint
+
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-errada', { volume: 0.8 });
-        }*/
+        }
 
         // Destaca o botão clicado com cor vermelha para indicar erro
         botaoAlternativaImage.setTint(0xE63946);
