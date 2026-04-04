@@ -486,11 +486,11 @@ A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeit
 
 ### 3.4.1. Inventário
 
-O Masterclass não utiliza itens de inventário. Esta seção não se aplica ao jogo.
+O Masterclass não utiliza sistema de inventário. Por se tratar de um jogo de trivia narrativa orientado por interface, não há coleta, armazenamento ou uso de itens ao longo da jornada. O único elemento acumulável é o saldo simbólico em R$ fictícios, que funciona como sistema de pontuação, não como inventário jogável.
 
 ### 3.4.2. Bestiário
 
-O Masterclass não possui inimigos. Esta seção não se aplica ao jogo.
+O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jogo é cognitivo: a "oposição" ao jogador é representada pelas próprias questões financeiras e pelas consequências de escolhas equivocadas, materializadas na perda de saldo simbólico e na retenção na questão até o acerto.
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
