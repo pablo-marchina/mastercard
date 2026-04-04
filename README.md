@@ -1,4 +1,4 @@
-# Inteli - Instituto de Tecnologia e Liderança 
+    # Inteli - Instituto de Tecnologia e Liderança 
 
 <p align="center">
 <a href= "https://www.inteli.edu.br/"><img src="assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=40% height=40%></a>
@@ -11,13 +11,13 @@
 ## Nome do grupo
 
 ## 👨‍🎓 Integrantes: 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 2</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 4</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 5</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 6</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 7</a>
+- <a href="https://www.linkedin.com/in/dg-lopes/">Davi Lopes</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Lucas D'Addazio</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Pablo Marchina</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Enzo Faria</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
+- <a href="https://www.linkedin.com/in/victorbarq/">Pietra Peitoza</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Raissa Guimaraes</a>
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
