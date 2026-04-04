@@ -44,82 +44,104 @@
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
-A Mastercard é uma empresa que atua no setor de serviços financeiros e meios de pagamento. Inserida na indústria financeira global, a organização opera principalmente como bandeira de cartões, estabelecendo parcerias B2B com outras instituições financeiras que utilizam sua tecnologia para processar pagamentos.
+A indústria global de meios de pagamento passa por uma fase de disrupção tecnológica, deixando de ser um sistema centrado em cartões físicos para se tornar um ecossistema de pagamentos digitais e fluxos de dados. Este setor é caracterizado por uma rede complexa de interdependência entre bancos emissores, credenciadores (adquirentes), estabelecimentos comerciais e consumidores finais.
 
-Além disso, a Mastercard desenvolve soluções digitais voltadas para consumidores finais e empresas, oferecendo serviços relacionados a crédito, débito, pré-pago, pagamentos digitais e inclusão financeira. Sua atuação vai além da simples intermediação de transações, envolvendo também análise de dados, cibersegurança e desenvolvimento de tecnologias para o ecossistema financeiro.
+O mercado é altamente concentrado e competitivo, dominado por gigantes globais como Visa e Mastercard, que operam como infraestruturas críticas (bandeiras). No cenário brasileiro, a Elo mantém relevância local, enquanto a ascensão de fintechs (como Nubank, Inter e Stone) e o avanço das Big Techs (Apple Pay, Google Pay e WhatsApp Pay) redefinem a experiência do usuário, desafiando o modelo tradicional de intermediação e exigindo constante inovação em segurança e velocidade.
 
-A abrangência de suas atividades é internacional, com presença global em diversos países, conectando consumidores, instituições financeiras, e empresas por meio de uma ampla rede de pagamentos digitais.
+A dinâmica do setor está sendo moldada por três grandes tendências que alteram o comportamento de consumo e a receita das empresas:
+
+Sistemas de Pagamento Instantâneo: A consolidação do Pix no Brasil e do Open Finance permite transações diretas entre contas (A2A), reduzindo custos e pressionando as margens das taxas de intercâmbio tradicionais.
+
+Digitalização e Segurança: A migração massiva para o e-commerce impulsionou tecnologias de tokenização e biometria para combate a fraudes, tornando a cibersegurança um produto tão importante quanto o processamento financeiro em si.
+
+Inclusão e Multicanalidade: O setor evolui para soluções que integram crédito, débito e pré-pago em ambientes omnichannel (físico e digital integrados).
+
+Inserida neste contexto, a Mastercard opera como uma organização de tecnologia voltada ao setor financeiro. Sua atuação principal é o modelo B2B, estabelecendo a rede que permite que outras instituições utilizem sua tecnologia para processar pagamentos globalmente. A empresa transcende a simples intermediação ao oferecer soluções de análise de dados e cibersegurança, posicionando-se não apenas como uma "bandeira", mas como uma provedora de infraestrutura para a economia digital global.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-**1.1.1.1.1. Análise da Ameaça de Novos Entrantes: Baixa**
+1.1.1.1.1. Ameaça de Novos Entrantes: Baixa
 
-A ameaça de novos entrantes no setor de bandeiras é relativamente baixa, principalmente devido às elevadas barreiras de entrada estruturais, econômicas e regulatórias. A Mastercard opera em escala global (220 países) e possui uma rede consolidada de bancos emissores, adquirentes, estabelecimentos comerciais e parceiros tecnológicos. 
+A ameaça é limitada por barreiras de entrada estruturais e econômicas massivas. A escala global da Mastercard (220 países) cria um efeito de rede onde o valor da bandeira aumenta proporcionalmente ao número de usuários e estabelecimentos, desestimulando novos players.
 
-A entrada nesse mercado exige investimentos massivos em infraestrutura tecnológica, segurança cibernética, sistemas antifraude, compliance regulatório internacional (incluindo normas como PCI-DSS e exigências de bancos centrais) e construção de marca. O efeito de rede também é um dos principais obstáculos: quanto mais instituições utilizam uma bandeira, mais valiosa ela se torna.
+Barreiras de Capital e Regulatórias: Exige investimentos vultosos em infraestrutura tecnológica, cibersegurança (PCI-DSS) e compliance com múltiplos Bancos Centrais.
 
-Em 2025, o valor da marca da Mastercard ultrapassou $22.495 bilhões segundo a Brand Finance (Janeiro, 2026). Esse tipo de reconhecimento é construído por décadas, portanto em um mercado já consolidado com gigantes como o Mastercard, Visa e Elo, novos entrantes se tornam menos prováveis de suceder. 
+Valor de Marca: Em 2025, a marca foi avaliada em $22,4 bilhões (Brand Finance). A confiança acumulada por décadas em um mercado consolidado por gigantes (Visa, Mastercard, Elo) torna a entrada de novos concorrentes de rede improvável e de alto risco.
 
+1.1.1.1.2. Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta
 
-**1.1.1.1.2. Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
+A força dos substitutos é o principal vetor de pressão competitiva, impulsionada pela desintermediação tecnológica.
 
-A ameaça de substitutos é moderada a alta, impulsionada principalmente pela evolução tecnológica no setor financeiro. Sistemas de pagamentos instantâneos (RTP), como o Pix no Brasil e o UPI na Índia, permitem transferências diretas e, muitas vezes, com custo reduzido, contornando completamente as redes tradicionais de cartões. 
+Pagamentos Instantâneos (RTP): Sistemas como Pix (Brasil) e UPI (Índia) permitem transferências A2A diretas, contornando as taxas de intercâmbio das bandeiras.
 
-Além disso, o rápido avanço do Open Banking viabiliza pagamentos account-to-account (A2A), permitindo transferências entre contas sem intermediação de bandeiras. Stablecoins e integrações com criptomoedas também representam uma ameaça crescente, especialmente em pagamentos internacionais, ao oferecer liquidação rápida e custos potencialmente menores. 
+Open Finance e Criptoativos: O avanço do Open Banking facilita pagamentos diretos em conta, enquanto stablecoins oferecem liquidação internacional rápida.
 
-Embora esses substitutos ampliem a concorrência e pressionem o volume transacionado em cartões, a Mastercard e outras bandeiras ainda mantêm forte relevância devido à sua ampla aceitação global, segurança e padronização mundial. 
+Fator de Retenção: A ameaça é mitigada pela aceitação global universal e pela padronização de segurança que os substitutos locais ainda não replicam totalmente em escala mundial.
 
-**1.1.1.1.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
+1.1.1.1.3. Poder de Barganha dos Fornecedores: Baixo
 
-O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Portanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
+A Mastercard detém alta dominância sobre sua cadeia de suprimentos devido à sua escala e estratégia de verticalização.
 
-Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
+Desenvolvimento Interno: Segundo Michael Fraccaro (CHRO), 60% dos projetos são realizados internamente (2025), reduzindo a dependência de fornecedores de tecnologia externos.
 
-**1.1.1.1.4. Análise do Poder de Barganha dos Clientes: Moderado**
+Diversificação: O porte global da empresa permite a fragmentação de contratos de infraestrutura digital e cibersegurança, impedindo que um único fornecedor exerça pressão sobre as margens da companhia.
 
-Os principais clientes da Mastercard Incorporated não são os consumidores finais, mas sim bancos emissores, instituições financeiras e grandes adquirentes. Essas organizações movimentam altos volumes financeiros e, portanto, possuem poder de negociação sobre taxas, contratos e condições comerciais. 
+1.1.1.1.4. Poder de Barganha dos Clientes: Moderado
 
-O poder de barganha está sujeito ao tipo de cliente Mastercard. Bancos emissores, por terem relativa facilidade de trocar de bandeiras, apresentam alto poder de negociação e exigem da bandeira incentivos comerciais e suporte tecnológico para manter a parceria. Por outro lado, as empresas credenciadoras e adquirentes (empresas de maquininha) não podem simplesmente deixar de oferecer determinadas bandeiras sem comprometer a aceitação dos estabelecimentos comerciais e perder clientes devido a falta de compatibilidade e cobertura de mercado, o que diminui o seu poder de barganha.
+O poder de barganha é assimétrico e depende do volume transacionado e do perfil do cliente.
 
-Esse poder tende a se ampliar diante de propostas legislativas como o Credit Card Competition Act, que prevê que bancos com mais de US$100 bilhões em ativos ofereçam aos comerciantes alternativas de redes além das tradicionais (The Credit Card Competition Act 2023, Durbin). Caso implementada, tal medida pode reduzir parcialmente o poder estrutural exercido pela Mastercard e pela Visa, ao aumentar as opções disponíveis no mercado. 
+Bancos Emissores: Possuem alto poder, pois podem migrar portfólios para concorrentes (Visa/Elo), exigindo incentivos e suporte tecnológico.
 
-Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As taxas pagas às redes de pagamento atingiram aproximadamente US$187,2 bilhões no último ano (Statista, Dezembro 2025), configurando-se como o segundo maior custo operacional do varejo. Considerando que as taxas de intercâmbio normalmente variam entre 2% e 3% do valor da transação (Banco Central do Brasil, Janeiro 2026), mesmo reduções aparentemente pequenas produzem impactos financeiros relevantes quando aplicadas a grandes volumes de vendas.
+Adquirentes e Comerciantes: Possuem poder moderado a baixo, dada a necessidade crítica de aceitar a bandeira para não perder vendas. No entanto, pressões legislativas como o Credit Card Competition Act e o custo operacional das taxas (US$187,2 bi em 2025, via Statista) têm fortalecido a busca por alternativas e negociações de taxas de intercâmbio.
 
-A substituição completa da bandeira para os clientes da Mastercard implicaria elevados custos operacionais, riscos tecnológicos e possíveis perdas de aceitação no mercado global. Dessa forma, embora o poder de barganha dos clientes esteja em ascensão, ele permanece moderado, dada a escala e a relevância estratégica da rede Mastercard.
+1.1.1.1.5. Rivalidade entre Concorrentes: Alta
 
-**1.1.1.1.5. Análise da Rivalidade entre os Concorrentes Existentes: Alta**
+A rivalidade é intensa e centrada em inovação e diferenciação tecnológica.
 
-A rivalidade no setor é alta e intensa. No Brasil, a Mastercard domina aproximadamente 60% do mercado de bandeiras, com a Visa em segundo lugar e o Elo em terceiro (NORBR). A disputa ocorre principalmente em inovação tecnológica, segurança de dados, expansão internacional, parcerias estratégicas e taxas cobradas. 
+Disputa de Market Share: No Brasil, a Mastercard lidera com ~60% (NORBR), mas enfrenta concorrência agressiva da Visa em inovação e da Elo em nichos locais.
 
-Como o setor financeiro está em constante transformação digital, as empresas precisam investir continuamente em novas soluções, como pagamentos por aproximação, tokenização e inteligência artificial. A alta rivalidade exige diferenciação estratégica constante e forte investimento em tecnologia para manter participação de mercado.
+Corrida Tecnológica: A competição exige investimentos constantes em tokenização, IA e pagamentos por aproximação. Como os serviços são tecnicamente similares, a disputa se dá pela eficiência da rede, parcerias estratégicas com bancos e redução de atrito na jornada do consumidor.
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
 <img src="assets/image.png">
 
-**1.1.2.1. Forças**
-- Marca global com credibilidade forte: A Mastercard é uma bandeira reconhecida internacionalmente sendo ainda maior que a Visa no Brasil (~60% do mercado). A marca foi avaliada em $22.495 bilhões pela Brand Finance em 2025, esse nível de reconhecimento é construído por décadas e pode ser usado para atrair usuários ao aplicativo. 
-- Rede ampla de parceiros e integração com bancos: O modelo da Mastercard é baseado em parcerias com banco emissores e adquirentes, o que facilita a integração do jogo com instituições que já utilizam a bandeira como o Banco do Brasil, Bradesco, Itaú, Santander, BTG Pactual, Inter, NuBank, e outros (Mastercard). 
-- Coerência visual e identidade da empresa: Estudos de branding pela Harvard Business Review (2013) indicam que a consistência visual aumenta a confiança e retenção de clientes durante o uso. Ademais, a padronização visual da Mastercard e aplicativo reforça o reconhecimento da marca e fortalece o posicionamento do jogo como produto oficial afiliado.
-- Capacidade tecnológica de ferramentas e integração com a bandeira: A expertise tecnológica da Mastercard facilita a conexão do jogo com a realidade através do uso de bancos e operações financeiras reais como pedir um empréstimo em um banco parceiro, simular o pagamento de uma fatura, e antecipação de parcelas para liberação de limite. 
+1.1.2. Matriz SWOT
+A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, bem como as oportunidades e ameaças externas do mercado de educação financeira gamificada em 2026.
 
-**1.1.2.2. Oportunidades**
-- Baixo nível de educação financeira: O Brasil possui uma grande lacuna de educação financeira. De acordo com a FEBRABAN, 40% dos brasileiros sabem pouco e 15% não sabem nada de educação financeira, enquanto 72% das famílias brasileiras dizem ter dificuldade em fechar as contas do mês (IBGE). Esse ambiente cria demanda para uma solução de educação financeira digital. 
-- Crescimento da gamificação como ferramenta educacional: De acordo com a Market.us (2025/2026, Game-Based Learning Market Report), mais de 72% dos jovens apresentam maior engajamento quando o conteúdo é ensinado por formatos gamificados, em comparação com métodos tradicionais. Além disso, até 93% do tempo em sala pode ser utilizado de forma produtiva quando jogos educacionais estruturados são integrados ao plano de aula, aumentando foco, participação e retenção de conhecimento. Nesse contexto, um jogo de educação financeira afiliado à Mastercard se beneficia diretamente dessa tendência, ao combinar conteúdos técnicos com mecânicas de progressão, recompensas e feedback imediato, alinhando educação financeira à lógica contemporânea de aprendizagem interativa.
-- Uso indevido de cartões: Reportagens do Banco Central (Estatísticas Monetárias e de Crédito, Janeiro 2026) mostram que a inadimplência no crédito rotativo ultrapassou 60%, indicando que mais da metade dos consumidores não consegue quitar suas dívidas no prazo e permanece com saldo em atraso nessa modalidade. Assim, a população brasileira está em necessidade de alfabetização financeira, seja do funcionamento de cartões ou hábitos financeiros saudáveis para pagar suas dívidas e construir seu capital. 
-- Potencial de diferenciação da empresa: O mercado de games de educação financeira é relativamente inexplorado, no Brasil tendo apenas o Financial Football da Visa. Outros como o Aprender Valor do Banco Central e Meu Bolso Em Dia possuem menor ênfase em mecânicas de progressão, narrativa ou simulação imersiva e são focados no aprendizado pedagógico. Dessa maneira há um espaço claro para a diferenciação por uma plataforma que une profundidade técnica com experiência realística gamificada, algo que o Financial Football não tem. 
-- Redução da geração “nem-nem”: Dados do IBGE indicam que a proporção de jovens de 15 a 29 anos que não estudam nem trabalham (geração “nem-nem”) atingiu os menores níveis da última década nos dados mais recentes da PNAD Contínua: 19,7% (Outubro, 2025). Essa redução indica maior inserção educacional e produtiva dos jovens na economia, ampliando o potencial de alcance de soluções de educação financeira gamificada. 
+1.1.2.1. Forças (Strengths)
+Credibilidade Global da Marca: Reconhecimento internacional e liderança no mercado brasileiro (~60%), com marca avaliada em $22,4 bilhões (Brand Finance, 2025).
 
-**1.1.2.3. Fraquezas**
-- Dependência de parceiros por credibilidade: O aplicativo é extremamente dependente na associação com a Mastercard, e sem essa parceria o aplicativo poderia perder sua credibilidade como ferramenta educacional financeira. Sem essa parceria formal, o aplicativo poderia reduzir a confiança dos usuários e a aceitação por instituições educacionais ou financeiras, além de enfraquecer o valor de possíveis certificados como diferencial competitivo.
-- Modelo B2B (não direto ao cliente): A Mastercard opera principalmente via instituições financeiras, portanto para oferecer recompensas como cashbacks e benefícios financeiros o jogo precisaria: ser promovido por bancos emissores e integrado a seus aplicativos (exige aprovação política e regulatória) ou depender de campanhas conjuntas entre a bandeira e os bancos.
-- Falta de recompensas tangíveis: A impossibilidade atual de implementação de um banco de dados não permite associação com qualquer sistema da Mastercard, como pontos do Mastercard Surpreenda como recompensa. Além disso, benefícios tangíveis como recompensas, descontos e certificados Mastercard dependem, além da bandeira, da adesão de bancos emissores parceiros, reduzindo a autonomia estratégica do projeto. Sem isso, o aplicativo pode oferecer apenas reconhecimento in-game como títulos e cosméticos, diminuindo sua atratividade para o público. 
+Capacidade de Integração B2B: Rede consolidada com grandes emissores (Itaú, Bradesco, Nubank, etc.), facilitando a escalabilidade do projeto via instituições financeiras.
 
-**1.1.2.4. Ameaças**
-- Surgimento de novas Fintechs de educação financeira: Bancos digitais como Nubank, C6 Bank, Neon e a fintech PicPay operam diretamente no modelo B2C e possuem milhões de usuários. Muitas dessas empresas já oferecem conteúdos educativos dentro de seus próprios aplicativos e recompensas financeiras (C6 Experience do C6 e Nunos do Nubank), aumentando a concorrência por atenção e fidelização de jovens e jovens adultos.  
-- Desintermediação por sistemas account-to-account (A2A): O Pix tornou-se o meio de pagamento mais utilizado no país, superando cartões em volume de transações (BCB, Dezembro 2025). Como ele opera no modelo A2A, sem intermediação de bandeiras, o Pix reduz a dependência do cartão em transações cotidianas, o que pode diminuir a centralidade estratégica da Mastercard e, consequentemente, o interesse do público em aprofundar conhecimentos específicos sobre crédito e bandeiras tradicionais.
-- Risco de percepção comercial excessiva: Pesquisas publicadas pela Harvard Business Review demonstram que consumidores, especialmente jovens (nosso público alvo), tendem a rejeitar iniciativas percebidas como marketing velado. Se o jogo for interpretado como incentivo ao uso de cartões em vez de ferramenta educacional imparcial, pode haver perda de menor adesão do público-alvo e credibilidade
-- Possível baixo engajamento devido a perguntas conceituais: A solução desenvolvida pela equipe vai exigir do jogador responder perguntas conceituais aplicadas em cenários reais, o que pode ser considerado menos atrativo do que uma solução imersão completa ou completamente gamificada. 
+Expertise Tecnológica: Capacidade de integrar simulações de operações reais (empréstimos, faturas, limites) à mecânica do jogo, aumentando o realismo educativo.
+
+Consistência de Branding: Identidade visual sólida que gera confiança e retenção, essencial para produtos que lidam com simulação financeira.
+
+1.1.2.2. Fraquezas (Weaknesses)
+Dependência de Intermediários (Modelo B2B): A necessidade de adesão dos bancos emissores para oferecer recompensas reais (cashback/pontos) limita a autonomia direta sobre o usuário final.
+
+Distanciamento do Consumidor Final (B2C): Como a Mastercard não emite cartões diretamente, a promoção do jogo depende de parcerias políticas e regulatórias com terceiros.
+
+Complexidade na Conversão de Benefícios: Dificuldade em integrar sistemas de fidelidade (como o Mastercard Surpreenda) de forma nativa e automática em plataformas de terceiros.
+
+1.1.2.3. Oportunidades (Opportunities)
+Lacuna de Educação Financeira: 40% dos brasileiros possuem baixo conhecimento financeiro (FEBRABAN), criando uma demanda massiva por ferramentas de alfabetização.
+
+Tendência de Gamificação: Crescimento do mercado de Game-Based Learning, com 72% dos jovens apresentando maior engajamento em formatos interativos (Market.us, 2026).
+
+Combate à Inadimplência: O alto índice de atrasos no crédito rotativo (>60%) justifica o investimento em soluções que promovam hábitos saudáveis de uso de cartão.
+
+Diferenciação Competitiva: Espaço para uma plataforma que una profundidade técnica e simulação imersiva, superando modelos puramente pedagógicos ou simplistas.
+
+1.1.2.4. Ameaças (Threats)
+Desintermediação pelo Pix (A2A): A dominância dos pagamentos instantâneos pode reduzir o interesse do público em aprender as mecânicas específicas de cartões e bandeiras.
+
+Concorrência de Fintechs Nativas: Programas educativos de players B2C (como C6 Experience e Nunos) que já possuem milhões de usuários ativos em suas interfaces.
+
+Risco de Rejeição a "Marketing Velado": Percepção do público jovem de que a iniciativa é um incentivo ao consumo/endividamento em vez de uma ferramenta educacional imparcial.
+
+Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em cenários que exigem esforço conceitual e técnico aplicado, frente a jogos puramente casuais.
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
@@ -349,11 +371,11 @@ O arco completo simula o amadurecimento financeiro de um cidadão brasileiro mé
 
 ### 3.2.1. Controláveis
 
-Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira.
+Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um personagem controlável pelo jogador, uma escolha de design que se fundamenta no conceito central do projeto, onde o próprio usuário assume o papel de protagonista absoluto ao interagir com os cards de situação e o conteúdo pedagógico. Ao eliminar a figura de um avatar intermediário, o jogo busca gerar uma conexão direta entre as decisões financeiras e suas consequências, tornando o aprendizado mais pessoal. O jogador deve interpretar sua posição como a simulação de sua própria vida financeira. Isso potencializa o impacto formativo da experiência, conforme indicado por estudos de aprendizagem ativa (Lusardi & Mitchell, 2014): a internalização de conceitos financeiros é maior quando o aprendiz se coloca como agente da decisão.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-Para equilibrar a estrutura técnica e garantir o suporte necessário ao aprendizado, o jogo apresenta o Wink, um NPC de suporte que atua como o guia da jornada educacional. Ele é representado como um robô com estética inspirada na marca Mastercard (paleta de cores e formas circulares), para fornecer dicas contextuais e entregar feedbacks imediatos sobre acertos e erros.
+O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. 
 
 <img src="../assets/wink.png">
 

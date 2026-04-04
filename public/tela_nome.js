@@ -120,6 +120,10 @@ class TelaNome extends Phaser.Scene {
 
         // Troca de cena e guardar o nome
         containerBotao.on('pointerdown', () => {
+
+            //Impedir que múltiplos cliques buguem a tela e impeçam a transição
+            containerBotao.disableInteractive();
+
             this.tweens.add({
                 targets: containerBotao,
                 scale: 0.95,

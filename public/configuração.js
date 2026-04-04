@@ -12,7 +12,7 @@ class Configuracao extends Phaser.Scene {
         this.load.image('som-off', 'assets/icones_gerais/som-off.png');
         this.load.image('musica-off', 'assets/icones_gerais/musica-off.png');
         this.load.image('musica', 'assets/icones_gerais/musica.png');
-        this.load.image('acessibilidade', 'assets/icones_gerais/acessibilidade.png')
+        this.load.image('acessibilidade', 'assets/icones_gerais/acessibilidade.png');
     }
 
     create() {
@@ -169,7 +169,6 @@ class Configuracao extends Phaser.Scene {
             this.scene.stop(); 
         });
 
-        // sistema de aúdio ainda não funcional, para ser aprimorado na próxima sprint
 
         // Lê o estado atual (se não existir, o padrão é true/ligado)
         let estadoMusica = this.registry.get('musica_ligada') !== false;
@@ -178,21 +177,25 @@ class Configuracao extends Phaser.Scene {
         // Cria o botão de música já com a imagem correta baseada no estado atual
         this.btnMusica = this.add.image(160, 360, estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
         this.btnMusica.setInteractive({ useHandCursor: true });
-
+        
         this.btnMusica.on('pointerdown', () => {
-            // Inverte o estado
-            estadoMusica = !estadoMusica;
-            
-            // Salva no registry para o resto do jogo saber
-            this.registry.set('musica_ligada', estadoMusica);
-            
-            // Atualiza a imagem do botão
-            this.btnMusica.setTexture(estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
+        estadoMusica = !estadoMusica;
+        
+        // Atualiza o registry e a textura do botão
+        this.registry.set('musica_ligada', estadoMusica);
+        this.btnMusica.setTexture(estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
 
-            // Dispara um evento global caso a cena principal precise pausar/tocar a música na mesma hora
-            this.game.events.emit('alterarMusica', estadoMusica);
-        });
+        // CORREÇÃO AQUI: Busca a música direto do registry
+        const musicaGlobal = this.registry.get('instanciaMusica');
 
+        if (musicaGlobal) {
+            if (estadoMusica) {
+                musicaGlobal.resume(); // ou musicaGlobal.play() se preferir
+            } else {
+                musicaGlobal.pause();
+            }
+        }
+    });
         // Cria o botão de efeitos sonoros (SFX) com a imagem correta
         this.btnSom = this.add.image(240, 360, estadoSom ? 'som' : 'som-off').setScale(0.8);
         this.btnSom.setInteractive({ useHandCursor: true });
