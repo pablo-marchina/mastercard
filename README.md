@@ -6,28 +6,28 @@
 
 <br>
 
-# Nome do projeto
+# Masterclass
 
-## Nome do grupo
+## Masterminds
 
 ## 👨‍🎓 Integrantes: 
 - <a href="https://www.linkedin.com/in/dg-lopes/">Davi Lopes</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Lucas D'Addazio</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Pablo Marchina</a> 
+- <a href="https://www.linkedin.com/in/lucas-daddazio/">Lucas D'Addazio</a>
+- <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Enzo Faria</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Pietra Peitoza</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Raissa Guimaraes</a>
+- <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Peitoza</a> 
+- <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do orientador</a>
+- <a href="https://www.linkedin.com/in/laizaribeiro/">Laíza Silva</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 2</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 4</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 5</a> 
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer</a>
+- <a href="https://www.linkedin.com/in/profclaudioandre/">Claudio Andre</a> 
+- <a href="https://www.linkedin.com/in/crishna-irion-7b5aa311/">Crishna Irion</a> 
+- <a href="https://www.linkedin.com/in/diogo-martins-gonçalves-de-morais-96404732/">Diogo Martins</a>
+- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natália K.</a> 
 
 ## 📜 Descrição
 
