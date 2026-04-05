@@ -30,10 +30,12 @@ window.onload = function () {
         game.scene.add('cenaPergunta', CenaPergunta);
         game.scene.add('configuracao', Configuracao);
         game.scene.add('contextoFacil', ContextoFacil);
+        game.scene.add('contextoIntermediario', ContextoIntermediario);
+        game.scene.add('contextoAvancado', ContextoAvancado);
         game.scene.add('telaParabens1', TelaParabens1);
         game.scene.add('telaParabens2', TelaParabens2);
         game.scene.add('telaTrilhaIntermediaria', TelaTrilhaIntermediaria);
-        game.scene.add('telaTrilhaAvançada', TelaTrilhaAvançada);
+        game.scene.add('telaTrilhaAvancada', TelaTrilhaAvancada);
 
         // Define qual cena será iniciada primeiro
         game.scene.start('telaInicial');

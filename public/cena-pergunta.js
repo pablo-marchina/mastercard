@@ -163,8 +163,13 @@ class CenaPergunta extends Phaser.Scene {
                     this.indiceQuestao--;
                     this.montarQuestao();
                 } else {
-                    // Já estamos na primeira questão, então volta para o contexto
+                    if (this.modo === 'intermediario') {
+                    this.scene.start('contextoIntermediario'); // O nome da sua cena de contexto intermediária
+                } else if (this.modo === 'avancado') {
+                    this.scene.start('contextoAvancado'); // O nome da sua cena de contexto avançada
+                } else {
                     this.scene.start('contextoFacil');
+                    }
                 }
             });
 
@@ -442,45 +447,62 @@ class CenaPergunta extends Phaser.Scene {
 
         // Ao confirmar, fecha o feedback e decide se monta a próxima questão ou volta à trilha
         btnOkAcerto.on('pointerdown', () => {
-            // Restaura a câmera e destrói o pop-up antes de avançar
-            this.cameras.main.scrollY = 0;
-            containerAcerto.destroy();
-            bloqueador.destroy();
-            this.indiceQuestao++;
+        // 1. Limpa o efeito visual do botão de alternativa (Tira o verde)
+        botaoAlternativaImage.clearTint();
 
-            if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
-                // Ainda há perguntas na ilha atual: monta a próxima questão
-                this.montarQuestao();
+        // 2. Restaura a câmera e remove os elementos do pop-up
+        this.cameras.main.scrollY = 0;
+        containerAcerto.destroy();
+        bloqueador.destroy();
+
+        // 3. Incrementa o índice para a próxima pergunta
+        this.indiceQuestao++;
+
+        // 4. Verifica se ainda há perguntas
+        if (this.indiceQuestao < perguntas[this.modo][this.ilha].length) {
+            // Se tem próxima, monta a nova questão (isso limpa a tela automaticamente)
+            this.montarQuestao();
+        } else {
+            // Se ACABARAM as perguntas, rodamos a lógica de voltar para o mapa correto
+            let sfxPermitidoFinal = this.registry.get('sfx_ligado');
+            if (sfxPermitidoFinal !== false) {
+                this.sound.play('ilha-concluida', { volume: 0.8 });
+            }
+
+            const totalIlhasDoModo = Object.keys(perguntas[this.modo] || {}).length;
+
+            let chaveProgresso = 'nivelDesbloqueado_' + this.modo;
+
+            let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
+            let nivelMaximoAlcancado = this.registry.get(chaveProgresso) || 0;
+
+            // Atualiza o progresso específico deste modo
+            if (numeroIlhaAtual > nivelMaximoAlcancado) {
+                this.registry.set(chaveProgresso, numeroIlhaAtual);
+            }
+
+            // --- LÓGICA DE DIRECIONAMENTO ---
+            let telaMapa = 'telaTrilha'; // Padrão Iniciante
+            if (this.modo === 'intermediario') {
+                telaMapa = 'telaTrilhaIntermediaria'; 
+            } else if (this.modo === 'avancado') {
+                telaMapa = 'telaTrilhaAvancada';
+            }
+
+            if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
+                this.scene.start(telaMapa);
+                this.scene.launch('telaParabens1');
+            } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
+                this.scene.start(telaMapa);
+                this.scene.launch('telaParabens2');
             } else {
-                // CORREÇÃO LÓGICA: Tudo daqui pra baixo agora está DENTRO do else!
-                let sfxPermitidoFinal = this.registry.get('sfx_ligado');
-                if (sfxPermitidoFinal !== false) {
-                    this.sound.play('ilha-concluida', { volume: 0.8 });
+                // Volta para o mapa do modo em que o jogador estava
+                this.scene.start(telaMapa);
                 }
-
-                // Todas as perguntas da ilha foram respondidas: atualiza o progresso e retorna ao mapa
-                let numeroIlhaAtual = parseInt(this.ilha.replace('ilha', ''));
-                let nivelMaximoAlcancado = this.registry.get('nivelDesbloqueado') || 0;
-                const totalIlhasDoModo = Object.keys(perguntas[this.modo] || {}).length;
-
-                // Atualiza o nível desbloqueado no registry se o jogador avançou além do máximo anterior
-                if (numeroIlhaAtual >= nivelMaximoAlcancado) {
-                    this.registry.set('nivelDesbloqueado', numeroIlhaAtual);
-                }
-
-                if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    // Concluiu todas as ilhas da fase iniciante:
-                    this.scene.start('telaTrilha');
-                    this.scene.launch('telaParabens1');
-                } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    // Concluiu todas as ilhas da fase intermediária:
-                    this.scene.start('telaTrilha');
-                    this.scene.launch('telaParabens2');
-                } else {
-                    this.scene.start('telaTrilha');
-                }
-            } // Fechamento do else
+            }
         });
+
+     
     }
 
     // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente

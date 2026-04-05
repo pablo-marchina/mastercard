@@ -21,7 +21,7 @@ class TelaDificuldade extends Phaser.Scene {
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
     create() {
-
+        
         // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
         // Desbloqueio controlado por flags dedicadas, definidas pelas telas de parabéns
@@ -97,12 +97,17 @@ class TelaDificuldade extends Phaser.Scene {
         });
 
         // Feedback de clique para o cartão avançado: navega se desbloqueado, senão balança
+       // --- CARTÃO AVANÇADO ---
         cartaoAvancado.on('pointerdown', () => {
-            //Impedir bug de múltiplos cliques destivando a interatividade
             cartaoAvancado.disableInteractive();
 
             if (avancadoDesbloqueado) {
-                //Salva na memória do jogo a dificuldade em que ele está
+                // Toca o som de clique (que antes só tinha no Iniciante)
+                let permissaoSom = this.registry.get('sfx_ligado');
+                if (permissaoSom !== false) {
+                    this.sound.play('clique', { volume: 0.8 });
+                }
+
                 this.registry.set('modoDificuldade', 'avancado');
 
                 this.tweens.add({
@@ -112,42 +117,43 @@ class TelaDificuldade extends Phaser.Scene {
                     yoyo: true,
                     onComplete: () => {
                         this.cameras.main.fadeOut(700);
-
                         this.cameras.main.once('camerafadeoutcomplete', () => {
-                            this.scene.start('telaTrilhaAvançada');
+                            // Chama a cena sem o C-cedilha!
+                            this.scene.start('telaTrilhaAvancada'); 
                         });
                     }
                 });
                 return;
-            }
-
-            else{
+            } else {
+                // ... (seu código de balançar o cartão e tocar som de erro continua igualzinho aqui)
                 this.tweens.add({
                     targets: cartaoAvancado,
-                    x: '+=10', // Desliza para a direita
-                    yoyo: true, // E volta, criando efeito vai-e-vem
-                    repeat: 4, // Repete isso 4 vezes
+                    x: '+=10',
+                    yoyo: true,
+                    repeat: 4,
                     duration: 50,
                     onComplete: () => {
-                        //Reativar o clique depois de completar a animação
                         cartaoAvancado.setInteractive({ useHandCursor: true });
                         let permissaoSom = this.registry.get('sfx_ligado');
                         if (permissaoSom !== false) {
-                            // Toca o som como SFX, configurando um volume agradável (0.0 a 1.0)
                             this.sound.play('erro');
-                            }
                         }
+                    }
                 });
             }
         });
 
-        // Mesma animação para o cartão intermediário
+        // --- CARTÃO INTERMEDIÁRIO ---
         cartaoIntermediario.on('pointerdown', () => {
-            //Impedir bug de múltiplos cliques destivando a interatividade
             cartaoIntermediario.disableInteractive();
 
             if (intermediarioDesbloqueado) {
-                //Salva na memória do jogo a dificuldade em que ele está
+                // Toca o som de clique
+                let permissaoSom = this.registry.get('sfx_ligado');
+                if (permissaoSom !== false) {
+                    this.sound.play('clique', { volume: 0.8 });
+                }
+
                 this.registry.set('modoDificuldade', 'intermediario'); 
 
                 this.tweens.add({
@@ -157,16 +163,15 @@ class TelaDificuldade extends Phaser.Scene {
                     yoyo: true,
                     onComplete: () => {
                         this.cameras.main.fadeOut(700);
-
                         this.cameras.main.once('camerafadeoutcomplete', () => {
+                            // Chama a cena correta
                             this.scene.start('telaTrilhaIntermediaria');
                         });
                     }
                 });
                 return;
-            }
-
-            else{
+            } else {
+               // ... (seu código de balançar o cartão e tocar som de erro continua igualzinho aqui)
                 this.tweens.add({
                     targets: cartaoIntermediario,
                     x: '+=10',
@@ -174,17 +179,14 @@ class TelaDificuldade extends Phaser.Scene {
                     repeat: 4,
                     duration: 50,
                     onComplete: () => {
-                        //Reativar o clique depois de completar a animação
                         cartaoIntermediario.setInteractive({ useHandCursor: true });
                         let permissaoSom = this.registry.get('sfx_ligado');
                         if (permissaoSom !== false) {
-                            // Toca o som como SFX, configurando um volume agradável (0.0 a 1.0)
                             this.sound.play('erro');
                         }
                     }
                 });
             }
-
         });
 
         // Ícones de navegação (topo e rodapé)

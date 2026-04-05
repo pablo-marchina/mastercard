@@ -25,6 +25,7 @@ class TelaTrilha extends Phaser.Scene {
         this.load.image('part_06', 'assets/icones_trilha/part_06.png'); // Ícone porquinho
         this.load.audio('pop-up', 'assets/sons/pop-up.mp3');
         this.load.audio('erro', 'assets/sons/erro.mp3');
+        this.load.audio('clique', 'assets/sons/clique.mp3'); 
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -97,7 +98,7 @@ class TelaTrilha extends Phaser.Scene {
 
         // Índice do nível atual desbloqueado (0 = primeiro nível da sequência)
         // No futuro pode vir de um banco de dados ou save local
-        this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado') || 0;
+        this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado_iniciante') || 0;
 
         // Função para adicionar o efeito de "flutuar" (sobe e desce infinitamente)
         // Usada para indicar visualmente o próximo passo ao jogador
@@ -299,17 +300,21 @@ class TelaTrilha extends Phaser.Scene {
             fecharPopup(() => {
                 // Só entra na fase se o nível clicado já estiver liberado pela progressão atual
                 if (index <= this.nivelDesbloqueado) {
+                    
+                    // 1. Verifica e toca o som (Isolado no seu próprio IF)
                     let permissaoSom = this.registry.get('sfx_ligado');
                     if (permissaoSom !== false) {
-                    this.sound.play('clique');
+                        this.sound.play('clique');
+                    }
+                    
+                    // 2. Prepara as variáveis e muda de cena (Fora do IF do som)
                     let ilhaEscolhida = 'ilha' + (index + 1);
-                    // Recupera a dificuldade escolhida antes de montar a cena de perguntas
                     const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
+                    
                     this.scene.start('contextoFacil', {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });
-                }
                 }
             });
         });

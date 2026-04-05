@@ -1,14 +1,15 @@
+
 // Cena do Phaser responsável por exibir o mapa de progresso do jogo, as ilhas 
-class TelaTrilhaAvançada extends Phaser.Scene {
+class TelaTrilhaAvancada extends Phaser.Scene {
     constructor() {
-        super({ key: 'telaTrilhaAvançada' });
+        super({ key: 'telaTrilhaAvancada' });
         // Saldo local mantido por compatibilidade caso a cena use esse valor no futuro
         this.saldo = 0;
     }
 
     // Preload: carrega todos os assets (imagens) necessários para esta cena
     preload() {
-        this.load.image('fundo_mapa', 'assets/identidade_de_marca/tela.trilha.jpg'); // Imagem de fundo do mapa
+        this.load.image('fundo_mapa3', 'assets/identidade_de_marca/tela.trilha3.png'); // Imagem de fundo do mapa
         this.load.image('lista', 'assets/icones_gerais/lista.png'); // Ícone de menu (para contraste com fundo escuro)
         this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
         this.load.image('retangulo_2', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
@@ -25,16 +26,19 @@ class TelaTrilhaAvançada extends Phaser.Scene {
         this.load.image('part_06', 'assets/icones_trilha/part_06.png'); // Ícone porquinho
         this.load.audio('pop-up', 'assets/sons/pop-up.mp3');
         this.load.audio('erro', 'assets/sons/erro.mp3');
+        this.load.audio('clique', 'assets/sons/clique.mp3'); 
+
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
     create() {
 
+
         // Recupera o nome do jogador salvo no registry global do Phaser
         const nome = this.registry.get('nomeJogador') || 'Jogador';
 
         // Fundo do mapa: garante que a imagem preencha a tela inteira sem barras pretas
-        const fundo = this.add.image(this.cameras.main.centerX, this.cameras.main.centerY, 'fundo_mapa');
+        const fundo = this.add.image(this.cameras.main.centerX, this.cameras.main.centerY, 'fundo_mapa3');
         fundo.setDisplaySize(this.cameras.main.width, this.cameras.main.height);
 
         // Barra decorativa do topo: garante que fique acima do fundo e dos níveis
@@ -53,9 +57,10 @@ class TelaTrilhaAvançada extends Phaser.Scene {
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                this.scene.launch('configuracao')
-            });
+            this.scene.stop('configuracao'); 
+            this.scene.launch('configuracao');
 
+            });
         // Botão de voltar > retorna à tela de seleção de dificuldade
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaDificuldade');
@@ -96,8 +101,8 @@ class TelaTrilhaAvançada extends Phaser.Scene {
         // Lógica de desbloqueio e animação
 
         // Índice do nível atual desbloqueado (0 = primeiro nível da sequência)
-        // No futuro pode vir de um banco de dados ou save local
-        this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado') || 0;
+        
+        this.nivelDesbloqueado = this.registry.get('nivelDesbloqueado_avancado') || 0;
 
         // Função para adicionar o efeito de "flutuar" (sobe e desce infinitamente)
         // Usada para indicar visualmente o próximo passo ao jogador
@@ -297,20 +302,21 @@ class TelaTrilhaAvançada extends Phaser.Scene {
         // Botão Continuar: fecha o pop-up e navega para a fase se estiver desbloqueada
         btnContinuar.on('pointerdown', () => {
             fecharPopup(() => {
-                // Só entra na fase se o nível clicado já estiver liberado pela progressão atual
-                if (index <= this.nivelDesbloqueado) {
+                    // Som de clique isolado
                     let permissaoSom = this.registry.get('sfx_ligado');
                     if (permissaoSom !== false) {
-                    this.sound.play('clique');
+                        this.sound.play('clique');
+                    }
+                    
+                    // Mudança de cena e passagem de dados (fora da verificação de som)
                     let ilhaEscolhida = 'ilha' + (index + 1);
-                    // Recupera a dificuldade escolhida antes de montar a cena de perguntas
-                    const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
-                    this.scene.start('contextoFacil', {
+                    const modoSelecionado = this.registry.get('modoDificuldade') || 'avancado';
+                    
+                    this.scene.start('contextoAvancado', {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });
-                }
-                }
+                
             });
         });
 
