@@ -112,6 +112,7 @@ class TelaNome extends Phaser.Scene {
         // Remove a barra quando a cena for passar
         // Como o input é um elemento HTML externo ao Phaser precisamos removê-lo manualmente
         this.events.on('shutdown', () => {
+            this.scale.off('resize', this.resizeListener); // Remove o listener do resize para evitar crash
             if (this.inputNome) {
                 this.inputNome.remove();
                 this.inputNome = null;
@@ -195,11 +196,12 @@ class TelaNome extends Phaser.Scene {
         updateInputPosition();
 
         // Atualiza posição da barra
-        this.scale.on('resize', () => {
-            const newBounds = this.game.canvas.getBoundingClientRect();
-            this.inputNome.style.left = (newBounds.left + posXcentro - 120) + "px";
-            this.inputNome.style.top = (newBounds.top + posYinput) + "px";
-        });
+        // Cria a função numa variável da cena para o shutdown conseguir encontrá-la depois
+        this.resizeListener = () => {
+            if (this.inputNome) updateInputPosition();
+        };
+        // Usa a função criada
+        this.scale.on('resize', this.resizeListener);
 
         // Adiciona a barra no corpo do documento
         document.body.appendChild(this.inputNome);
