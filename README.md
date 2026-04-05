@@ -16,7 +16,7 @@
 - <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Enzo Faria</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
-- <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Peitoza</a> 
+- <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Feitoza</a> 
 - <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
 
 ## 👩‍🏫 Professores:
