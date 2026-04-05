@@ -114,7 +114,7 @@ class TelaDificuldade extends Phaser.Scene {
                         this.cameras.main.fadeOut(700);
 
                         this.cameras.main.once('camerafadeoutcomplete', () => {
-                            this.scene.start('telaTrilha');
+                            this.scene.start('telaTrilhaAvançada');
                         });
                     }
                 });
@@ -159,7 +159,7 @@ class TelaDificuldade extends Phaser.Scene {
                         this.cameras.main.fadeOut(700);
 
                         this.cameras.main.once('camerafadeoutcomplete', () => {
-                            this.scene.start('telaTrilha');
+                            this.scene.start('telaTrilhaIntermediaria');
                         });
                     }
                 });

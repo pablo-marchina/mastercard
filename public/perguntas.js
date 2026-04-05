@@ -58,21 +58,8 @@ const perguntas = {
                     'Esperar é arriscado! Qualquer pessoa pode usar seu saldo enquanto isso.',
                     'Segurança em primeiro lugar! Ao bloquear rápido, seu saldo fica protegido e você pode solicitar uma segunda via.'
                 ]
-            },
-            {
-                fundo: 'iniciante_i1_q5',
-                alternativas: [
-                    'O cartão cria uma dívida negativa e cobra juros por 30 dias.',
-                    'A assinatura só é renovada se houver saldo; se não tiver, o serviço é suspenso.',
-                    'Seus pais recebem uma multa automática no CPF deles.'
-                ],
-                correta: 1,
-                dica: 'Para controlar o dinheiro, você precisa saber exatamente para onde cada centavo vai.',
-                feedback: [
-                    'No pré-pago não existe dívida negativa. Se não tiver saldo, a transação é simplesmente negada.',
-                    'No pré-pago, você só gasta o que carregou. Fique de olho nas assinaturas para não ver seu saldo sumir sozinho!'
-                ]
             }
+
         ],
  
         // Ilha 2
@@ -131,20 +118,6 @@ const perguntas = {
                 feedback: [
                     'Se parece bom demais para ser verdade, provavelmente é golpe! Nunca clique em links suspeitos.',
                     'Correto! Bancos e bandeiras de cartão nunca pedem sua senha ou dados por mensagem. Acesse sempre pelo app oficial.'
-                ]
-            },
-            {
-                fundo: 'iniciante_i2_q5',
-                alternativas: [
-                    'Criar uma Reserva de Emergência guardando uma parte na conta para imprevistos.',
-                    'Gastar tudo em diversão, já que o mês que vem tem mais salário.',
-                    'Emprestar o dinheiro para um amigo que promete devolver com juros.'
-                ],
-                correta: 0,
-                dica: 'Imprevistos acontecem. O que você faria se o celular quebrasse ou ficasse doente sem ter nada guardado?',
-                feedback: [
-                    'Quem guarda, sempre tem! Ter uma reserva é o que te impede de entrar no Cheque Especial quando algo quebra.',
-                    'A Reserva de Emergência é o seu colchão de segurança. É o primeiro passo para a liberdade financeira!'
                 ]
             }
         ],
@@ -207,20 +180,6 @@ const perguntas = {
                     'Você usou o prazo do seu Mastercard a seu favor, enquanto seu dinheiro continuou rendendo na reserva. Isso é inteligência financeira pura!'
                     
                 ]
-            },
-            {
-                fundo: 'iniciante_i3_q5',
-                alternativas: [
-                    'Ter o limite do cartão sempre estourado para mostrar que você consome muito.',
-                    'Pedir um cartão novo em cada banco diferente toda semana.',
-                    'Pagar o valor total das faturas sempre em dia, criando um histórico de confiança.'
-                ],
-                correta: 2,
-                dica: 'O score de crédito é como uma nota escolar: o que demonstra responsabilidade e comprometimento ao longo do tempo?',
-                feedback: [
-                    'Estourar o limite prejudica seu score! O sistema interpreta isso como risco.',
-                    'O seu comportamento hoje dita o seu crédito amanhã! Ser pontual com o cartão abre as portas para seus maiores sonhos.'
-                ]
             }
         ],
  
@@ -280,20 +239,6 @@ const perguntas = {
                 feedback: [
                     'Sacar o investimento desnecessariamente faz você perder os juros que estavam rendendo.',
                     'O tempo é seu aliado! Se o dinheiro investido rende mais do que o custo do parcelamento, você está ganhando.'
-                ]
-            },
-            {
-                fundo: 'iniciante_i4_q5',
-                alternativas: [
-                    'Ignorar as ligações de cobrança e esperar 5 anos para a dívida "caducar".',
-                    'Procurar o banco para negociar, trocando a dívida de juros altos por uma de juros menores.',
-                    'Pegar o cartão de um familiar emprestado para continuar comprando enquanto não paga o seu.'
-                ],
-                correta: 1,
-                dica: 'Qual dessas opções diminui a dívida de verdade em vez de ignorá-la ou aumentá-la?',
-                feedback: [
-                    'Ignorar a dívida não a faz sumir. Os juros continuam crescendo!',
-                    'Negociar não é vergonha, é estratégia! Bancos preferem receber com juros menores do que não receber nada.'
                 ]
             }
         ],
@@ -355,21 +300,8 @@ const perguntas = {
                     'O banco não aumenta parcelas arbitrariamente, mas o desconto direto na fonte já é problema suficiente.',
                     'Cuidado com o dinheiro fácil! O desconto direto no contracheque tira o seu poder de escolha.'
                 ]
-            },
-            {
-                fundo: 'iniciante_i5_q5',
-                alternativas: [
-                    'Deixar todas as suas senhas anotadas em um papel colado na geladeira para qualquer um ver.',
-                    'Esconder o cartão físico dentro de um livro e não contar para ninguém onde está.',
-                    'Fazer um Inventário Financeiro: listar suas contas, cartões e seguros, compartilhando com uma pessoa de extrema confiança.'
-                ],
-                correta: 2,
-                dica: 'Se algo acontecesse com você hoje, sua família saberia como acessar e gerenciar suas finanças?',
-                feedback: [
-                    'Anotar senhas em lugares visíveis é um risco enorme de segurança!',
-                    'Organização é o último ato de amor! Deixar suas finanças claras evita que sua família passe por problemas após a sua partida.'
-                ]
             }
+    
         ]
     },
 
@@ -382,7 +314,6 @@ const perguntas = {
             { fundo: 'intermediario_i1_q2', alternativas: ['D', 'E', 'F'], correta: 1, dica: '', feedback: ['', ''] },
             { fundo: 'intermediario_i1_q3', alternativas: ['G', 'H', 'I'], correta: 1, dica: '', feedback: ['', ''] },
             { fundo: 'intermediario_i1_q4', alternativas: ['J', 'K', 'L'], correta: 2, dica: '', feedback: ['', ''] },
-            { fundo: 'intermediario_i1_q5', alternativas: ['M', 'N', 'O'], correta: 0, dica: '', feedback: ['', ''] }
         ],
 
         // Ilha 2
@@ -411,15 +342,7 @@ const perguntas = {
             { fundo: 'intermediario_i4_q4', alternativas: ['J', 'K', 'L'], correta: 2, dica: '', feedback: ['', ''] },
             { fundo: 'intermediario_i4_q5', alternativas: ['M', 'N', 'O'], correta: 0, dica: '', feedback: ['', ''] }
         ],
-
-        // Ilha 5
-        ilha5: [
-            { fundo: 'intermediario_i5_q1', alternativas: ['A', 'B', 'C'], correta: 0, dica: '', feedback: ['', ''] },
-            { fundo: 'intermediario_i5_q2', alternativas: ['D', 'E', 'F'], correta: 1, dica: '', feedback: ['', ''] },
-            { fundo: 'intermediario_i5_q3', alternativas: ['G', 'H', 'I'], correta: 1, dica: '', feedback: ['', ''] },
-            { fundo: 'intermediario_i5_q4', alternativas: ['J', 'K', 'L'], correta: 2, dica: '', feedback: ['', ''] },
-            { fundo: 'intermediario_i5_q5', alternativas: ['M', 'N', 'O'], correta: 0, dica: '', feedback: ['', ''] },
-        ]
+    
     },
 
     // Perguntas do Nível Avançado
@@ -460,14 +383,5 @@ const perguntas = {
             { fundo: 'avancado_i4_q4', alternativas: ['J', 'K', 'L'], correta: 2, dica: '', feedback: ['', ''] },
             { fundo: 'avancado_i4_q5', alternativas: ['M', 'N', 'O'], correta: 0, dica: '', feedback: ['', ''] }
         ],
-
-        // Ilha 5
-        ilha5: [
-            { fundo: 'avancado_i5_q1', alternativas: ['A', 'B', 'C'], correta: 0, dica: '', feedback: ['', ''] },
-            { fundo: 'avancado_i5_q2', alternativas: ['D', 'E', 'F'], correta: 1, dica: '', feedback: ['', ''] },
-            { fundo: 'avancado_i5_q3', alternativas: ['G', 'H', 'I'], correta: 1, dica: '', feedback: ['', ''] },
-            { fundo: 'avancado_i5_q4', alternativas: ['J', 'K', 'L'], correta: 2, dica: '', feedback: ['', ''] },
-            { fundo: 'avancado_i5_q5', alternativas: ['M', 'N', 'O'], correta: 0, dica: '', feedback: ['', ''] },
-        ]
     }
 };
