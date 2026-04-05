@@ -92,7 +92,7 @@ class TelaCarregamento extends Phaser.Scene {
         this.tweens.add({
             targets: barraProgresso,
             width: 250, // O valor final deve ser igual à largura da barraFundo
-            duration: 1500,
+            duration: 3000,
             ease: 'Linear'
         });
     }
