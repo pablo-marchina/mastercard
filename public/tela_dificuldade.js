@@ -16,6 +16,7 @@ class TelaDificuldade extends Phaser.Scene {
         this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
         this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
         this.load.audio('erro', 'assets/sons/erro.mp3');
+        this.load.audio('clique', 'assets/sons/clique.mp3');
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -224,6 +225,11 @@ class TelaDificuldade extends Phaser.Scene {
         cartaoIniciante.on('pointerdown', () => {
             //Impedir o bug de múltiplos cliques destivando a interatividade
             cartaoIniciante.disableInteractive();
+
+            let permissaoSom = this.registry.get('sfx_ligado');
+            if (permissaoSom !== false) {
+            this.sound.play('clique', { volume: 0.8 });
+            } 
             
             // Salva o modo escolhido no registry para ser usado pela cena de perguntas
             this.registry.set('modoDificuldade', 'iniciante');

@@ -203,7 +203,7 @@ class Configuracao extends Phaser.Scene {
         this.btnSom.on('pointerdown', () => {
             // Inverte o estado
             estadoSom = !estadoSom;
-            
+            let permissaoSom = this.registry.get('sfx_ligado');
             // Salva no registry para as Cenas de Pergunta lerem
             this.registry.set('sfx_ligado', estadoSom);
             

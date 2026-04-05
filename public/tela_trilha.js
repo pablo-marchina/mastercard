@@ -23,6 +23,8 @@ class TelaTrilha extends Phaser.Scene {
         this.load.image('part_04', 'assets/icones_trilha/part_04.png'); // Ícone sinal de mais
         this.load.image('part_05', 'assets/icones_trilha/part_05.png'); // Ícone gráfico
         this.load.image('part_06', 'assets/icones_trilha/part_06.png'); // Ícone porquinho
+        this.load.audio('pop-up', 'assets/sons/pop-up.mp3');
+        this.load.audio('erro', 'assets/sons/erro.mp3');
     }
 
     // Create: monta todos os elementos visuais, animações e eventos da cena
@@ -177,6 +179,10 @@ class TelaTrilha extends Phaser.Scene {
             // Ao clicar no nível, exibe o pop-up com o resumo da ilha
             nivel.on('pointerdown', () => {
                 this.exibirPopupIlha(titulo, descricao, index);
+                let permissaoSom = this.registry.get('sfx_ligado');
+                if (permissaoSom !== false) {
+                this.sound.play('pop-up');
+            } 
             });
 
             return nivel;
@@ -282,6 +288,10 @@ class TelaTrilha extends Phaser.Scene {
         // Botão Fechar: apenas fecha o pop-up e fica na trilha
         btnFechar.on('pointerdown', () => {
             fecharPopup(); // Sem callback: não navega para lugar nenhum
+            let permissaoSom = this.registry.get('sfx_ligado');
+            if (permissaoSom !== false) {
+            this.sound.play('clique');
+            } 
         });
 
         // Botão Continuar: fecha o pop-up e navega para a fase se estiver desbloqueada
@@ -289,6 +299,9 @@ class TelaTrilha extends Phaser.Scene {
             fecharPopup(() => {
                 // Só entra na fase se o nível clicado já estiver liberado pela progressão atual
                 if (index <= this.nivelDesbloqueado) {
+                    let permissaoSom = this.registry.get('sfx_ligado');
+                    if (permissaoSom !== false) {
+                    this.sound.play('clique');
                     let ilhaEscolhida = 'ilha' + (index + 1);
                     // Recupera a dificuldade escolhida antes de montar a cena de perguntas
                     const modoSelecionado = this.registry.get('modoDificuldade') || 'iniciante';
@@ -296,6 +309,7 @@ class TelaTrilha extends Phaser.Scene {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });
+                }
                 }
             });
         });
