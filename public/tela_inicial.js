@@ -70,61 +70,63 @@ class TelaInicial extends Phaser.Scene {
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-        // CORREÇÃO: Limpa o evento global quando  a cena for fechada para evitar memory leak
+
+         // Imagem de background
+        this.add.image(182.5, 300, 'branco').setScale(1);
+        // 1. Limpa o evento global quando a cena for fechada para evitar memory leak
         this.events.on('shutdown', () => {
             this.game.events.off('alterarMusica');
         });
 
-        this.game.events.on('alterarMusica', (estadoLigado) => {
-            if (estadoLigado) {
-                this.musicaBGM.resume(); // ou .play()
-            } else {
-                this.musicaBGM.pause();
-            }
-        });
+        // 2. Verifica se a música já existe no registry (Evita som duplicado ao voltar pra tela)
+        this.musicaBGM = this.registry.get('instanciaMusica');
 
-        // Imagem de background
-        this.add.image(182.5, 300, 'branco').setScale(1);
+        if (!this.musicaBGM) {
+            // Se não existe, cria a música e salva no registry
+            this.musicaBGM = this.sound.add('musica', { loop: true, volume: 0.2 });
+            this.registry.set('instanciaMusica', this.musicaBGM);
+        }
 
-        // Inicializa o registry com o estado padrão (ligado)
+        // 3. Verifica o status da música (padrão é true na primeira vez)
         if (this.registry.get('musica_ligada') === undefined) {
             this.registry.set('musica_ligada', true);
         }
-
         let musicaOn = this.registry.get('musica_ligada');
 
+        // 4. Cria o botão de música com a textura correta
         const btnMusica = this.add.image(300, 70, musicaOn ? 'musica_on' : 'musica_off')
             .setScale(0.7)
             .setInteractive({ useHandCursor: true });
 
-        this.musicaBGM = this.sound.add('musica', { loop: true, volume: 0.2 });
-        this.registry.set('instanciaMusica', this.musicaBGM);
-
+        // 5. Autoplay bloqueado pelo navegador: espera o primeiro clique para tocar
         this.input.once('pointerdown', () => {
             if (musicaOn && !this.musicaBGM.isPlaying) {
                 this.musicaBGM.play();
             }
         });
 
-        // Listener do evento global — agora registrado imediatamente, não só após clique
+        // 6. ÚNICO listener para o evento global de alterar música
         this.game.events.on('alterarMusica', (estadoLigado) => {
             musicaOn = estadoLigado;
-            this.registry.set('musica_ligada', estadoLigado); // Sincroniza o registry
+            this.registry.set('musica_ligada', estadoLigado);
+            
             if (estadoLigado) {
-                this.musicaBGM.resume();
-                btnMusica.setTexture('musica_on').setScale(0.7);
+                // Usa resume() se estiver pausado, ou play() se nunca tocou
+                this.musicaBGM.isPaused ? this.musicaBGM.resume() : this.musicaBGM.play();
+                btnMusica.setTexture('musica_on');
             } else {
                 this.musicaBGM.pause();
-                btnMusica.setTexture('musica_off').setScale(0.7);
+                btnMusica.setTexture('musica_off');
             }
         });
 
-       
+        // 7. Clique no botão de música
         btnMusica.on('pointerdown', () => {
-            musicaOn = !musicaOn;
-            this.registry.set('musica_ligada', musicaOn);
-            this.game.events.emit('alterarMusica', musicaOn); // Emite para sincronizar tudo
+            // Apenas emite o evento global; o listener acima cuida do resto!
+            this.game.events.emit('alterarMusica', !musicaOn);
         });
+
+        
         
         const { width, height } = this.scale;
 
