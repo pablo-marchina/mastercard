@@ -365,7 +365,7 @@ O Masterclass é um jogo de trivia narrativa que conduz o jogador por uma jornad
 
 A narrativa é construída por cenários contextuais apresentados em cards de perguntas escritos em primeira pessoa. Ao responder cada questão, o jogador ocupa o papel de protagonista de sua própria jornada financeira, tomando decisões que afetam um saldo simbólico e desbloqueiam fases subsequentes. Assim, a progressão é condicionada ao desempenho: avançar de trilha requer uma taxa de acerto mínima, sendo direta ou indireta (errar ou pedir dica e depois acertar, ao custo de pontuação reduzida).
 
-O arco completo simula o amadurecimento financeiro de um cidadão brasileiro médio, desde os primeiros contatos com diheiro na adolescência até o planejamento da aposentadoria, passando por desafios padrãos como o primeiro emprego, compras semanais ou até endividamento. 
+O arco completo simula o amadurecimento financeiro de um cidadão brasileiro médio, desde os primeiros contatos com dinheiro na adolescência até o planejamento da aposentadoria, passando por desafios como o primeiro emprego, compras semanais ou até endividamento. 
 
 ## 3.2. Personagens (sprints 2 e 3)
 
