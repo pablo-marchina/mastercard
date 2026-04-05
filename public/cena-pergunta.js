@@ -147,7 +147,7 @@ class CenaPergunta extends Phaser.Scene {
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                this.scene.launch('configuração');
+                this.scene.launch('configuracao');
             });
 
         // Balão decorativo usado como base visual para a fala do Wink

@@ -1,6 +1,6 @@
 class Configuracao extends Phaser.Scene {
     constructor() {
-        super({ key: 'configuração' });
+        super({ key: 'configuracao' });
     }
 
     preload() {

@@ -38,7 +38,7 @@ class TelaDificuldade extends Phaser.Scene {
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                this.scene.launch('configuração')
+                this.scene.launch('configuracao')
         });
 
         const intermediarioImage = this.add.image(0, 0, 'cartao_medio').setScale(0.3);
@@ -188,7 +188,6 @@ class TelaDificuldade extends Phaser.Scene {
         });
 
         // Ícones de navegação (topo e rodapé)
-        this.add.image(40, 45, 'lista').setScale(0.65); // Ícone de menu (canto superior esquerdo)
 
         // Botão de voltar > retorna à tela de inserção de nome
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {

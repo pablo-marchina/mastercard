@@ -53,7 +53,7 @@ class TelaTrilha extends Phaser.Scene {
         this.add.image(40, 45, 'lista').setScale(0.65).setDepth(11)
             .setInteractive({ useHandCursor: true })
             .on('pointerdown', () => {
-                this.scene.launch('configuração')
+                this.scene.launch('configuracao')
             });
 
         // Botão de voltar > retorna à tela de seleção de dificuldade
