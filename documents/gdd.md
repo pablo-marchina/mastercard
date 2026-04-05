@@ -389,7 +389,7 @@ Outra nuance de nosso jogo que busca a inclusão é a plataforma em que ele é j
 
 Dentre as medidas tomadas visando à inclusão, também se destaca a organização e escolha dos elementos da tela. Além de termos organizado o jogo de um modo que ele seja intuitivo de se jogar e proporcione um aprendizado fácil de ser assimilado, que abrange diferentes níveis de conhecimento prévio (Separação por nível “Iniciante”, “Intermediário” e “Avançado”), também nos preocupamos com as cores utilizadas, se atentando ao contraste entre elas, de modo que o texto e os elementos sejam facilmente compreendidos e legíveis em qualquer máquina, independente da sua capacidade de gerar imagem, seguindo princípios de acessibilidade e equidade no design digital.
 
-Por último, algo que planejamos implementar futuramente em nosso jogo são questões de acessibilidade, como um modo daltônico, visando garantir que esse grupo consiga usufruir do jogo de forma plena e, consequentemente, ter sua experiência potencializada.
+Por último, algo que planejamos implementar futuramente em nosso jogo são questões de acessibilidade, como um modo de leitura automática, visando garantir que esse grupo consiga usufruir do jogo de forma plena e, consequentemente, ter sua experiência potencializada.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
@@ -405,11 +405,11 @@ Abaixo estão detalhadas as fases presentes no mapa, que representam os diferent
 
 | Fase | Etapa da Vida | Faixa Etária | Tema das Perguntas e Foco Financeiro | Quantidade de Questões |
 | :--- | :--- | :--- | :--- | :--- |
-| **Fase 1** | Pré-adolescente | 14 a 16 anos | **Pré-pago.** | 3 a 5 questões |
-| **Fase 2** | Final da adolescência | 16 a 19 anos | **Débito.** A última pergunta aborda o dilema de ter ou não cartão de crédito sem ter renda. | 5 questões |
-| **Fase 3** | Jovem adulto | 20 a 40 anos | **Crédito e Mesclado.** Inicia com noções de dívidas para aprofundamento na fase seguinte. | 6+ questões |
-| **Fase 4** | Final da fase adulta | 40 a 65 anos | **Mesclado.** Foco em endividamento. | 6+ questões |
-| **Fase 5** | Pré-aposentadoria e aposentadoria | 65+ anos | **Mesclado.** Foco forte em endividamento e projeto de vida. | 5+ questões |
+| **Fase 1** | Pré-adolescente | 14 a 16 anos | **Pré-pago.** | 4 questões |
+| **Fase 2** | Final da adolescência | 16 a 19 anos | **Débito.** A última pergunta aborda o dilema de ter ou não cartão de crédito sem ter renda. | 4 questões |
+| **Fase 3** | Jovem adulto | 20 a 40 anos | **Crédito e Mesclado.** Inicia com noções de dívidas para aprofundamento na fase seguinte. | 4 questões |
+| **Fase 4** | Final da fase adulta | 40 a 65 anos | **Mesclado.** Foco em endividamento. | 4 questões |
+| **Fase 5** | Pré-aposentadoria e aposentadoria | 65+ anos | **Mesclado.** Foco forte em endividamento e projeto de vida. | 4 questões |
 
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
@@ -425,8 +425,8 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
 * **Progressão e Desbloqueio de Dificuldades (O Mapa):**
     A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
     * **Nível Iniciante:** Desbloqueado por padrão. É o ponto de partida obrigatório para qualquer trilha escolhida.
-    * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante e alcançar um desempenho suficiente por meio do sistema de pontuação.
-    * **Nível Díficil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário com a pontuação necessária.
+    * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante.
+    * **Nível Díficil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário.
 
 * **Navegação Dentro das Fases (Ilhas):**
     * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da fase Pré-adolescente até a Aposentadoria).
@@ -453,6 +453,7 @@ A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeit
 --- | --- | --- | --- | --- | ---
 1 | Quiz Master | Trilha em loop durante a navegação no mapa das Ilhas da Vida (telaTrilha) | Música | BackgroundMusicMaster | https://pixabay.com/pt/music/otimista-quiz-master-382651/
 2 | Game loading (Tela Inicial) | Jingle de abertura ao passar pela loading screen |  SFX | Pixabay | 
+
 **Efeitos sonoros – Interface**
 
 \# | Título | Ocorrência | Tipo | Autor | Link
@@ -494,7 +495,7 @@ O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jo
 
 O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de cards de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos",  evitando o endividamento e desbloqueando níveis de dificuldade superiores (Intermediário e Expert) ao concluir todas as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, sendo uma fase considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
 
-Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que garante a recompensa total. Ele pode utilizar as dicas do robô Wink para facilitar a resposta, porém isso reduz a pontuação pela metade (Amarelo). Caso erre, o jogador perde saldo e fica retido na questão até que, após ler a explicação didática, consiga responder corretamente. Ao final, o sucesso é medido pela conquista dos cartões Mastercard baseados no saldo acumulado e na precisão das decisões financeiras tomadas ao longo da jornada.
+Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que garante a recompensa total. Ele pode utilizar as dicas do robô Wink para facilitar a resposta, porém isso reduz a pontuação pela metade. Caso erre, o jogador perde saldo e fica retido na questão até que, após ler a explicação didática, consiga responder corretamente. Ao final, o sucesso é medido pela conquista dos cartões Mastercard baseados no saldo acumulado e na precisão das decisões financeiras tomadas ao longo da jornada.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
