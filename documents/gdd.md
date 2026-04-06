@@ -149,12 +149,18 @@ Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em
 
 **Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
 
-**Valores:** 
-- Educação como motor de mudança social
-- Inclusão financeira
-- Confiança e segurança
-- Conhecimento aplicado
-- Ensino acessível
+1.2.3. Valores 
+Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
+
+Pragmatismo Educacional (Aprender Fazendo): Acreditamos que a educação financeira se torna mais efetiva quando aplicada. Por isso, priorizamos a simulação de cenários reais de mercado sobre a teoria passiva, transformando o conhecimento em ferramenta de mudança social.
+
+Inclusão pelo Design Simplicado: A complexidade do sistema bancário é traduzida em uma interface intuitiva e acessível. Nosso valor de inclusão garante que a jornada de aprendizado seja democrática, independentemente do nível prévio de instrução do usuário.
+
+Confiança Baseada em Integridade: Como uma solução vinculada ao ecossistema Mastercard, a segurança dos dados e a fidelidade das informações financeiras são inegociáveis, estabelecendo um ambiente seguro para o erro e o aprendizado.
+
+Conhecimento Aplicado e Relevante: Focamos em competências que impactam o dia a dia do usuário  do uso do crédito rotativo à gestão de faturas garantindo que cada sessão de jogo resulte em uma decisão financeira mais inteligente fora dele.
+
+Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
