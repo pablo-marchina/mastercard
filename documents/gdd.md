@@ -927,7 +927,7 @@ O que poderia melhorar? | Adaptar o nível de difculdades
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
 
-**Conlusões:**
+**Conclusões:**
 
 O Masterclass, ao longo das cinco sprints de desenvolvimento, atingiu os objetivos centrais definidos na seção 1 do GDD. O MVP entregue é uma aplicação WebMobile funcional que conduz o jogador por uma jornada financeira simulada nas cinco Ilhas da Vida, com sistema de pontuação simbólica, três níveis de dificuldade progressivos, NPC guia (Wink), feedback didático por questão e suporte a acessibilidade visual (modos para daltonismo). A proposta de democratizar a educação financeira por meio da gamificação foi validada em playtest, com uma média de 8,7.
 
