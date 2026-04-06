@@ -774,18 +774,152 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+As sessões de playtest foram realizadas no dia 1 de Abril de 2026. Os testes ocorreram em formato presencial, permitindo à equipa observar as reações em tempo real. Todos os testes foram executados em dispositivos móveis (smartphones Android e iOS), de forma a simular o ambiente real de uso estipulado nos requisitos técnicos (WebMobile). O tempo médio de cada sessão foi de aproximadamente 10 minutos.
 
-Nome | João Jonas (use nomes fictícios)
+### 5.2.1.1 Teste de Guerrilha
+**Teste 1**
+Nome | Gabriel Lorenzo
 --- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+Email | gabriel.loyola@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual.
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Utilizou, mas não lembrava o nome dele!
+Número de questões respondidas | 25
+Número de acertos | 24
+Número de erros | 1
+Percepção da progressão do jogo | Muito lento
+Pontuação final | 140
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | A oportunidade de aprender mais sobre os cartões da Mastercard e suas funções
+Apresentou dificuldades? | Negativo
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 7, não gosta desse tipo de jogo de quiz e cartões, acha massivo e não da engajamento
+O que poderia melhorar? | No início adicionar instruções de indicativo de clique aqui ou algo do tipo
+
+**Teste 2**
+
+Nome | Miguel Rodrigues 
+--- | ---
+Email | miguel.rodrigues@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Poupança/Investimento, Controle de Gastos/Dívidas, Juro Simples e Compostos, Planejamento de Sonhos/Objetivos 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comandos complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Não percebeu que estava no canto e fornecia dicas
+Número de questões respondidas | 20
+Número de acertos | 20
+Número de erros | 4
+Percepção da progressão do jogo | Ideal
+Pontuação final | 212
+Encontrou bugs? | Sim, encontrou bugs visuais 
+O que gostou no jogo? | Achou interessante, bastante intuitivo e fácil de usar para aprender
+Apresentou dificuldades? | Não
+Achou o jogo com diversidade? | Pouca diversidade 
+Nota geral do jogo | 8, dá para aprender jogando
+O que poderia melhorar? | Sensibilidade alta ao toque nas respostas
+
+**Teste 3**
+Nome | Vitor Lisboa 
+--- | ---
+Email | vitor.lisboa@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Sim
+Número de questões respondidas | 25
+Número de acertos | 25
+Número de erros | 0
+Percepção da progressão do jogo | Ideal
+Pontuação final | 215
+Encontrou bugs? | Sim, encontrou bugs que impediram o progresso
+O que gostou no jogo? | O tema é legal, de ser no celular, o modo daltonismo e o bichinho que da dicas (Wink)
+Apresentou dificuldades? | Tirando os bugs não. Tela para baixo e clcar na alternativa errada 
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 9, gostou do jogo, achou a dinâmica das fases legal porque vai ensinando sem precisar ter muito conhecimento
+O que poderia melhorar? | Resolver os bugs só, colocar trilha sonora além da responsividade aos botões
+
+**Teste 4**
+Nome | Gabriel Leon
+--- | ---
+Email | gabriel.costa@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
+Nìvel de Educação Financeira | 10
+Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dividas, Planejamento de Sonhos/Objetivos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essencias (não explorou comandos complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades 
+Entendeu e utilizou o Wink? | Não, pois não gosta de pedir dicas
+Número de questões respondidas | 25
+Número de acertos | 24
+Número de erros | 1
+Percepção da progressão do jogo | Muito lento
+Pontuação final | 140
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | Acredita que o design está legal e segue a proposta
+Apresentou dificuldades? | Não
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 10, segue bem a proposta
+O que poderia melhorar? | Ser mais rápido e dinâmico 
+
+**Teste 5**
+Nome | Lucas Andrade 
+--- | ---
+Email | lucas.silva@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
+Nìvel de Educação Financeira | 5
+Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Utilizou após errar
+Número de questões respondidas | 5 
+Número de acertos | 4
+Número de erros | 1
+Percepção da progressão do jogo | Ideal
+Pontuação final | 43
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | Gostou das perguntas, estéticas (UX) e interface 
+Apresentou dificuldades? | Texto borrado (Míope) 
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 9, adicionar dinâmicas 
+O que poderia melhorar? | O embaçado dos textos, formatação (barra preta) e adicionar dinâmicas
+
+**Teste 6**
+Nome | Isabela Teixeira 
+--- | ---
+Email | isabela.coldibella@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Não, raramento joga.
+Nìvel de Educação Financeira | 5
+Quais temas financeiros sabe responder | Poupanças/Investimentos, Controle de Gastos/Dívidas 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comands complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades 
+Entendeu e utilizou o Wink? | Perguntou o que é o "Wink", na contextualização de fase, falta explicar antes sobre ele. Viu e não utilizou
+Número de questões respondidas | 21
+Número de acertos | 20
+Número de erros | 1
+Percepção da progressão do jogo | Ideal
+Pontuação final | 123
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil 
+O que gostou no jogo? | Gostou de como o jogo vai ficando mais díficil ao longo do tempo. Mapa bonito e do daltonismo
+Apresentou dificuldades? | Para ler, letra fina e pequena. Contexto do jogo, o objetivo dele. Wink e pontuação não explicados
+Achou o jogo com diversidade? | Pra ela sim, mas não sabe dizer no geral
+Nota geral do jogo | 9 
+O que poderia melhorar? | Adaptar o nível de difculdades
+
+
+
+
+
 
 ### 5.2.2 Melhorias
 
