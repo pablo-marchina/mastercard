@@ -149,12 +149,18 @@ Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em
 
 **Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
 
-**Valores:** 
-- Educação como motor de mudança social
-- Inclusão financeira
-- Confiança e segurança
-- Conhecimento aplicado
-- Ensino acessível
+1.2.3. Valores 
+Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
+
+Pragmatismo Educacional (Aprender Fazendo): Acreditamos que a educação financeira se torna mais efetiva quando aplicada. Por isso, priorizamos a simulação de cenários reais de mercado sobre a teoria passiva, transformando o conhecimento em ferramenta de mudança social.
+
+Inclusão pelo Design Simplicado: A complexidade do sistema bancário é traduzida em uma interface intuitiva e acessível. Nosso valor de inclusão garante que a jornada de aprendizado seja democrática, independentemente do nível prévio de instrução do usuário.
+
+Confiança Baseada em Integridade: Como uma solução vinculada ao ecossistema Mastercard, a segurança dos dados e a fidelidade das informações financeiras são inegociáveis, estabelecendo um ambiente seguro para o erro e o aprendizado.
+
+Conhecimento Aplicado e Relevante: Focamos em competências que impactam o dia a dia do usuário  do uso do crédito rotativo à gestão de faturas garantindo que cada sessão de jogo resulte em uma decisão financeira mais inteligente fora dele.
+
+Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
@@ -787,79 +793,85 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
 
-*Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
+**Conlusões:**
 
-*Relacione os pontos de melhorias evidenciados nos testes com plano de ações para serem implementadas no jogo. O grupo não precisa implementá-las, pode deixar registrado aqui o plano para futuros desenvolvimentos.*
+O Masterclass, ao longo das cinco sprints de desenvolvimento, atingiu os objetivos centrais definidos na seção 1 do GDD. O MVP entregue é uma aplicação WebMobile funcional que conduz o jogador por uma jornada financeira simulada nas cinco Ilhas da Vida, com sistema de pontuação simbólica, três níveis de dificuldade progressivos, NPC guia (Wink), feedback didático por questão e suporte a acessibilidade visual (modos para daltonismo). A proposta de democratizar a educação financeira por meio da gamificação foi validada em playtest, com uma média de 8,7.
 
-*Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
+Entre os pontos fortes do produto final, destacam-se: a forte coerência visual entre o jogo e a identidade da Mastercard; a alta acessibilidade, com os filtros de daltonismo e formato WebMobile, que amplia o alcance para diferentes dispositivos e perfis de usuários; a navegação intuitiva pelas interfaces, facilitando o aprendizado mesmo para jogadores com pouca familiaridade com jogos digitais; e o alto potencial educativo, proporcionado pelas perguntas didáticas, dicas explicativas e feedback imediato.
+
+Por outro lado, alguns pontos fracos foram identificados, como a limitação estrutural do banco de perguntas, atualmente concentrado em um único arquivo estático; o modelo de interação baseado predominantemente em quiz, que pode reduzir o engajamento de determinados perfis de jogadores que preferem experiências mais interativas ou narrativas; e a ausência de maior personalização da experiência do usuário, como trilhas adaptativas ou variação dinâmica de conteúdo conforme o desempenho do jogador.
+
+**Trabalhos futuros:**
+
+A arquitetura atual armazena todas as perguntas, alternativas, dicas e feedbacks em um objeto literal dentro do arquivo `perguntas.js`, carregado estaticamente junto ao jogo. Essa abordagem, enquanto é adequada para um MVP, apresenta limitações críticas de escalabilidade: adicionar novas questões exige edição direta do código-fonte, não há separação entre conteúdo e lógica, e é impossível atualizar o banco de perguntas sem reimplantar o jogo. Uma futura evolução desse sistema é criar um banco de dados com as perguntas. Essa arquitetura viabilizaria funcionalidades como: a atualização das questões em tempo real sem nova implantação, criação de um painel administrativo para que a equipe da Mastercard edite e expanda o banco de perguntas sem intervenção técnica, e personalização das questões com base no perfil de usuário, como status socioeconômico e ocupação. Também permitiria registrar o desempenho individual do jogador entre sessões, permitindo a retomada do progresso e a geração de relatórios de aprendizagem.
+
+O Wink, na sua versão atual, exibe uma dica definida para cada pergunta, além de sua resposta automática para cada alternativa certa ou errada. Essa implementação é funcional, mas limitada para usuários que ainda não entenderam o conteúdo. Uma evolução dessa ferramenta é transformar o Wink em um chat-bot com respostas personalizadas com base na dúvida específica do usuário. Por exemplo: na fase "Jovem Adulto", diante de uma questão sobre crédito rotativo, o jogador poderia perguntar "Por que o rotativo é perigoso?" e receber uma explicação adaptada ao seu momento no jogo, com exemplos numéricos baseados nas taxas reais do Banco Central. Para garantir que o Wink-IA permaneça dentro dos limites pedagógicos do jogo, ou seja, sem responder perguntas fora do escopo financeiro ou revelar diretamente a resposta correta, o modelo seria instruído via prompt de sistema com regras explícitas de comportamento. O histórico de interações do jogador com o Wink (quais questões gerou dúvidas, quais conceitos demandaram mais explicações) também poderia ser registrado no banco de dados descrito anteriormente, gerando dados valiosos para a Mastercard sobre os temas de maior dificuldade entre os usuários.
+
+Ademais, como mencionado na seção 3.2.3, a ausência de personagem fixo é uma decisão inclusiva coerente com o estágio atual do projeto. Em versões futuras, seria implementado um sistema de criação de avatar opcional, acessível na tela de inserção de nome. Assim, o jogador pode personalizar, por exemplo, traços faciais, cabelo e acessórios, tornando sua representação no jogo visualmente próxima de sua identidade real, sem que nenhum padrão seja imposto como default. Esse sistema manteria o caráter inclusivo da experiência ao mesmo tempo em que adicionaria uma camada de expressão individual e pertencimento. Essa opção junto com as perguntas personalizadas pelo banco de dados aproximaria o jogo da vida real, garantindo impactos maiores na saúde financeira de usuários. 
 
 # <a name="c7"></a>7. Referências (sprint 5)
 
-SERASA EXPERIAN. Mapa da Inadimplência e Renegociação de Dívidas no Brasil: Fevereiro 2026. São Paulo, 2026. Disponível em: Mapa de inadimplência e renegociação de dívidas no Brasil da Serasa.. 
+ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. *Você S/A*, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Estatísticas de Juros e Crédito (Relatório Mensal). Brasília, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. 
+BANCO CENTRAL DO BRASIL. Estatísticas monetárias e de crédito. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. Acesso em: 20 fev. 2026.
 
-CETIC.BR. Pesquisa TIC Domicílios 2025/2026: Uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. 
+BANCO CENTRAL DO BRASIL. Pix em números: estatísticas. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 17 fev. 2026.
 
-PGB (Pesquisa Game Brasil). Pesquisa Game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. 
+BANCO CENTRAL DO BRASIL. Relatório de letramento financeiro. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/letramento/relatorio-de-letramento-financeiro.pdf. Acesso em: 20 fev. 2026.
 
-BRAND FINANCE. Banking 500 & Global 500 2026. Londres, 2026. Disponível em: Banking | Reports | Brandirectory. 
+BRAND FINANCE. *Banking 500 & Global 500 2026*. Londres, 2026. Disponível em: https://brandirectory.com/rankings/banking/. Acesso em: 5 mar. 2026.
 
-MARKET.US. Game-Based Learning Market Report (Global Forecast). 2026. Disponível em: https://market.us/report/game-based-learning-market/. 
+CETIC.BR. *Pesquisa TIC domicílios 2025/2026*: uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. Acesso em: 8 mar. 2026.
 
-ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026. <br>
+CONSUMIDOR MODERNO. Educação financeira no Brasil. [S.l.], [2025?]. Disponível em: https://consumidormoderno.com.br/educacao-financeira-brasil/. Acesso em: 15 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Estatísticas monetárias e de crédito. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. Acesso em: 20 fev. 2026. <br>
+DURBIN, Richard. *The Credit Card Competition Act of 2023*: one pager. Washington, D.C., 2023. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf. Acesso em: 20 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Pix em números - Estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 17 fev. 2026. <br>
+ECONSTOR. Working paper. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Relatório de letramento financeiro. Disponível em: https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/letramento/relatorio-de-letramento-financeiro.pdf. Acesso em: 20 fev. 2026. <br>
+ESTUDOS EM DESIGN. Artigo. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026.
 
-CONSUMIDOR MODERNO. Educação financeira no Brasil. Disponível em: https://consumidormoderno.com.br/educacao-financeira-brasil/
-. Acesso em: 15 fev. 2026. <br>
+FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). *Educação financeira*: um jeito mais prático de aprender. Assis, 2023. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026.
 
-DURBIN, Richard. The Credit Card Competition Act of 2023 - One Pager. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf
-. Acesso em: 20 fev. 2026. <br>
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). 72,4% dos brasileiros vivem em famílias com dificuldades para pagar as contas. Rio de Janeiro, [2022]. Disponível em: https://agenciadenoticias.ibge.gov.br/agencia-noticias/noticias/31401-72-4-dos-brasileiros-vivem-em-familias-com-dificuldades-para-pagar-as-contas. Acesso em: 20 fev. 2026.
 
-ECONSTOR. Working paper. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026. <br>
+INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). *Matriz de referência de análise e avaliação de letramento financeiro*: PISA 2021. Brasília, 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026.
 
-ESTUDOS EM DESIGN. Artigo. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026. <br>
+MARKET.US. *Game-based learning market report* (global forecast). [S.l.], 2026. Disponível em: https://market.us/report/game-based-learning-market/. Acesso em: 12 mar. 2026.
 
-FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). Educação financeira: um jeito mais prático de aprender. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026. <br>
+MASTERCARD BRASIL. Emissores parceiros. [S.l.], [2026]. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card/emissores-parceiros.html. Acesso em: 16 fev. 2026.
 
-INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). 72,4% dos brasileiros vivem em famílias com dificuldades para pagar as contas. Disponível em: https://agenciadenoticias.ibge.gov.br/agencia-noticias/noticias/31401-72-4-dos-brasileiros-vivem-em-familias-com-dificuldades-para-pagar-as-contas. Acesso em: 20 fev. 2026. <br>
+NORBR. Payment methods in Brazil. [S.l.], [2025?]. Disponível em: https://norbr.com/library/payworldtour/payment-methods-in-brazil/. Acesso em: 17 fev. 2026.
 
-INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). Matriz de referência de análise e avaliação de letramento financeiro - PISA 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026. <br>
+OABPREV-PR. Endividamento atinge mais de 76% das famílias em 2024 e reforça a falta de educação financeira no país. Curitiba, 2024. Disponível em: https://www.oabprevpr.org.br/noticias/endividamento-atinge-mais-de-76-das-familias-em-2024-e-reforca-a-falta-de-educacao-financeira-no-pais/. Acesso em: 26 fev. 2026.
 
-MASTERCARD BRASIL. Emissores parceiros. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card/emissores-parceiros.html. Acesso em: 16 fev. 2026. <br>
+PGB (PESQUISA GAME BRASIL). *Pesquisa game Brasil 2026*. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. Acesso em: 18 mar. 2026.
 
-NORBR. Payment Methods in Brazil. Disponível em: https://norbr.com/library/payworldtour/payment-methods-in-brazil/. Acesso em: 17 fev. 2026. <br>
+PERIÓDICO REASE. Artigo científico. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026.
 
-OABPREV-PR. Endividamento atinge mais de 76% das famílias em 2024 e reforça a falta de educação financeira no país. Disponível em: https://www.oabprevpr.org.br/noticias/endividamento-atinge-mais-de-76-das-familias-em-2024-e-reforca-a-falta-de-educacao-financeira-no-pais/. Acesso em: 26 fev. 2026. <br>
+PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO PAULO (PUC-SP). Artigo científico - Educação Matemática. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026.
 
-PERIÓDICO REASE. Artigo científico. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026. <br>
+REDALYC. Artigo científico. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026.
 
-PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO PAULO (PUC-SP). Artigo científico - Educação Matemática. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026. <br>
+SCIENCE DIRECT. Artigo científico. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026.
 
-REDALYC. Artigo científico. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026. <br>
+SCIELO BRASIL. Cadernos EBAPE.BR. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/. Acesso em: 20 fev. 2026.
 
-SCIENCE DIRECT. Artigo científico. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026. <br>
+SCIELO BRASIL. Revista de Administração Pública (RAP). Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
 
-SCIELO BRASIL. Cadernos EBAPE.BR. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/?format=html&lang=pt. Acesso em: 20 fev. 2026. <br>
+SERASA EXPERIAN. *Mapa da inadimplência e renegociação de dívidas no Brasil*: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-de-dividas-no-brasil/. Acesso em: 3 mar. 2026.
 
-SCIELO BRASIL. Revista de Administração Pública (RAP). Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/?format=html&lang=pt. Acesso em: 24 fev. 2026. <br>
+SOCIEDADE BRASILEIRA DE COMPUTAÇÃO (SBC). ERIES - Artigo. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026.
 
-SOCIEDADE BRASILEIRA DE COMPUTAÇÃO (SBC). ERIES - Artigo. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026. <br>
+STATISTA. Visa, Mastercard and American Express: statistics & facts. [S.l.], 2026. Disponível em: https://www.statista.com/topics/13029/visa-mastercard-and-american-express/#topicOverview. Acesso em: 18 fev. 2026.
 
-STATISTA. Visa, Mastercard and American Express - statistics & facts. Disponível em: https://www.statista.com/topics/13029/visa-mastercard-and-american-express/#topicOverview. Acesso em: 18 fev. 2026. <br>
+UNIVERSIDADE DE BRASÍLIA (UnB). *Design de jogos*. Brasília: PPG Design UnB, 2024. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026.
 
-UNIVERSIDADE DE BRASÍLIA (UnB). Design de Jogos - livro completo. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026. <br>
+UNIVERSIDADE DE SÃO PAULO (USP). Falta de planejamento financeiro é o principal motivo de endividamento das novas gerações. São Paulo, [2022]. Disponível em: https://jornal.usp.br/atualidades/falta-de-planejamento-financeiro-e-o-principal-motivo-de-endividamento-das-novas-geracoes/. Acesso em: 20 fev. 2026.
 
-UNIVERSIDADE DE SÃO PAULO (USP). Falta de planejamento financeiro é o principal motivo de endividamento das novas gerações. Disponível em: https://jornal.usp.br/atualidades/falta-de-planejamento-financeiro-e-o-principal-motivo-de-endividamento-das-novas-geracoes/. Acesso em: 20 fev. 2026. <br>
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE (UFRN). Dissertação/Tese. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026.
 
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE (UFRN). Dissertação/Tese. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026. <br>
-
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL (UFRGS). RENOTE - Revista Novas Tecnologias na Educação. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026. <br>
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL (UFRGS). RENOTE - Revista Novas Tecnologias na Educação. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026.
 
 # <a name="c8"></a>Anexos
 
