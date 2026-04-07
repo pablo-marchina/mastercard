@@ -510,8 +510,8 @@ Nesta seção, é descrita a modelagem matemática e a implementação em códig
 
 Os elementos animados são as duas metades da logo do jogo, que partem de posições opostas da tela e convergem para o centro durante a abertura da tela inicial.
 
-* `this.logoAnim1` — [linha 85 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L85)
-* `this.logoAnim2` — [linha 86 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L86)
+* `this.logoAnim1` — elemento que parte do canto inferior esquerdo [linha 85 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L85)
+* `this.logoAnim2` — elemento que parte do canto superior direito[linha 86 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L86)
 
 <img src="assets/animMatElem.png">
 
@@ -621,40 +621,58 @@ y(t)  = 50 + 51 * t²
 
 ### 3.8.4. Implementação em código e saídas do console
 
-A lógica de animação é executada no método `update()` a cada frame, enquanto `this.tempo < this.duracao`. O tempo acumulado é incrementado via delta do Phaser: `this.tempo += delta / 1000`.
-
-A seguir, o trecho correspondente ao `this.logoAnim1` ([linhas 19–26 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L19)):
+A lógica de animação é executada no método `update()` a cada frame. O tempo acumulado é incrementado de forma fixa a **1/60 s por frame**, assumindo a taxa padrão de 60 FPS do Phaser — diferente de uma abordagem baseada em `delta`, esse método mantém a animação determinística independentemente de variações de framerate:
+ 
+```js
+// Em update():
+if (this.movimento) {
+    this.tempo += 1 / 60;
+ 
+    this.movimentoLogo(this.logoAnim1, this.tempo);
+    this.movimentoLogo(this.logoAnim2, this.tempo);
+ 
+    if (this.tempo >= this.duracao) {
+        this.movimento = false;
+        this.tempo = 0;
+        this.logoAnim1.setVisible(false);
+        this.logoAnim2.setVisible(false);
+    }
+}
+```
+ 
+Dentro de `movimentoLogo(elemento, t)`, o trecho correspondente ao `this.logoAnim1`:
 ```js
 // Eixo x — MU: velocidade constante
-const vx = (xf - xi) / this.duracao;
-const posX = xi + vx * this.tempo;
-
+const vx = (xf - xi) / tempoTotal;
+const posX = xi + vx * t;
+ 
 // Eixo y — MUV com v0 = 0: aceleração constante
-const ay = (2 * (yf - yi)) / (this.duracao ** 2);
-const vy = ay * this.tempo;
-const posY = yi + (ay * (this.tempo ** 2)) / 2;
-
+const ay = (2 * (yf - yi)) / (tempoTotal ** 2);
+const vy = ay * t;
+const posY = yi + (ay * (t ** 2)) / 2;
+ 
 // Atualiza a posição do elemento gráfico na tela
-this.logoAnim1.setPosition(posX, posY);
-
+elemento.x = posX;
+elemento.y = posY;
+ 
 // Impressão a cada frame para verificação e validação da modelagem
-console.log(`[MU  | logoAnim1] t=${this.tempo.toFixed(3)}s | Vx=${vx.toFixed(3)} px/s | x=${posX.toFixed(3)} px`);
-console.log(`[MUV | logoAnim1] t=${this.tempo.toFixed(3)}s | ay=${ay.toFixed(3)} px/s² | vy=${vy.toFixed(3)} px/s | y=${posY.toFixed(3)} px`);
+console.log("Logo animada inferior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
+console.log("Logo animada inferior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
 ```
-
-O mesmo padrão é aplicado ao `this.logoAnim2` ([linhas 43–50 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L43)).
-
+ 
+O mesmo padrão é aplicado ao `this.logoAnim2`, com o label `"Logo animada superior"`.
+ 
 **Exemplo de saída esperada no console** (primeiros e último frames de `this.logoAnim1`):
 ```
-[MU  | logoAnim1] t=0.016s | Vx=143.750 px/s | x=-107.700 px
-[MUV | logoAnim1] t=0.016s | ay=-98.000 px/s² | vy=-1.568 px/s | y=449.987 px
-[MU  | logoAnim1] t=0.033s | Vx=143.750 px/s | x=-105.256 px
-[MUV | logoAnim1] t=0.033s | ay=-98.000 px/s² | vy=-3.234 px/s | y=449.947 px
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -107.604...
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -1.633... | Posição = 449.986...
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -105.208...
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -3.266... | Posição = 449.945...
 ...
-[MU  | logoAnim1] t=2.000s | Vx=143.750 px/s | x=177.500 px
-[MUV | logoAnim1] t=2.000s | ay=-98.000 px/s² | vy=-196.000 px/s | y=254.000 px
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = 177.5
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 ```
-
+ 
 Ao final da animação (`t = T = 2s`), os valores coincidem exatamente com as posições finais definidas (`xf = 177,5 px` e `yf = 254 px`), validando a modelagem implementada.
 
 ### 3.8.5. Referências
