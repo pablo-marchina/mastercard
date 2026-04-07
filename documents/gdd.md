@@ -945,7 +945,11 @@ Ademais, como mencionado na seção 3.2.3, a ausência de personagem fixo é uma
 
 # <a name="c7"></a>7. Referências (sprint 5)
 
-ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. *Você S/A*, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
+ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
+
+ANDRADE, Samiya H. K.; KOMATI, Karin Satie; SILVA, Emmanuel Marques; BORTOLON, Patricia Maria. O uso de jogos na educação financeira: uma revisão sistemática. In: ESCOLA REGIONAL DE INFORMÁTICA DO ESPÍRITO SANTO (ERI-ES), Espírito Santo, 2025. Anais [...]. Porto Alegre: Sociedade Brasileira de Computação, 2025. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026.
+
+BALLIESTER REIS, Thereza; KAMAU, Vincent Mugo. Are low-income workers financially irresponsible? Analysing financial literacy and over-indebtedness in Nairobi. Critical Perspectives on Accounting, [S.l.], 2025. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026.
 
 BANCO CENTRAL DO BRASIL. Estatísticas monetárias e de crédito. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. Acesso em: 20 fev. 2026.
 
@@ -953,25 +957,38 @@ BANCO CENTRAL DO BRASIL. Pix em números: estatísticas. Brasília, [2026]. Disp
 
 BANCO CENTRAL DO BRASIL. Relatório de letramento financeiro. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/letramento/relatorio-de-letramento-financeiro.pdf. Acesso em: 20 fev. 2026.
 
-BRAND FINANCE. *Banking 500 & Global 500 2026*. Londres, 2026. Disponível em: https://brandirectory.com/rankings/banking/. Acesso em: 5 mar. 2026.
+BORGES NETO, Alcides Coelho; VICTER, Eline das Flores. Educação financeira, a ferramenta de inclusão no ensino de jovens e adultos para construção de um futuro seguro: uma revisão de literatura. Revista Ibero-Americana de Humanidades, Ciências e Educação — REASE, São Paulo, v. 9, n. 2, 2023. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026.
 
-CETIC.BR. *Pesquisa TIC domicílios 2025/2026*: uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. Acesso em: 8 mar. 2026.
+BRAND FINANCE. Banking 500 & Global 500 2026. Londres, 2026. Disponível em: https://brandirectory.com/rankings/banking/. Acesso em: 5 mar. 2026.
+
+BRASIL ESCOLA. Introdução à cinemática. Disponível em:
+https://brasilescola.uol.com.br/fisica/introducao-cinematica.htm. Acesso em: 21 mar. 2026. 
+
+CARVALHO, Flávia de Oliveira; FRAGELLI, Ricardo Ramos; SILVA, Tiago Barros Ponte e. Desafios financeiros: design de jogo de educação financeira para as escolas públicas. Estudos em Design, Rio de Janeiro, v. 25, n. 1, 2020. DOI: 10.35522/eed.v25i1.436. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026.
+
+CETIC.BR. Pesquisa TIC domicílios 2025/2026: uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. Acesso em: 8 mar. 2026.
 
 CONSUMIDOR MODERNO. Educação financeira no Brasil. [S.l.], [2025?]. Disponível em: https://consumidormoderno.com.br/educacao-financeira-brasil/. Acesso em: 15 fev. 2026.
 
-DURBIN, Richard. *The Credit Card Competition Act of 2023*: one pager. Washington, D.C., 2023. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf. Acesso em: 20 fev. 2026.
+CORDEIRO, N. J. N.; COSTA, M. G. V.; SILVA, M. N. da. Educação financeira no Brasil: uma perspectiva panorâmica. Ensino da Matemática em Debate, São Paulo, v. 5, n. 1, p. 69–84, 2018. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026.
 
-ECONSTOR. Working paper. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
+DE CASTRO TEIXEIRA JUNIOR, Rodrigo et al. Finance Game: um jogo de apoio à educação financeira. RENOTE — Revista Novas Tecnologias na Educação, Porto Alegre, v. 13, n. 1, 2015. DOI: 10.22456/1679-1916.57663. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026.
 
-ESTUDOS EM DESIGN. Artigo. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026.
+DURBIN, Richard. The Credit Card Competition Act of 2023: one pager. Washington, D.C., 2023. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf. Acesso em: 20 fev. 2026.
 
-FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). *Educação financeira*: um jeito mais prático de aprender. Assis, 2023. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026.
+FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). Educação financeira: um jeito mais prático de aprender. Assis, 2023. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026.
+
+GREATTI, Ligia; SELA, Vilma Meurer. Atuação das cooperativas de crédito no processo de inclusão financeira no Brasil. Enfoque: Reflexão Contábil, Maringá, v. 40, n. 3, 2021. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026.
+
+HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de física: mecânica. 12. ed. Rio de Janeiro: LTC, 2023. Acesso em: 21 mar. 2026. 
 
 INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). 72,4% dos brasileiros vivem em famílias com dificuldades para pagar as contas. Rio de Janeiro, [2022]. Disponível em: https://agenciadenoticias.ibge.gov.br/agencia-noticias/noticias/31401-72-4-dos-brasileiros-vivem-em-familias-com-dificuldades-para-pagar-as-contas. Acesso em: 20 fev. 2026.
 
-INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). *Matriz de referência de análise e avaliação de letramento financeiro*: PISA 2021. Brasília, 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026.
+INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). Matriz de referência de análise e avaliação de letramento financeiro: PISA 2021. Brasília, 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026.
 
-MARKET.US. *Game-based learning market report* (global forecast). [S.l.], 2026. Disponível em: https://market.us/report/game-based-learning-market/. Acesso em: 12 mar. 2026.
+MARKET.US. Game-based learning market report (global forecast). [S.l.], 2026. Disponível em: https://market.us/report/game-based-learning-market/. Acesso em: 12 mar. 2026.
+
+MARQUES, Lucas José Garcia. Inclusão financeira no Brasil: o papel da transformação digital dos serviços financeiros na democratização do sistema bancário brasileiro. 2025. Trabalho de Conclusão de Curso (Bacharelado em Ciências Econômicas) — Universidade Federal do Rio Grande do Norte, Natal, 2025. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026.
 
 MASTERCARD BRASIL. Emissores parceiros. [S.l.], [2026]. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card/emissores-parceiros.html. Acesso em: 16 fev. 2026.
 
@@ -979,33 +996,21 @@ NORBR. Payment methods in Brazil. [S.l.], [2025?]. Disponível em: https://norbr
 
 OABPREV-PR. Endividamento atinge mais de 76% das famílias em 2024 e reforça a falta de educação financeira no país. Curitiba, 2024. Disponível em: https://www.oabprevpr.org.br/noticias/endividamento-atinge-mais-de-76-das-familias-em-2024-e-reforca-a-falta-de-educacao-financeira-no-pais/. Acesso em: 26 fev. 2026.
 
-PGB (PESQUISA GAME BRASIL). *Pesquisa game Brasil 2026*. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. Acesso em: 18 mar. 2026.
+PGB (PESQUISA GAME BRASIL). Pesquisa game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. Acesso em: 18 mar. 2026.
 
-PERIÓDICO REASE. Artigo científico. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026.
+RIBEIRO, Cristina Tauaf. Agenda em políticas públicas: a estratégia de educação financeira no Brasil à luz do modelo de múltiplos fluxos. Cadernos EBAPE.BR, Rio de Janeiro, 2020. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/. Acesso em: 20 fev. 2026.
 
-PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO PAULO (PUC-SP). Artigo científico - Educação Matemática. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026.
+SAVOIA, José Roberto Ferreira; SAITO, André Taue; SANTANA, Flávia de Angelis. Paradigmas da educação financeira no Brasil. Revista de Administração Pública — RAP, Rio de Janeiro, v. 41, n. 6, p. 1121–1141, nov./dez. 2007. Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
 
-REDALYC. Artigo científico. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026.
-
-SCIENCE DIRECT. Artigo científico. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026.
-
-SCIELO BRASIL. Cadernos EBAPE.BR. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/. Acesso em: 20 fev. 2026.
-
-SCIELO BRASIL. Revista de Administração Pública (RAP). Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
-
-SERASA EXPERIAN. *Mapa da inadimplência e renegociação de dívidas no Brasil*: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-de-dividas-no-brasil/. Acesso em: 3 mar. 2026.
-
-SOCIEDADE BRASILEIRA DE COMPUTAÇÃO (SBC). ERIES - Artigo. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026.
+SERASA EXPERIAN. Mapa da inadimplência e renegociação de dívidas no Brasil: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-e-dividas-no-brasil/. Acesso em: 3 mar. 2026.
 
 STATISTA. Visa, Mastercard and American Express: statistics & facts. [S.l.], 2026. Disponível em: https://www.statista.com/topics/13029/visa-mastercard-and-american-express/#topicOverview. Acesso em: 18 fev. 2026.
 
-UNIVERSIDADE DE BRASÍLIA (UnB). *Design de jogos*. Brasília: PPG Design UnB, 2024. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026.
+UNIVERSIDADE DE BRASÍLIA (UnB). Design de jogos. Brasília: PPG Design UnB, 2024. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026.
 
 UNIVERSIDADE DE SÃO PAULO (USP). Falta de planejamento financeiro é o principal motivo de endividamento das novas gerações. São Paulo, [2022]. Disponível em: https://jornal.usp.br/atualidades/falta-de-planejamento-financeiro-e-o-principal-motivo-de-endividamento-das-novas-geracoes/. Acesso em: 20 fev. 2026.
 
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE (UFRN). Dissertação/Tese. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026.
-
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL (UFRGS). RENOTE - Revista Novas Tecnologias na Educação. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026.
+WAMALWA, Peter; RUGIRI, Irene W.; LAULER, Julienne. Digital credit, financial literacy and household indebtedness. KBA Centre for Research on Financial Markets and Policy Working Paper Series, n. 38. Nairobi, 2019. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
 
 # <a name="c8"></a>Anexos
 
