@@ -19,31 +19,31 @@ class ContextoAvancado extends Phaser.Scene {
 
         // Dados de contexto para cada ilha: título, subtítulo e texto explicativo
         // Para alterar o conteúdo de uma ilha, basta editar aqui
-        const conteudoPorIlha = {
+       const conteudoPorIlha = {
             ilha1: {
-                titulo: 'Seus pais te entregam um envelope com as cores da Mastercard: é o seu primeiro Cartão Pré-pago.',
-                subtitulo: 'Você receberá sua mesada e terá que aprender a equilibrar seus desejos.',
-                explicacao: 'Cada escolha sua deixará o Wink mais orgulhoso ou mais atento!'
+                titulo: 'Você iniciou sua jornada como empreendedor e freelancer!',
+                subtitulo: 'O capital é o seu bem mais precioso e qualquer erro pode custar o seu projeto.',
+                explicacao: 'Use o Mastercard Pré-pago como blindagem de risco para separar seus investimentos do seu sustento pessoal.'
             },
             ilha2: {
-                titulo: 'Você conquistou sua vaga como Jovem Aprendiz e o seu primeiro salário acabou de cair na conta.',
-                subtitulo: 'Com o novo Cartão de Débito Mastercard no bolso, você sente o poder da independência real. Mas a vida adulta chega rápido com escolhas difíceis.',
-                explicacao: 'O Wink está de olho para ver se você vai dominar o seu salário ou deixar que ele domine você.'
+                titulo: 'Seu fluxo de caixa agora movimenta grandes valores e decisões reais.',
+                subtitulo: 'Com o Cartão de Débito Mastercard, você gerencia a liquidez imediata do seu negócio e vida pessoal.',
+                explicacao: 'O jogo aqui é maximizar rendimentos e garantir que cada saída seja uma decisão estratégica de investimento.'
             },
             ilha3: {
-                titulo: 'A vida adulta chegou com tudo! Agora você tem responsabilidades reais.',
-                subtitulo: 'O banco te enviou o seu primeiro Cartão de Crédito Mastercard, um novo passo na sua jornada financeira.',
-                explicacao: 'Entre faturas que chegam, pontos que acumulam e o seu Score que sobe ou desce, o Wink te guiará nessa aventura.'
+                titulo: 'O banco reconheceu seu sucesso e liberou o Cartão de Crédito Mastercard.',
+                subtitulo: 'Para você, o crédito é uma alavanca para construir patrimônio e escalar seus resultados.',
+                explicacao: 'Domine a engenharia financeira: use o prazo do banco para crescer enquanto seu capital rende juros compostos.'
             },
             ilha4: {
-                titulo: 'Você chegou ao topo da montanha! Nesta fase, o foco é proteger tudo o que você construiu.',
-                subtitulo: 'Seu Cartão Mastercard evoluiu com você, tornando-se um verdadeiro escudo.',
-                explicacao: 'Você agora gerencia não apenas o seu dinheiro, mas planeja grandes reformas mantendo seus investimentos rendendo.'
+                titulo: 'Seu patrimônio atingiu um nível que exige blindagem e proteção de elite.',
+                subtitulo: 'Com o Mastercard Platinum, você acessa seguros avançados contra riscos e golpes sofisticados.',
+                explicacao: 'É hora de planejar o futuro e ensinar a próxima geração a cuidar do legado que você construiu.'
             },
             ilha5: {
-                titulo: 'Você venceu a corrida! Agora, você possui o ativo mais valioso de todos: o Tempo.',
-                subtitulo: 'Após décadas de trabalho e uso inteligente do seu Cartão Mastercard, chegou a hora de colher os frutos.',
-                explicacao: 'Esta fase é sobre proteger seu legado com segurança, garantindo um futuro estável para a próxima geração.'
+                titulo: 'Você chegou ao topo da pirâmide! O mundo agora é o seu quintal.',
+                subtitulo: 'Seu Mastercard Black é um passaporte para experiências globais e otimização de alta performance.',
+                explicacao: 'Foque em seguros internacionais de elite e no networking que apenas ambientes Priceless podem proporcionar.'
             },
         };
 

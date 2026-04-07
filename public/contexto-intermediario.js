@@ -19,33 +19,33 @@ class ContextoIntermediario extends Phaser.Scene {
 
         // Dados de contexto para cada ilha: título, subtítulo e texto explicativo
         // Para alterar o conteúdo de uma ilha, basta editar aqui
-        const conteudoPorIlha = {
-            ilha1: {
-                titulo: 'Seus pais te entregam um envelope com as cores da Mastercard: é o seu primeiro Cartão Pré-pago.',
-                subtitulo: 'Você receberá sua mesada e terá que aprender a equilibrar seus desejos.',
-                explicacao: 'Cada escolha sua deixará o Wink mais orgulhoso ou mais atento!'
+    const conteudoPorIlha = {
+                ilha1: {
+                    titulo: 'Sua primeira mesada digital chegou! A adolescência é o ponto de partida da sua liberdade.',
+                    subtitulo: 'O desafio é aprender a não gastar tudo no primeiro dia e entender que cada escolha tem um custo.',
+                    explicacao: 'Cuidar do próprio dinheiro é o primeiro passo para crescer.'
+                },
+                ilha2: {
+                    titulo: 'Primeiro emprego, grandes conquistas! Agora você é um jovem adulto com cartão de débito.',
+                    subtitulo: 'Suas escolhas agora impactam seu saldo real. É hora de equilibrar boletos e momentos de lazer.',
+                    explicacao: 'Gestão consciente é o segredo para a independência financeira.'
+                },
+                ilha3: {
+                    titulo: 'Vida adulta e metas maiores. O crédito é seu aliado para mobiliar a casa ou viajar o mundo.',
+                    subtitulo: 'Nesta fase, o jogo muda: você usa o crédito com sabedoria para manter suas reservas rendendo.',
+                    explicacao: 'Inteligência estratégica para construir o seu patrimônio.'
+                },
+                ilha4: {
+                    titulo: 'Auge da carreira e maturidade! Com Black ou Platinum, você protege o que mais importa.',
+                    subtitulo: 'Seu foco agora é o conforto da família, segurança em viagens e aproveitar benefícios exclusivos.',
+                    explicacao: 'O sucesso é colher os privilégios de uma vida bem planejada.'
+                },
+                ilha5: {
+                titulo: 'A liberdade total é sua! Você atingiu o nível onde o dinheiro trabalha para o seu estilo de vida.',
+                subtitulo: 'Mais que compras, agora você investe em experiências inesquecíveis e em deixar sua marca no mundo.',
+                explicacao: 'Viver o presente com a tranquilidade de quem dominou todas as etapas do jogo.'
             },
-            ilha2: {
-                titulo: 'Você conquistou sua vaga como Jovem Aprendiz e o seu primeiro salário acabou de cair na conta.',
-                subtitulo: 'Com o novo Cartão de Débito Mastercard no bolso, você sente o poder da independência real. Mas a vida adulta chega rápido com escolhas difíceis.',
-                explicacao: 'O Wink está de olho para ver se você vai dominar o seu salário ou deixar que ele domine você.'
-            },
-            ilha3: {
-                titulo: 'A vida adulta chegou com tudo! Agora você tem responsabilidades reais.',
-                subtitulo: 'O banco te enviou o seu primeiro Cartão de Crédito Mastercard, um novo passo na sua jornada financeira.',
-                explicacao: 'Entre faturas que chegam, pontos que acumulam e o seu Score que sobe ou desce, o Wink te guiará nessa aventura.'
-            },
-            ilha4: {
-                titulo: 'Você chegou ao topo da montanha! Nesta fase, o foco é proteger tudo o que você construiu.',
-                subtitulo: 'Seu Cartão Mastercard evoluiu com você, tornando-se um verdadeiro escudo.',
-                explicacao: 'Você agora gerencia não apenas o seu dinheiro, mas planeja grandes reformas mantendo seus investimentos rendendo.'
-            },
-            ilha5: {
-                titulo: 'Você venceu a corrida! Agora, você possui o ativo mais valioso de todos: o Tempo.',
-                subtitulo: 'Após décadas de trabalho e uso inteligente do seu Cartão Mastercard, chegou a hora de colher os frutos.',
-                explicacao: 'Esta fase é sobre proteger seu legado com segurança, garantindo um futuro estável para a próxima geração.'
-            },
-        };
+        }
 
         // Recupera o conteúdo da ilha atual, com fallback para ilha1 se não encontrar
         const conteudo = conteudoPorIlha[this.ilha] || conteudoPorIlha['ilha1'];
