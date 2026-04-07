@@ -60,7 +60,7 @@ Inserida neste contexto, a Mastercard opera como uma organização de tecnologia
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-1.1.1.1.1. Ameaça de Novos Entrantes: Baixa
+**Ameaça de Novos Entrantes: Baixa**
 
 A ameaça é limitada por barreiras de entrada estruturais e econômicas massivas. A escala global da Mastercard (220 países) cria um efeito de rede onde o valor da bandeira aumenta proporcionalmente ao número de usuários e estabelecimentos, desestimulando novos players.
 
@@ -68,7 +68,7 @@ Barreiras de Capital e Regulatórias: Exige investimentos vultosos em infraestru
 
 Valor de Marca: Em 2025, a marca foi avaliada em $22,4 bilhões (Brand Finance). A confiança acumulada por décadas em um mercado consolidado por gigantes (Visa, Mastercard, Elo) torna a entrada de novos concorrentes de rede improvável e de alto risco.
 
-1.1.1.1.2. Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta
+**Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
 
 A força dos substitutos é o principal vetor de pressão competitiva, impulsionada pela desintermediação tecnológica.
 
@@ -78,7 +78,7 @@ Open Finance e Criptoativos: O avanço do Open Banking facilita pagamentos diret
 
 Fator de Retenção: A ameaça é mitigada pela aceitação global universal e pela padronização de segurança que os substitutos locais ainda não replicam totalmente em escala mundial.
 
-1.1.1.1.3. Poder de Barganha dos Fornecedores: Baixo
+ **Poder de Barganha dos Fornecedores: Baixo**
 
 A Mastercard detém alta dominância sobre sua cadeia de suprimentos devido à sua escala e estratégia de verticalização.
 
@@ -86,7 +86,7 @@ Desenvolvimento Interno: Segundo Michael Fraccaro (CHRO), 60% dos projetos são 
 
 Diversificação: O porte global da empresa permite a fragmentação de contratos de infraestrutura digital e cibersegurança, impedindo que um único fornecedor exerça pressão sobre as margens da companhia.
 
-1.1.1.1.4. Poder de Barganha dos Clientes: Moderado
+**Poder de Barganha dos Clientes: Moderado**
 
 O poder de barganha é assimétrico e depende do volume transacionado e do perfil do cliente.
 
@@ -94,7 +94,7 @@ Bancos Emissores: Possuem alto poder, pois podem migrar portfólios para concorr
 
 Adquirentes e Comerciantes: Possuem poder moderado a baixo, dada a necessidade crítica de aceitar a bandeira para não perder vendas. No entanto, pressões legislativas como o Credit Card Competition Act e o custo operacional das taxas (US$187,2 bi em 2025, via Statista) têm fortalecido a busca por alternativas e negociações de taxas de intercâmbio.
 
-1.1.1.1.5. Rivalidade entre Concorrentes: Alta
+**Rivalidade entre Concorrentes: Alta**
 
 A rivalidade é intensa e centrada em inovação e diferenciação tecnológica.
 
@@ -106,10 +106,10 @@ Corrida Tecnológica: A competição exige investimentos constantes em tokeniza�
 
 <img src="assets/image.png">
 
-1.1.2. Matriz SWOT
+**Matriz SWOT**
 A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, bem como as oportunidades e ameaças externas do mercado de educação financeira gamificada em 2026.
 
-1.1.2.1. Forças (Strengths)
+**Forças (Strengths)**
 Credibilidade Global da Marca: Reconhecimento internacional e liderança no mercado brasileiro (~60%), com marca avaliada em $22,4 bilhões (Brand Finance, 2025).
 
 Capacidade de Integração B2B: Rede consolidada com grandes emissores (Itaú, Bradesco, Nubank, etc.), facilitando a escalabilidade do projeto via instituições financeiras.
@@ -118,14 +118,14 @@ Expertise Tecnológica: Capacidade de integrar simulações de operações reais
 
 Consistência de Branding: Identidade visual sólida que gera confiança e retenção, essencial para produtos que lidam com simulação financeira.
 
-1.1.2.2. Fraquezas (Weaknesses)
+**Fraquezas (Weaknesses)**
 Dependência de Intermediários (Modelo B2B): A necessidade de adesão dos bancos emissores para oferecer recompensas reais (cashback/pontos) limita a autonomia direta sobre o usuário final.
 
 Distanciamento do Consumidor Final (B2C): Como a Mastercard não emite cartões diretamente, a promoção do jogo depende de parcerias políticas e regulatórias com terceiros.
 
 Complexidade na Conversão de Benefícios: Dificuldade em integrar sistemas de fidelidade (como o Mastercard Surpreenda) de forma nativa e automática em plataformas de terceiros.
 
-1.1.2.3. Oportunidades (Opportunities)
+**Oportunidades (Opportunities)**
 Lacuna de Educação Financeira: 40% dos brasileiros possuem baixo conhecimento financeiro (FEBRABAN), criando uma demanda massiva por ferramentas de alfabetização.
 
 Tendência de Gamificação: Crescimento do mercado de Game-Based Learning, com 72% dos jovens apresentando maior engajamento em formatos interativos (Market.us, 2026).
@@ -134,7 +134,7 @@ Combate à Inadimplência: O alto índice de atrasos no crédito rotativo (>60%)
 
 Diferenciação Competitiva: Espaço para uma plataforma que una profundidade técnica e simulação imersiva, superando modelos puramente pedagógicos ou simplistas.
 
-1.1.2.4. Ameaças (Threats)
+**Ameaças (Threats)**
 Desintermediação pelo Pix (A2A): A dominância dos pagamentos instantâneos pode reduzir o interesse do público em aprender as mecânicas específicas de cartões e bandeiras.
 
 Concorrência de Fintechs Nativas: Programas educativos de players B2C (como C6 Experience e Nunos) que já possuem milhões de usuários ativos em suas interfaces.
