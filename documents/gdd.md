@@ -774,18 +774,152 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+As sessões de playtest foram realizadas no dia 1 de Abril de 2026. Os testes ocorreram em formato presencial, permitindo à equipa observar as reações em tempo real. Todos os testes foram executados em dispositivos móveis (smartphones Android e iOS), de forma a simular o ambiente real de uso estipulado nos requisitos técnicos (WebMobile). O tempo médio de cada sessão foi de aproximadamente 10 minutos.
 
-Nome | João Jonas (use nomes fictícios)
+### 5.2.1.1 Teste de Guerrilha
+**Teste 1**
+Nome | Gabriel Lorenzo
 --- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+Email | gabriel.loyola@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual.
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Utilizou, mas não lembrava o nome dele!
+Número de questões respondidas | 25
+Número de acertos | 24
+Número de erros | 1
+Percepção da progressão do jogo | Muito lento
+Pontuação final | 140
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | A oportunidade de aprender mais sobre os cartões da Mastercard e suas funções
+Apresentou dificuldades? | Negativo
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 7, não gosta desse tipo de jogo de quiz e cartões, acha massivo e não da engajamento
+O que poderia melhorar? | No início adicionar instruções de indicativo de clique aqui ou algo do tipo
+
+**Teste 2**
+
+Nome | Miguel Rodrigues 
+--- | ---
+Email | miguel.rodrigues@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Poupança/Investimento, Controle de Gastos/Dívidas, Juro Simples e Compostos, Planejamento de Sonhos/Objetivos 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comandos complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Não percebeu que estava no canto e fornecia dicas
+Número de questões respondidas | 20
+Número de acertos | 20
+Número de erros | 4
+Percepção da progressão do jogo | Ideal
+Pontuação final | 212
+Encontrou bugs? | Sim, encontrou bugs visuais 
+O que gostou no jogo? | Achou interessante, bastante intuitivo e fácil de usar para aprender
+Apresentou dificuldades? | Não
+Achou o jogo com diversidade? | Pouca diversidade 
+Nota geral do jogo | 8, dá para aprender jogando
+O que poderia melhorar? | Sensibilidade alta ao toque nas respostas
+
+**Teste 3**
+Nome | Vitor Lisboa 
+--- | ---
+Email | vitor.lisboa@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador casual
+Nìvel de Educação Financeira | 8
+Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Sim
+Número de questões respondidas | 25
+Número de acertos | 25
+Número de erros | 0
+Percepção da progressão do jogo | Ideal
+Pontuação final | 215
+Encontrou bugs? | Sim, encontrou bugs que impediram o progresso
+O que gostou no jogo? | O tema é legal, de ser no celular, o modo daltonismo e o bichinho que da dicas (Wink)
+Apresentou dificuldades? | Tirando os bugs não. Tela para baixo e clcar na alternativa errada 
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 9, gostou do jogo, achou a dinâmica das fases legal porque vai ensinando sem precisar ter muito conhecimento
+O que poderia melhorar? | Resolver os bugs só, colocar trilha sonora além da responsividade aos botões
+
+**Teste 4**
+Nome | Gabriel Leon
+--- | ---
+Email | gabriel.costa@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
+Nìvel de Educação Financeira | 10
+Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dividas, Planejamento de Sonhos/Objetivos
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essencias (não explorou comandos complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades 
+Entendeu e utilizou o Wink? | Não, pois não gosta de pedir dicas
+Número de questões respondidas | 25
+Número de acertos | 24
+Número de erros | 1
+Percepção da progressão do jogo | Muito lento
+Pontuação final | 140
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | Acredita que o design está legal e segue a proposta
+Apresentou dificuldades? | Não
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 10, segue bem a proposta
+O que poderia melhorar? | Ser mais rápido e dinâmico 
+
+**Teste 5**
+Nome | Lucas Andrade 
+--- | ---
+Email | lucas.silva@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
+Nìvel de Educação Financeira | 5
+Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
+Conseguiu progredir no jogo? | Sim, sem dificuldades
+Entendeu e utilizou o Wink? | Utilizou após errar
+Número de questões respondidas | 5 
+Número de acertos | 4
+Número de erros | 1
+Percepção da progressão do jogo | Ideal
+Pontuação final | 43
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil
+O que gostou no jogo? | Gostou das perguntas, estéticas (UX) e interface 
+Apresentou dificuldades? | Texto borrado (Míope) 
+Achou o jogo com diversidade? | Sim
+Nota geral do jogo | 9, adicionar dinâmicas 
+O que poderia melhorar? | O embaçado dos textos, formatação (barra preta) e adicionar dinâmicas
+
+**Teste 6**
+Nome | Isabela Teixeira 
+--- | ---
+Email | isabela.coldibella@sou.inteli.edu.br
+Já possuía experiência prévia com games? | Não, raramento joga.
+Nìvel de Educação Financeira | 5
+Quais temas financeiros sabe responder | Poupanças/Investimentos, Controle de Gastos/Dívidas 
+Conseguiu iniciar o jogo? | Sim
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comands complexos)
+Conseguiu progredir no jogo? | Sim, sem dificuldades 
+Entendeu e utilizou o Wink? | Perguntou o que é o "Wink", na contextualização de fase, falta explicar antes sobre ele. Viu e não utilizou
+Número de questões respondidas | 21
+Número de acertos | 20
+Número de erros | 1
+Percepção da progressão do jogo | Ideal
+Pontuação final | 123
+Encontrou bugs? | Não, conseguiu jogar com facilidade e afirmou ser fácil 
+O que gostou no jogo? | Gostou de como o jogo vai ficando mais díficil ao longo do tempo. Mapa bonito e do daltonismo
+Apresentou dificuldades? | Para ler, letra fina e pequena. Contexto do jogo, o objetivo dele. Wink e pontuação não explicados
+Achou o jogo com diversidade? | Pra ela sim, mas não sabe dizer no geral
+Nota geral do jogo | 9 
+O que poderia melhorar? | Adaptar o nível de difculdades
+
+
+
+
+
 
 ### 5.2.2 Melhorias
 
@@ -793,7 +927,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
 
-**Conlusões:**
+**Conclusões:**
 
 O Masterclass, ao longo das cinco sprints de desenvolvimento, atingiu os objetivos centrais definidos na seção 1 do GDD. O MVP entregue é uma aplicação WebMobile funcional que conduz o jogador por uma jornada financeira simulada nas cinco Ilhas da Vida, com sistema de pontuação simbólica, três níveis de dificuldade progressivos, NPC guia (Wink), feedback didático por questão e suporte a acessibilidade visual (modos para daltonismo). A proposta de democratizar a educação financeira por meio da gamificação foi validada em playtest, com uma média de 8,7.
 
@@ -811,7 +945,11 @@ Ademais, como mencionado na seção 3.2.3, a ausência de personagem fixo é uma
 
 # <a name="c7"></a>7. Referências (sprint 5)
 
-ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. *Você S/A*, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
+ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
+
+ANDRADE, Samiya H. K.; KOMATI, Karin Satie; SILVA, Emmanuel Marques; BORTOLON, Patricia Maria. O uso de jogos na educação financeira: uma revisão sistemática. In: ESCOLA REGIONAL DE INFORMÁTICA DO ESPÍRITO SANTO (ERI-ES), Espírito Santo, 2025. Anais [...]. Porto Alegre: Sociedade Brasileira de Computação, 2025. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026.
+
+BALLIESTER REIS, Thereza; KAMAU, Vincent Mugo. Are low-income workers financially irresponsible? Analysing financial literacy and over-indebtedness in Nairobi. Critical Perspectives on Accounting, [S.l.], 2025. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026.
 
 BANCO CENTRAL DO BRASIL. Estatísticas monetárias e de crédito. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito. Acesso em: 20 fev. 2026.
 
@@ -819,25 +957,38 @@ BANCO CENTRAL DO BRASIL. Pix em números: estatísticas. Brasília, [2026]. Disp
 
 BANCO CENTRAL DO BRASIL. Relatório de letramento financeiro. Brasília, [2026]. Disponível em: https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/letramento/relatorio-de-letramento-financeiro.pdf. Acesso em: 20 fev. 2026.
 
-BRAND FINANCE. *Banking 500 & Global 500 2026*. Londres, 2026. Disponível em: https://brandirectory.com/rankings/banking/. Acesso em: 5 mar. 2026.
+BORGES NETO, Alcides Coelho; VICTER, Eline das Flores. Educação financeira, a ferramenta de inclusão no ensino de jovens e adultos para construção de um futuro seguro: uma revisão de literatura. Revista Ibero-Americana de Humanidades, Ciências e Educação — REASE, São Paulo, v. 9, n. 2, 2023. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026.
 
-CETIC.BR. *Pesquisa TIC domicílios 2025/2026*: uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. Acesso em: 8 mar. 2026.
+BRAND FINANCE. Banking 500 & Global 500 2026. Londres, 2026. Disponível em: https://brandirectory.com/rankings/banking/. Acesso em: 5 mar. 2026.
+
+BRASIL ESCOLA. Introdução à cinemática. Disponível em:
+https://brasilescola.uol.com.br/fisica/introducao-cinematica.htm. Acesso em: 21 mar. 2026. 
+
+CARVALHO, Flávia de Oliveira; FRAGELLI, Ricardo Ramos; SILVA, Tiago Barros Ponte e. Desafios financeiros: design de jogo de educação financeira para as escolas públicas. Estudos em Design, Rio de Janeiro, v. 25, n. 1, 2020. DOI: 10.35522/eed.v25i1.436. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026.
+
+CETIC.BR. Pesquisa TIC domicílios 2025/2026: uso de tecnologias de informação e comunicação no Brasil. São Paulo, 2026. Disponível em: https://cetic.br/pt/pesquisa/domicilios/. Acesso em: 8 mar. 2026.
 
 CONSUMIDOR MODERNO. Educação financeira no Brasil. [S.l.], [2025?]. Disponível em: https://consumidormoderno.com.br/educacao-financeira-brasil/. Acesso em: 15 fev. 2026.
 
-DURBIN, Richard. *The Credit Card Competition Act of 2023*: one pager. Washington, D.C., 2023. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf. Acesso em: 20 fev. 2026.
+CORDEIRO, N. J. N.; COSTA, M. G. V.; SILVA, M. N. da. Educação financeira no Brasil: uma perspectiva panorâmica. Ensino da Matemática em Debate, São Paulo, v. 5, n. 1, p. 69–84, 2018. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026.
 
-ECONSTOR. Working paper. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
+DE CASTRO TEIXEIRA JUNIOR, Rodrigo et al. Finance Game: um jogo de apoio à educação financeira. RENOTE — Revista Novas Tecnologias na Educação, Porto Alegre, v. 13, n. 1, 2015. DOI: 10.22456/1679-1916.57663. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026.
 
-ESTUDOS EM DESIGN. Artigo. Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/436. Acesso em: 20 fev. 2026.
+DURBIN, Richard. The Credit Card Competition Act of 2023: one pager. Washington, D.C., 2023. Disponível em: https://www.durbin.senate.gov/imo/media/doc/The%20Credit%20Card%20Competition%20Act%20of%202023%20-%20one-pager.pdf. Acesso em: 20 fev. 2026.
 
-FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). *Educação financeira*: um jeito mais prático de aprender. Assis, 2023. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026.
+FUNDAÇÃO EDUCACIONAL DO MUNICÍPIO DE ASSIS (FEMA). Educação financeira: um jeito mais prático de aprender. Assis, 2023. Disponível em: https://www.fema.edu.br/wp-content/uploads/2023/08/EDUCAC%CC%A7A%CC%83O_FINANCEIRA__UM_JEITO_MAIS_PRA%CC%81TICO_DE_APRENDER.pdf. Acesso em: 20 fev. 2026.
+
+GREATTI, Ligia; SELA, Vilma Meurer. Atuação das cooperativas de crédito no processo de inclusão financeira no Brasil. Enfoque: Reflexão Contábil, Maringá, v. 40, n. 3, 2021. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026.
+
+HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de física: mecânica. 12. ed. Rio de Janeiro: LTC, 2023. Acesso em: 21 mar. 2026. 
 
 INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). 72,4% dos brasileiros vivem em famílias com dificuldades para pagar as contas. Rio de Janeiro, [2022]. Disponível em: https://agenciadenoticias.ibge.gov.br/agencia-noticias/noticias/31401-72-4-dos-brasileiros-vivem-em-familias-com-dificuldades-para-pagar-as-contas. Acesso em: 20 fev. 2026.
 
-INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). *Matriz de referência de análise e avaliação de letramento financeiro*: PISA 2021. Brasília, 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026.
+INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO TEIXEIRA (INEP). Matriz de referência de análise e avaliação de letramento financeiro: PISA 2021. Brasília, 2021. Disponível em: https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_superior/matriz_de_referencia_de_analise_e_de_avaliacao_de_letramento_financeiro_pisa_2021.pdf. Acesso em: 20 fev. 2026.
 
-MARKET.US. *Game-based learning market report* (global forecast). [S.l.], 2026. Disponível em: https://market.us/report/game-based-learning-market/. Acesso em: 12 mar. 2026.
+MARKET.US. Game-based learning market report (global forecast). [S.l.], 2026. Disponível em: https://market.us/report/game-based-learning-market/. Acesso em: 12 mar. 2026.
+
+MARQUES, Lucas José Garcia. Inclusão financeira no Brasil: o papel da transformação digital dos serviços financeiros na democratização do sistema bancário brasileiro. 2025. Trabalho de Conclusão de Curso (Bacharelado em Ciências Econômicas) — Universidade Federal do Rio Grande do Norte, Natal, 2025. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026.
 
 MASTERCARD BRASIL. Emissores parceiros. [S.l.], [2026]. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card/emissores-parceiros.html. Acesso em: 16 fev. 2026.
 
@@ -845,33 +996,21 @@ NORBR. Payment methods in Brazil. [S.l.], [2025?]. Disponível em: https://norbr
 
 OABPREV-PR. Endividamento atinge mais de 76% das famílias em 2024 e reforça a falta de educação financeira no país. Curitiba, 2024. Disponível em: https://www.oabprevpr.org.br/noticias/endividamento-atinge-mais-de-76-das-familias-em-2024-e-reforca-a-falta-de-educacao-financeira-no-pais/. Acesso em: 26 fev. 2026.
 
-PGB (PESQUISA GAME BRASIL). *Pesquisa game Brasil 2026*. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. Acesso em: 18 mar. 2026.
+PGB (PESQUISA GAME BRASIL). Pesquisa game Brasil 2026. São Paulo: SX Group, 2026. Disponível em: https://www.pesquisagamebrasil.com.br/. Acesso em: 18 mar. 2026.
 
-PERIÓDICO REASE. Artigo científico. Disponível em: https://periodicorease.pro.br/rease/article/view/8619. Acesso em: 24 fev. 2026.
+RIBEIRO, Cristina Tauaf. Agenda em políticas públicas: a estratégia de educação financeira no Brasil à luz do modelo de múltiplos fluxos. Cadernos EBAPE.BR, Rio de Janeiro, 2020. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/. Acesso em: 20 fev. 2026.
 
-PONTIFÍCIA UNIVERSIDADE CATÓLICA DE SÃO PAULO (PUC-SP). Artigo científico - Educação Matemática. Disponível em: https://revistas.pucsp.br/emd/article/view/36841. Acesso em: 20 fev. 2026.
+SAVOIA, José Roberto Ferreira; SAITO, André Taue; SANTANA, Flávia de Angelis. Paradigmas da educação financeira no Brasil. Revista de Administração Pública — RAP, Rio de Janeiro, v. 41, n. 6, p. 1121–1141, nov./dez. 2007. Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
 
-REDALYC. Artigo científico. Disponível em: https://www.redalyc.org/journal/3071/307169275002/307169275002.pdf. Acesso em: 20 fev. 2026.
-
-SCIENCE DIRECT. Artigo científico. Disponível em: https://www.sciencedirect.com/science/article/pii/S104523542500036X. Acesso em: 20 fev. 2026.
-
-SCIELO BRASIL. Cadernos EBAPE.BR. Disponível em: https://www.scielo.br/j/cebape/a/kNmkwXDdW3LZSsPn7PjmYfg/. Acesso em: 20 fev. 2026.
-
-SCIELO BRASIL. Revista de Administração Pública (RAP). Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
-
-SERASA EXPERIAN. *Mapa da inadimplência e renegociação de dívidas no Brasil*: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-de-dividas-no-brasil/. Acesso em: 3 mar. 2026.
-
-SOCIEDADE BRASILEIRA DE COMPUTAÇÃO (SBC). ERIES - Artigo. Disponível em: https://sol.sbc.org.br/index.php/eries/article/view/38231. Acesso em: 20 fev. 2026.
+SERASA EXPERIAN. Mapa da inadimplência e renegociação de dívidas no Brasil: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-e-dividas-no-brasil/. Acesso em: 3 mar. 2026.
 
 STATISTA. Visa, Mastercard and American Express: statistics & facts. [S.l.], 2026. Disponível em: https://www.statista.com/topics/13029/visa-mastercard-and-american-express/#topicOverview. Acesso em: 18 fev. 2026.
 
-UNIVERSIDADE DE BRASÍLIA (UnB). *Design de jogos*. Brasília: PPG Design UnB, 2024. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026.
+UNIVERSIDADE DE BRASÍLIA (UnB). Design de jogos. Brasília: PPG Design UnB, 2024. Disponível em: https://ppgdesign.unb.br/wp-content/uploads/2024/08/livro-design-jogos-completo-pq.pdf. Acesso em: 20 fev. 2026.
 
 UNIVERSIDADE DE SÃO PAULO (USP). Falta de planejamento financeiro é o principal motivo de endividamento das novas gerações. São Paulo, [2022]. Disponível em: https://jornal.usp.br/atualidades/falta-de-planejamento-financeiro-e-o-principal-motivo-de-endividamento-das-novas-geracoes/. Acesso em: 20 fev. 2026.
 
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE (UFRN). Dissertação/Tese. Disponível em: https://repositorio.ufrn.br/server/api/core/bitstreams/7c6429c8-28bf-432d-b59a-63b95ce59409/content. Acesso em: 20 fev. 2026.
-
-UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL (UFRGS). RENOTE - Revista Novas Tecnologias na Educação. Disponível em: https://seer.ufrgs.br/renote/article/view/57663. Acesso em: 20 fev. 2026.
+WAMALWA, Peter; RUGIRI, Irene W.; LAULER, Julienne. Digital credit, financial literacy and household indebtedness. KBA Centre for Research on Financial Markets and Policy Working Paper Series, n. 38. Nairobi, 2019. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
 
 # <a name="c8"></a>Anexos
 

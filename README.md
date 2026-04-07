@@ -14,7 +14,7 @@
 - <a href="https://www.linkedin.com/in/dg-lopes/">Davi Lopes</a>
 - <a href="https://www.linkedin.com/in/lucas-daddazio/">Lucas D'Addazio</a>
 - <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Enzo Faria</a> 
+- <a href="https://www.linkedin.com/in/enzo-c-a221b23b3/">Enzo Faria</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
 - <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Feitoza</a> 
 - <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
@@ -31,9 +31,14 @@
 
 ## 📜 Descrição
 
-*Descreva seu projeto (até 600 palavras)*
+O projeto "Masterclass" é um jogo digital educativo desenvolvido pelo grupo Masterminds em parceria com a Mastercard, com o propósito central de combater um desafio latente no cenário econômico brasileiro: a baixa literacia financeira. Com a rápida inclusão de milhões de pessoas no sistema financeiro nacional, abrangendo especialmente jovens, trabalhadores informais e pequenos empreendedores, surgiu um descompasso alarmante. Muitos destes novos usuários passaram a ter acesso a linhas de crédito, cartões e ferramentas bancárias sem o devido preparo para compreender conceitos fundamentais, como taxas de juros, inflação e planejamento básico. Diante deste cenário de vulnerabilidade ao endividamento, o Masterclass nasce como uma solução inovadora, transformando o aprendizado financeiro, frequentemente considerado árduo ou teórico, em uma experiência dinâmica e imersiva.
 
-*Inclua o link para o jogo aqui*
+Enquadrado no gênero de trívia narrativa e desenvolvido de forma otimizada para plataformas WebMobile (Single-player), o jogo coloca o usuário como o grande protagonista da sua própria história financeira. O enredo é estruturado em torno da "Jornada da Vida", um caminho composto por cinco ilhas temáticas que representam diferentes fases cronológicas do jogador, desde a juventude até o momento da aposentadoria. Em cada uma destas ilhas, o jogador é confrontado com situações do cotidiano e dilemas reais que exigem tomadas de decisão focadas no uso consciente de cartões de crédito, débito e pré-pago. Esta estrutura narrativa foi cuidadosamente desenhada para gerar uma forte identificação cultural e demográfica, refletindo os verdadeiros desafios socioeconômicos enfrentados pela população.
+
+A mecânica principal baseia-se na simulação de causa e consequência através de um sistema de progressão condicional. Cada escolha financeira feita pelo jogador impacta diretamente o seu saldo simbólico dentro do jogo. Acertos e decisões responsáveis impulsionam o progresso e aumentam o saldo, enquanto os erros abrem espaço para um momento de correção pedagógica. É neste ponto que o jogo introduz o personagem "Wink", um NPC mentor que fornece feedback didático imediato. Este ecossistema cria um ambiente seguro para falhas (safe-to-fail), permitindo que o usuário experimente as severas consequências de um mau planejamento, como o acúmulo de juros rotativos, mas sem sofrer qualquer punição ou risco financeiro no mundo real.
+
+
+https://graduacao.pages.git.inteli.edu.br/2026-1a/t24/g04
 
 
 ## 📁 Estrutura de pastas
