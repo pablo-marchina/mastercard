@@ -488,15 +488,19 @@ O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e
 ## 3.7. Mecânicas do jogo (sprint 3)
 
 O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. Abaixo estão detalhadas as formas de controle e as consequências de cada comando:
+ 
 | Comando | Ação do Jogador | Consequência no Jogo |
 | :--- | :--- | :--- |
 | **Toque Simples (Tap)** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
-| **Seleção de Alternativa** | Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo (R$), funcionalidade que será implementada na programação; se incorreta, fica vermelho e exibe o feedback educativo. |
-| **Pop-up de Feedback** | Ler o pop-up exibido após a resposta. | Se incorreta, exibe explicação didática e botão para tentar novamente, com scroll para visualização simultânea da questão e das alternativas. Se correta, exibe parabenização e botão de próxima pergunta. Cliques na área externa ao pop-up são bloqueados.
-| **Acionamento do Wink** | Tocar no NPC Wink antes de responder. | Exibe uma dica contextual sobre a questão. O acerto após uso da dica resulta em metade da pontuação do acerto direto.
-| **Tela de Contexto** | Tocar no botão "Continuar" na tela de contexto da fase. | Situa o jogador no momento da vida correspondente à fase e redireciona para a tela da trilha.
-| **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Carrega a fase correspondente à idade/etapa financeira, desde que a anterior tenha sido concluída. |
-| **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres para definir o nome do usuário no perfil. |
+| **Seleção de Alternativa** | Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo de acordo com a regra de pontuação (+R$ 10, +R$ 5 ou +R$ 3); se incorreta, fica vermelho, a câmera faz um efeito de tremida (shake) e exibe o pop-up de feedback educativo. Após fechar o pop-up, o botão errado tem o tint removido, permitindo nova tentativa. |
+| **Pop-up de Feedback** | Ler o pop-up exibido após a resposta. | Se incorreta, exibe explicação didática e botão "OK" para tentar novamente, com scroll da câmera para visualização simultânea da questão e das alternativas. Se correta, exibe parabenização com o texto de feedback positivo e botão de próxima pergunta. Cliques na área externa ao pop-up são bloqueados. |
+| **Cooldown de tentativa** | Aguardar após um erro ou após acionar a dica. | Após uma resposta errada ou uso da dica, as alternativas ficam bloqueadas por 500 ms. Cliques durante esse período são ignorados silenciosamente, sem feedback visual extra. |
+| **Acionamento do Wink** | Tocar no NPC Wink antes de responder. | Exibe um pop-up de dica contextual sobre a questão. O uso da dica marca reduz a recompensa para +R$ 5 caso o jogador acerte sem errar em seguida. O Wink também exibe frases aleatórias de encorajamento que se alternam a cada 8 segundos via tween de fade. |
+| **Tela de Contexto** | Tocar no botão "Continuar" na tela de contexto da fase (ContextoFacil). | Situa o jogador no momento da vida correspondente à ilha (ex.: "Você acaba de completar 14 anos e ganhou seu primeiro cartão pré-pago") e redireciona para a cena de perguntas, passando a ilha e o modo. |
+| **Navegação no Mapa** | Tocar nas "Ilhas da Vida" no mapa principal. | Abre um pop-up com o resumo da ilha. O botão "Continuar" do pop-up carrega a fase correspondente se ela já estiver desbloquead, o botão "Fechar" retorna ao mapa sem navegar. |
+| **Inserção de Dados** | Tocar na caixa de texto e usar o teclado virtual. | Permite a entrada de caracteres (máx. 15) para definir o nome do usuário. O campo é um elemento HTML sobreposto ao canvas, com posição recalculada dinamicamente a cada evento de redimensionamento da janela. |
+| **Menu de Configurações** | Tocar no ícone de lista (≡) no canto superior esquerdo de qualquer tela. | Abre a cena `Configuração` como modal sobreposto ao jogo. O jogador pode editar o nome de perfil, ativar/desativar música e efeitos sonoros (botões preparados, integração de áudio pendente para próxima sprint) e alternar entre quatro modos de acessibilidade para daltonismo (Normal, Protanopia, Deuteranopia e Tritanopia), aplicando filtros CSS diretamente no canvas do jogo. |
+| **Botão "Créditos"** | Tocar no botão "Créditos" na tela inicial. | Navega para a tela de créditos, que lista os integrantes do grupo e possui botão de retorno à tela inicial. |
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
