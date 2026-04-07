@@ -37,7 +37,6 @@
 
 <br>
 
-
 # <a name="c1"></a>1. Introdução (sprints 1 a 4)
 
 ## 1.1. Plano Estratégico do Projeto
@@ -61,11 +60,13 @@ Além disso, o rápido avanço do Open Banking viabiliza pagamentos account-to-a
 
 Embora esses substitutos ampliem a concorrência e pressionem o volume transacionado em cartões, a Mastercard e outras bandeiras ainda mantêm forte relevância devido à sua ampla aceitação global, segurança e padronização mundial. 
 
+
 **1.1.1.1.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
 
 O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Portanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
 
 Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
+
 
 **1.1.1.1.4. Análise do Poder de Barganha dos Clientes: Moderado**
 
@@ -78,6 +79,7 @@ Esse poder tende a se ampliar diante de propostas legislativas como o Credit Car
 Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As taxas pagas às redes de pagamento atingiram aproximadamente US$187,2 bilhões no último ano (Statista, Dezembro 2025), configurando-se como o segundo maior custo operacional do varejo. Considerando que as taxas de intercâmbio normalmente variam entre 2% e 3% do valor da transação (Banco Central do Brasil, Janeiro 2026), mesmo reduções aparentemente pequenas produzem impactos financeiros relevantes quando aplicadas a grandes volumes de vendas.
 
 A substituição completa da bandeira para os clientes da Mastercard implicaria elevados custos operacionais, riscos tecnológicos e possíveis perdas de aceitação no mercado global. Dessa forma, embora o poder de barganha dos clientes esteja em ascensão, ele permanece moderado, dada a escala e a relevância estratégica da rede Mastercard.
+
 
 **1.1.1.1.5. Análise da Rivalidade entre os Concorrentes Existentes: Alta**
 
@@ -96,39 +98,28 @@ A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, 
 **Forças (Strengths)**
 
 - Credibilidade Global da Marca: Reconhecimento internacional e liderança no mercado brasileiro (~60%), com marca avaliada em $22,4 bilhões (Brand Finance, 2025).
-
 - Capacidade de Integração B2B: Rede consolidada com grandes emissores (Itaú, Bradesco, Nubank, etc.), facilitando a escalabilidade do projeto via instituições financeiras.
-
 - Expertise Tecnológica: Capacidade de integrar simulações de operações reais (empréstimos, faturas, limites) à mecânica do jogo, aumentando o realismo educativo.
-
 - Consistência de Branding: Identidade visual sólida que gera confiança e retenção, essencial para produtos que lidam com simulação financeira.
 
 **Fraquezas (Weaknesses)**
 
 - Dependência de Intermediários (Modelo B2B): A necessidade de adesão dos bancos emissores para oferecer recompensas reais (cashback/pontos) limita a autonomia direta sobre o usuário final.
-
 - Distanciamento do Consumidor Final (B2C): Como a Mastercard não emite cartões diretamente, a promoção do jogo depende de parcerias políticas e regulatórias com terceiros.
-
 - Complexidade na Conversão de Benefícios: Dificuldade em integrar sistemas de fidelidade (como o Mastercard Surpreenda) de forma nativa e automática em plataformas de terceiros.
 
 **Oportunidades (Opportunities)**
 
 - Lacuna de Educação Financeira: 40% dos brasileiros possuem baixo conhecimento financeiro (FEBRABAN), criando uma demanda massiva por ferramentas de alfabetização.
-
 - Tendência de Gamificação: Crescimento do mercado de Game-Based Learning, com 72% dos jovens apresentando maior engajamento em formatos interativos (Market.us, 2026).
-
 - Combate à Inadimplência: O alto índice de atrasos no crédito rotativo (>60%) justifica o investimento em soluções que promovam hábitos saudáveis de uso de cartão.
-
 - Diferenciação Competitiva: Espaço para uma plataforma que una profundidade técnica e simulação imersiva, superando modelos puramente pedagógicos ou simplistas.
 
 **Ameaças (Threats)**
 
 - Desintermediação pelo Pix (A2A): A dominância dos pagamentos instantâneos pode reduzir o interesse do público em aprender as mecânicas específicas de cartões e bandeiras.
-
 - Concorrência de Fintechs Nativas: Programas educativos de players B2C (como C6 Experience e Nunos) que já possuem milhões de usuários ativos em suas interfaces.
-
 - Risco de Rejeição a "Marketing Velado": Percepção do público jovem de que a iniciativa é um incentivo ao consumo/endividamento em vez de uma ferramenta educacional imparcial.
-
 - Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em cenários que exigem esforço conceitual e técnico aplicado, frente a jogos puramente casuais.
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
@@ -137,18 +128,19 @@ A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, 
 
 **Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
 
-1.2.3. Valores 
-Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
+**Valores:**
 
-Pragmatismo Educacional (Aprender Fazendo): Acreditamos que a educação financeira se torna mais efetiva quando aplicada. Por isso, priorizamos a simulação de cenários reais de mercado sobre a teoria passiva, transformando o conhecimento em ferramenta de mudança social.
+- Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
 
-Inclusão pelo Design Simplicado: A complexidade do sistema bancário é traduzida em uma interface intuitiva e acessível. Nosso valor de inclusão garante que a jornada de aprendizado seja democrática, independentemente do nível prévio de instrução do usuário.
+- Pragmatismo Educacional (Aprender Fazendo): Acreditamos que a educação financeira se torna mais efetiva quando aplicada. Por isso, priorizamos a simulação de cenários reais de mercado sobre a teoria passiva, transformando o conhecimento em ferramenta de mudança social.
 
-Confiança Baseada em Integridade: Como uma solução vinculada ao ecossistema Mastercard, a segurança dos dados e a fidelidade das informações financeiras são inegociáveis, estabelecendo um ambiente seguro para o erro e o aprendizado.
+- Inclusão pelo Design Simplicado: A complexidade do sistema bancário é traduzida em uma interface intuitiva e acessível. Nosso valor de inclusão garante que a jornada de aprendizado seja democrática, independentemente do nível prévio de instrução do usuário.
 
-Conhecimento Aplicado e Relevante: Focamos em competências que impactam o dia a dia do usuário  do uso do crédito rotativo à gestão de faturas garantindo que cada sessão de jogo resulte em uma decisão financeira mais inteligente fora dele.
+- Confiança Baseada em Integridade: Como uma solução vinculada ao ecossistema Mastercard, a segurança dos dados e a fidelidade das informações financeiras são inegociáveis, estabelecendo um ambiente seguro para o erro e o aprendizado.
 
-Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
+- Conhecimento Aplicado e Relevante: Focamos em competências que impactam o dia a dia do usuário  do uso do crédito rotativo à gestão de faturas garantindo que cada sessão de jogo resulte em uma decisão financeira mais inteligente fora dele.
+
+- Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
