@@ -479,9 +479,11 @@ O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jo
 
 ## 3.6. Regras do jogo (sprint 3)
 
-O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de cards de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos",  evitando o endividamento e desbloqueando níveis de dificuldade superiores (Intermediário e Expert) ao concluir todas as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, sendo uma fase considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
-
-Para alcançar esse objetivo, o jogador deve buscar o acerto direto (Verde), que garante a recompensa total. Ele pode utilizar as dicas do robô Wink para facilitar a resposta, porém isso reduz a pontuação pela metade. Caso erre, o jogador perde saldo e fica retido na questão até que, após ler a explicação didática, consiga responder corretamente. Ao final, o sucesso é medido pela conquista dos cartões Mastercard baseados no saldo acumulado e na precisão das decisões financeiras tomadas ao longo da jornada.
+O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores ao concluir as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
+ 
+O sistema de pontuação atribui +10 R$ por acerto direto, +5 R$ por acerto após usar a dica do Wink, e +3 R$ por acerto após uma tentativa errada. Cada pergunta só é pontuada uma única vez por sessão, ao revisitar uma fase já concluída, as questões anteriores não somam pontos novamente. O jogador não perde saldo ao errar, a penalidade é apenas a redução da recompensa. Após um erro, as alternativas ficam bloqueadas por 500ms antes de liberarem nova tentativa.
+ 
+O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e, após ler o feedback didático, deve tentar novamente até acertar. Cada questão só pode gerar pontuação uma única vez, independentemente de quantas vezes for revisitada. Caso o jogador use a dica e também erre, prevalece a penalidade maior, ou seja, a pontuação pelo acerto será de R$ 3.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
