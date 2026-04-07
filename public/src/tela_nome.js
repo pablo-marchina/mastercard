@@ -41,7 +41,7 @@ class TelaNome extends Phaser.Scene {
 
         const textoMeio = this.add.text(
             this.cameras.main.centerX,
-            235,
+            250,
             'Esta pronto(a) para iniciar uma nova jornada de aprendizado?',
             {
                 fontFamily: 'Inclusive Sans',
@@ -55,7 +55,7 @@ class TelaNome extends Phaser.Scene {
         this.tweens.add({
             targets: textoMeio,
             alpha: 1,
-            y: 235,
+            y: 250,
             duration: 600,
             delay: 1300
         });
@@ -148,7 +148,7 @@ class TelaNome extends Phaser.Scene {
                     this.cameras.main.fadeOut(700);
                     // Espera o fade acabar para passar de tela
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('telaDificuldade');
+                        this.scene.start('telaTutorial');
                     });
                 }
             });
