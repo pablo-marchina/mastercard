@@ -25,6 +25,9 @@ class TelaTutorial extends Phaser.Scene {
         // Guardamos isso para conseguir parar a animação quando o usuário clicar no "continuar", evitando que ela continue pulsando durante as transições
         this.animacaoBotao = null;
 
+        // Controla se a segunda parte ainda está sendo exibida aos poucos.
+        this.segundaParteEmTransicao = false;
+
         // Intervalo padrão entre a aparição dos parágrafos sequenciais. Guardados para não precisar alterar vários trechos manualmente
         const delayEntreParagrafos = 2700;
 
@@ -43,7 +46,7 @@ class TelaTutorial extends Phaser.Scene {
         ).setOrigin(0.5, 0).setAlpha(0);
 
         // Fade do primeiro texto. O delay está em zero para ele aparecer imediatamente depois da cena ser criada
-        this.tweens.add({
+        const tweenParagrafo1 = this.tweens.add({
             targets: textoParagrafo1,
             alpha: 1,
             duration: 600
@@ -64,7 +67,7 @@ class TelaTutorial extends Phaser.Scene {
         ).setOrigin(0.5, 0).setAlpha(0);
 
         // O segundo texto aparece depois do intervalo padrão para criar leitura escalonada
-        this.tweens.add({
+        const tweenParagrafo2 = this.tweens.add({
             targets: textoParagrafo2,
             alpha: 1,
             duration: 600,
@@ -135,6 +138,7 @@ class TelaTutorial extends Phaser.Scene {
             .setTint(0xffffff)
             .setDepth(999)
             .setAlpha(0);
+        const posicaoInicialSetaPontuacao = setaPontuacao.x;
 
         // Usando make.graphics evita depender de um asset separado e mantém o estilo padronizado da interface.
         let graphics = this.make.graphics();
@@ -155,6 +159,16 @@ class TelaTutorial extends Phaser.Scene {
         containerBotao.setSize(180, 50);
         containerBotao.setInteractive({ useHandCursor: true });
 
+        // Elas são guardadas para que possamos cancelar tudo caso o jogador escolha pular essa etapa/ clique em continuar antes das animações terminarem
+        let tweenParagrafo4 = null;
+        let tweenParagrafo5 = null;
+        let tweenHudPontuacao = null;
+        let tweenSetaPontuacao = null;
+        let delayedOndulacaoSegundaParte = null;
+        const textosPrimeiraParte = [textoParagrafo1, textoParagrafo2, textoParagrafo3];
+        const tweensPrimeiraParte = [tweenParagrafo1, tweenParagrafo2, tweenParagrafo3];
+        const elementosHudPontuacao = [circuloPontuacao, textoPontuacao, setaPontuacao];
+
         // Cria o effeito de expansão e contração do botão para chamar atenção do jogador
         const iniciarOndulacaoBotao = () => {
             this.animacaoBotao = this.tweens.add({
@@ -167,13 +181,60 @@ class TelaTutorial extends Phaser.Scene {
             });
         };
 
-        this.tweens.add({
+        const pararTween = (tween) => {
+            if (tween?.isPlaying()) {
+                tween.stop();
+            }
+        };
+
+        const pararAnimacoesDeDestaque = () => {
+            pararTween(this.animacaoBotao);
+            this.animacaoBotao = null;
+
+            if (tweenSetaPontuacao) {
+                tweenSetaPontuacao.stop();
+                tweenSetaPontuacao = null;
+            }
+        };
+
+        const finalizarSegundaParte = () => {
+            this.segundaParteEmTransicao = false;
+            [tweenParagrafo4, tweenParagrafo5, tweenHudPontuacao].forEach(pararTween);
+
+            if (delayedOndulacaoSegundaParte) {
+                delayedOndulacaoSegundaParte.remove(false);
+                delayedOndulacaoSegundaParte = null;
+            }
+
+            textoParagrafo4.setAlpha(1);
+            textoParagrafo5.setAlpha(1);
+            elementosHudPontuacao.forEach((elemento) => elemento.setAlpha(0.65));
+            setaPontuacao.x = posicaoInicialSetaPontuacao;
+        };
+
+        // A seta faz um pequeno movimento lateral contínuo para reforçar visualmente
+        // que a pontuação destacada no topo é o elemento que o texto está explicando.
+        const iniciarMovimentoSetaPontuacao = () => {
+            pararTween(tweenSetaPontuacao);
+
+            setaPontuacao.x = posicaoInicialSetaPontuacao;
+            tweenSetaPontuacao = this.tweens.add({
+                targets: setaPontuacao,
+                x: posicaoInicialSetaPontuacao + 20,
+                duration: 700,
+                yoyo: true,
+                repeat: -1,
+                ease: 'Sine.easeInOut'
+            });
+        };
+
+        const tweenParagrafo3 = this.tweens.add({
             targets: textoParagrafo3,
             alpha: 1,
             duration: 600,
             delay: delayEntreParagrafos * 2,
             onComplete: () => {
-                // Aqui a função é chamada de fato para ligar a animação do botão.
+                // Aqui a função é chamada de fato para ligar a animação do botão
                 iniciarOndulacaoBotao();
             }
         });
@@ -192,14 +253,18 @@ class TelaTutorial extends Phaser.Scene {
                 // Assim, se o jogador clicar de novo depois, o código entra no outro bloco
                 this.primeiroClique = false;
 
-                // Desligamos o clique do botão por enquanto para evitar vários cliques seguidos durante a troca de textos e animações
+                // Durante a troca visual entre a primeira e a segunda parte,
+                // o botão fica temporariamente bloqueado para evitar cliques duplos.
                 containerBotao.disableInteractive();
 
                 // Se o botão estiver ondulando, a animação precisa parar agora. Isso evita que ele continue chamando atenção enquanto a próxima parte ainda está sendo explicada.
-                if (this.animacaoBotao) {
-                    this.animacaoBotao.stop();
-                    this.animacaoBotao = null;
-                }
+                pararAnimacoesDeDestaque();
+
+                // Se o jogador clicou antes de todos os textos aparecerem, cancelamos os tweens pendentes para impedir que a primeira parte continue surgindo por cima da segunda.
+                tweensPrimeiraParte.forEach(pararTween);
+
+                // Garante um estado consistente antes do fade out da primeira parte.
+                textosPrimeiraParte.forEach((texto) => texto.setAlpha(1));
 
                 // Garantimos que o botão volte ao tamanho normal antes de continuar a transição.
                 containerBotao.setScale(1);
@@ -213,35 +278,42 @@ class TelaTutorial extends Phaser.Scene {
                     onComplete: () => {
                         // Depois do efeito do clique, escondemos os três primeiros textos com fade out
                         this.tweens.add({
-                            targets: [textoParagrafo1, textoParagrafo2, textoParagrafo3],
+                            targets: textosPrimeiraParte,
                             alpha: 0,
                             duration: 600,
                             onComplete: () => {
                                 // Quarto parágrafo aparece
-                                this.tweens.add({
+                                tweenParagrafo4 = this.tweens.add({
                                     targets: textoParagrafo4,
                                     alpha: 1,
                                     duration: 600,
                                     onComplete: () => {
+                                        // A partir daqui a segunda parte já começou de fato, então o jogador pode clicar novamente para pular o restante das animações.
+                                        containerBotao.setInteractive({ useHandCursor: true });
+
                                         // Assim que o texto fala sobre pontuação, mostramos também o elemento real da interface: o R$, o círculo e a seta.
-                                        this.tweens.add({
-                                            targets: [circuloPontuacao, textoPontuacao, setaPontuacao],
+                                        tweenHudPontuacao = this.tweens.add({
+                                            targets: elementosHudPontuacao,
                                             alpha: 0.65,
-                                            duration: 400
+                                            duration: 1200,
+                                            onComplete: () => {
+                                                iniciarMovimentoSetaPontuacao();
+                                            }
                                         });
 
                                         // Depois de um intervalo, mostramos o quinto parágrafo
-                                        this.tweens.add({
+                                        this.segundaParteEmTransicao = true;
+                                        tweenParagrafo5 = this.tweens.add({
                                             targets: textoParagrafo5,
                                             alpha: 1,
                                             duration: 600,
                                             delay: delayEntreParagrafos,
                                             onComplete: () => {
-                                                // Só quando o último texto termina de aparecer o botão volta a aceitar clique
-                                                containerBotao.setInteractive({ useHandCursor: true });
+                                                // Quando o último parágrafo termina de entrar,a  segunda parte deixa de estar "em transição".
+                                                this.segundaParteEmTransicao = false;
 
                                                 // A ondulação retoma quando o último parágrafo aparece
-                                                this.time.delayedCall(delayEntreParagrafos, () => {
+                                                delayedOndulacaoSegundaParte = this.time.delayedCall(delayEntreParagrafos, () => {
                                                     iniciarOndulacaoBotao();
                                                 });
                                             }
@@ -253,14 +325,17 @@ class TelaTutorial extends Phaser.Scene {
                     }
                 });
             } else {
-                // Se entrou aqui, significa que o jogador já viu as duas partes do tutorial, então ele pode seguir para a próxima tela
-                containerBotao.disableInteractive();
-
                 // Se o botão ainda estiver ondulando, a animação precisa parar antes da troca de cena
-                if (this.animacaoBotao) {
-                    this.animacaoBotao.stop();
-                    this.animacaoBotao = null;
+                pararAnimacoesDeDestaque();
+
+                if (this.segundaParteEmTransicao) {
+                    // Se o jogador clicou antes de a segunda parte terminar, cancelamos as animações pendentes e exibimos imediatamente o estado final dela.
+                    finalizarSegundaParte();
                 }
+
+                // Se entrou aqui, significa que o jogador já viu a segunda parte
+                // ou escolheu pular o restante das animações dela.
+                containerBotao.disableInteractive();
 
                 // Efeito de apertar o botão
                 this.tweens.add({
