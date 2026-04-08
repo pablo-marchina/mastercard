@@ -108,44 +108,59 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 <img src="/documents/assets/matriz_analise_swot.png">
 
 **Matriz SWOT**
-A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, bem como as oportunidades e ameaças externas do mercado de educação financeira gamificada em 2026.
+A análise a seguir detalha o posicionamento estratégico da Mastercard no desenvolvimento do projeto Masterclass, avaliando as forças e fraquezas inerentes à organização, bem como as oportunidades e ameaças que permeiam o dinâmico mercado de meios de pagamento e educação financeira em 2026.
 
 **Forças (Strengths)**
+Marca Global com Credibilidade Consolidada: A Mastercard detém um reconhecimento internacional inigualável, consolidando-se como uma das maiores bandeiras de cartões do mundo. No Brasil, sua dominância é expressiva, controlando aproximadamente 60% do mercado. Avaliada em $22,495 bilhões pela Brand Finance (2025), a marca carrega décadas de construção de confiança e segurança, ativos que serão transferidos diretamente para o aplicativo Masterclass, reduzindo a barreira de entrada e aumentando a confiança do usuário no conteúdo educativo oferecido.
 
-- Credibilidade Global da Marca: Reconhecimento internacional e liderança no mercado brasileiro (~60%), com marca avaliada em $22,4 bilhões (Brand Finance, 2025).
-- Capacidade de Integração B2B: Rede consolidada com grandes emissores (Itaú, Bradesco, Nubank, etc.), facilitando a escalabilidade do projeto via instituições financeiras.
-- Expertise Tecnológica: Capacidade de integrar simulações de operações reais (empréstimos, faturas, limites) à mecânica do jogo, aumentando o realismo educativo.
-- Consistência de Branding: Identidade visual sólida que gera confiança e retenção, essencial para produtos que lidam com simulação financeira.
+Rede Ampla de Parceiros e Interoperabilidade B2B: O modelo de negócio da Mastercard é pautado em uma vasta rede de parcerias com as principais instituições financeiras do país (Itaú, Bradesco, Santander, Banco do Brasil, Nubank, Inter, entre outros). Essa capilaridade facilita a integração tecnológica e a promoção do jogo dentro de ecossistemas bancários já consolidados, permitindo que a solução alcance milhões de usuários por meio de canais de distribuição pré-existentes.
 
-**Fraquezas (Weaknesses)**
+Coerência Visual e Identidade Institucional: Amparada por estudos de branding de instituições como a Harvard Business Review, a Mastercard utiliza a consistência visual como ferramenta de retenção. A padronização da identidade visual no aplicativo Masterclass não apenas reforça o reconhecimento da marca, mas também valida o jogo como uma extensão oficial do ecossistema de pagamentos, elevando a percepção de valor e seriedade do projeto.
 
-- Dependência de Intermediários (Modelo B2B): A necessidade de adesão dos bancos emissores para oferecer recompensas reais (cashback/pontos) limita a autonomia direta sobre o usuário final.
-- Distanciamento do Consumidor Final (B2C): Como a Mastercard não emite cartões diretamente, a promoção do jogo depende de parcerias políticas e regulatórias com terceiros.
-- Complexidade na Conversão de Benefícios: Dificuldade em integrar sistemas de fidelidade (como o Mastercard Surpreenda) de forma nativa e automática em plataformas de terceiros.
+Expertise Tecnológica e Infraestrutura de Dados: A capacidade técnica da companhia permite uma integração profunda entre a mecânica do jogo e a realidade financeira. A infraestrutura da Mastercard viabiliza simulações complexas e realistas — como pedidos de empréstimos, cálculos de faturas e antecipação de parcelas — utilizando as mesmas lógicas transacionais que o usuário encontrará no mercado real, criando um ambiente de aprendizado técnico de alta fidelidade.
 
 **Oportunidades (Opportunities)**
+Déficit de Alfabetização Financeira no Brasil: Dados da FEBRABAN e do IBGE revelam um cenário crítico: 40% dos brasileiros possuem baixo letramento financeiro e 72% das famílias enfrentam dificuldades severas para fechar o orçamento mensal. Essa lacuna estrutural representa uma oportunidade de "oceano azul" para uma solução digital que transforme a educação financeira em um ativo acessível, posicionando a Mastercard como uma líder em responsabilidade social e educação econômica.
 
-- Lacuna de Educação Financeira: 40% dos brasileiros possuem baixo conhecimento financeiro (FEBRABAN), criando uma demanda massiva por ferramentas de alfabetização.
-- Tendência de Gamificação: Crescimento do mercado de Game-Based Learning, com 72% dos jovens apresentando maior engajamento em formatos interativos (Market.us, 2026).
-- Combate à Inadimplência: O alto índice de atrasos no crédito rotativo (>60%) justifica o investimento em soluções que promovam hábitos saudáveis de uso de cartão.
-- Diferenciação Competitiva: Espaço para uma plataforma que una profundidade técnica e simulação imersiva, superando modelos puramente pedagógicos ou simplistas.
+Ascensão do Game-Based Learning (Educação Gamificada): Com projeções da Market.us (2025/2026) indicando que 72% dos jovens se engajam mais com conteúdos gamificados, o Masterclass se posiciona na vanguarda pedagógica. A capacidade de reter a atenção em até 93% em comparação a métodos tradicionais permite que a Mastercard crie um novo padrão de fidelização e aprendizado para as gerações Z e Alpha.
+
+Mitigação da Inadimplência Sistêmica: O cenário de inadimplência no crédito rotativo superior a 60% (BACEN, 2026) exige uma intervenção imediata. Há uma demanda latente por ferramentas que ensinem o funcionamento de juros compostos e hábitos de consumo saudável. O Masterclass atua preventivamente, formando consumidores mais conscientes e, consequentemente, reduzindo o risco de crédito para todo o ecossistema bancário parceiro da bandeira.
+
+Diferenciação Competitiva via Simulação Imersiva: Enquanto soluções concorrentes (como o Financial Football da Visa) ou institucionais (Banco Central) focam em modelos pedagógicos tradicionais, o Masterclass possui o potencial de se diferenciar através de mecânicas de progressão narrativa e simulação imersiva, oferecendo uma experiência de "RPG financeiro" inédita no mercado nacional.
+
+Aumento da Inserção Produtiva da Juventude: A queda na proporção da geração “nem-nem” (19,7% em 2025) indica que mais jovens estão ingressando no mercado de trabalho e no sistema educacional. Esse contingente representa uma nova base de consumidores que necessita urgentemente de ferramentas para gerir seus primeiros salários e linhas de crédito.
+
+**Fraquezas (Weaknesses)**
+Dependência Estrutural do Modelo B2B: Devido à sua natureza de bandeira e não de banco emissor, a Mastercard possui autonomia limitada para oferecer recompensas financeiras diretas (como cashbacks ou isenções) sem a adesão e aprovação contratual das instituições parceiras, o que pode engessar a agilidade estratégica de certas campanhas de incentivo dentro do jogo.
+
+Distanciamento da Jornada B2C Direta: A ausência de uma interface direta de conta bancária com o consumidor final pode dificultar a promoção orgânica do aplicativo, tornando o projeto Masterclass dependente de esforços de marketing conjuntos ou da integração dentro dos aplicativos dos bancos emissores.
+
+Desafios de Integração com Sistemas Legados de Fidelidade: A complexidade técnica necessária para associar o progresso in-game a sistemas globais consolidados, como o Mastercard Surpreenda, pode representar um gargalo operacional, limitando a oferta de recompensas tangíveis imediatas nas fases iniciais do projeto.
+
+Alta Dependência da Percepção de Valor da Bandeira: Como o aplicativo é posicionado como um produto oficial, qualquer flutuação na reputação corporativa da Mastercard ou mudanças drásticas na regulação do setor de cartões impactam diretamente a credibilidade e a viabilidade do Masterclass como ferramenta educativa imparcial.
 
 **Ameaças (Threats)**
+Concorrência Agressiva de Fintechs Nativas (B2C): Players como Nubank e C6 Bank possuem acesso direto ao usuário final e já implementam programas educativos gamificados (Nunos, C6 Experience) dentro de suas próprias plataformas, o que pode canibalizar o tempo de atenção do público-alvo que já está fidelizado a essas interfaces.
 
-- Desintermediação pelo Pix (A2A): A dominância dos pagamentos instantâneos pode reduzir o interesse do público em aprender as mecânicas específicas de cartões e bandeiras.
-- Concorrência de Fintechs Nativas: Programas educativos de players B2C (como C6 Experience e Nunos) que já possuem milhões de usuários ativos em suas interfaces.
-- Risco de Rejeição a "Marketing Velado": Percepção do público jovem de que a iniciativa é um incentivo ao consumo/endividamento em vez de uma ferramenta educacional imparcial.
-- Barreira de Engajamento Cognitivo: O desafio de manter o interesse do jogador em cenários que exigem esforço conceitual e técnico aplicado, frente a jogos puramente casuais.
+Desintermediação Tecnológica via Sistemas Account-to-Account (A2A): A hegemonia do Pix e a evolução do Open Finance (BCB, 2026) reduzem a centralidade do uso do cartão nas transações cotidianas. Essa mudança de comportamento pode diminuir o interesse dos usuários em se aprofundar nas mecânicas específicas de crédito e bandeiras tradicionais ensinadas no jogo.
+
+Risco de Rejeição por Percepção de Marketing Velado: O público jovem é historicamente cético em relação a iniciativas de marcas que possam ser interpretadas como incentivo ao endividamento ou consumo desenfreado. Se o Masterclass for percebido como uma ferramenta de vendas e não como uma plataforma de educação neutra, pode sofrer boicotes ou baixa adesão.
+
+Barreira de Engajamento Cognitivo e Competição por Atenção: O Masterclass exige do jogador esforço mental para resolver dilemas financeiros reais. No mercado de apps, ele compete diretamente por atenção com jogos puramente casuais (hiper-casuais) e redes sociais, o que exige um balanceamento de gamificação extremamente refinado para evitar o abandono por fadiga cognitiva.
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-**Missão:** Democratizar o acesso à educação financeira por meio de uma plataforma gamificada que ensina, na prática, como usar cartões de crédito, débito e pré-pago e constrói costumes financeiros sustentáveis.
+**Missão:** 
 
-**Visão:** Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
+Democratizar o acesso à educação financeira por meio de uma plataforma gamificada que ensina, na prática, como usar cartões de crédito, débito e pré-pago e constrói costumes financeiros sustentáveis.
+
+**Visão:** 
+
+Consolidar-se como referência nacional em educação financeira gamificada, ampliando o acesso ao conhecimento prático e reduzindo o déficit de alfabetização financeira no Brasil.
 
 **Valores:**
-
-- Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
+ 
+ Para que a cultura do projeto reflita a experiência do usuário e a robustez da Mastercard, nossos valores são definidos por:
 
 - Pragmatismo Educacional (Aprender Fazendo): Acreditamos que a educação financeira se torna mais efetiva quando aplicada. Por isso, priorizamos a simulação de cenários reais de mercado sobre a teoria passiva, transformando o conhecimento em ferramenta de mudança social.
 
