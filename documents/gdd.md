@@ -58,7 +58,7 @@ Inserida neste contexto, a Mastercard opera como uma organização de tecnologia
 
 #### 1.1.2. Modelo de 5 Forças de Porter (sprint 2)
 
-**1.1.2.1. Análise da Ameaça de Novos Entrantes: Baixa**
+**Análise da Ameaça de Novos Entrantes: Baixa**
 
 A ameaça de novos entrantes no setor de bandeiras é relativamente baixa, principalmente devido às elevadas barreiras de entrada estruturais, econômicas e regulatórias. A Mastercard opera em escala global (220 países) e possui uma rede consolidada de bancos emissores, adquirentes, estabelecimentos comerciais e parceiros tecnológicos. 
 
@@ -67,7 +67,7 @@ A entrada nesse mercado exige investimentos massivos em infraestrutura tecnológ
 Em 2025, o valor da marca da Mastercard ultrapassou $22.495 bilhões segundo a Brand Finance (Janeiro, 2026). Esse tipo de reconhecimento é construído por décadas, portanto em um mercado já consolidado com gigantes como o Mastercard, Visa e Elo, novos entrantes se tornam menos prováveis de suceder. 
 
 
-**1.1.2.2. Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
+**Análise da Ameaça de Produtos ou Serviços Substitutos: Moderada a Alta**
 
 A ameaça de substitutos é moderada a alta, impulsionada principalmente pela evolução tecnológica no setor financeiro. Sistemas de pagamentos instantâneos (RTP), como o Pix no Brasil e o UPI na Índia, permitem transferências diretas e, muitas vezes, com custo reduzido, contornando completamente as redes tradicionais de cartões. 
 
@@ -76,14 +76,14 @@ Além disso, o rápido avanço do Open Banking viabiliza pagamentos account-to-a
 Embora esses substitutos ampliem a concorrência e pressionem o volume transacionado em cartões, a Mastercard e outras bandeiras ainda mantêm forte relevância devido à sua ampla aceitação global, segurança e padronização mundial. 
 
 
-**1.1.2.3. Análise do Poder de Barganha dos Fornecedores: Baixo**
+**Análise do Poder de Barganha dos Fornecedores: Baixo**
 
 O poder de barganha dos fornecedores é relativamente baixo. A Mastercard possui diversas parcerias com fintechs de tecnologia, serviços de processamento de dados, cibersegurança e infraestrutura digital. Portanto, por ser uma corporação global de grande porte, possui ampla capacidade de negociação e pode diversificar seus parceiros estratégicos. 
 
 Além disso, como disse o líder de RH global da Mastercard Michael Fraccaro em entrevista com VOCÊ S/A em 2025: “Hoje, 60% dos nossos projetos são realizados internamente”, reduzindo a dependência de terceiros. Pelo setor de pagamentos estar fortemente ligado ao conhecimento tecnológico e sistemas digitais, a possibilidade de múltiplos fornecedores qualificados e desenvolvimento interno é ampliada, diminuindo o poder individual de cada um.
 
 
-**1.1.2.4. Análise do Poder de Barganha dos Clientes: Moderado**
+**Análise do Poder de Barganha dos Clientes: Moderado**
 
 Os principais clientes da Mastercard Incorporated não são os consumidores finais, mas sim bancos emissores, instituições financeiras e grandes adquirentes. Essas organizações movimentam altos volumes financeiros e, portanto, possuem poder de negociação sobre taxas, contratos e condições comerciais. 
 
@@ -96,7 +96,7 @@ Ademais, observa-se o fortalecimento do poder de barganha dos comerciantes. As t
 A substituição completa da bandeira para os clientes da Mastercard implicaria elevados custos operacionais, riscos tecnológicos e possíveis perdas de aceitação no mercado global. Dessa forma, embora o poder de barganha dos clientes esteja em ascensão, ele permanece moderado, dada a escala e a relevância estratégica da rede Mastercard.
 
 
-**1.1.2.5. Análise da Rivalidade entre os Concorrentes Existentes: Alta**
+**Análise da Rivalidade entre os Concorrentes Existentes: Alta**
 
 A rivalidade no setor é alta e intensa. No Brasil, a Mastercard domina aproximadamente 60% do mercado de bandeiras, com a Visa em segundo lugar e o Elo em terceiro (NORBR). A disputa ocorre principalmente em inovação tecnológica, segurança de dados, expansão internacional, parcerias estratégicas e taxas cobradas. 
 
