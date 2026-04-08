@@ -55,8 +55,54 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ## 🔧 Como executar o código
 
-*Acrescentar as informações necessárias sobre pré-requisitos (IDEs, serviços etc.) e instalação básica do projeto, descrevendo eventuais versões utilizadas. Colocar um passo a passo de como o leitor pode baixar o código e executar o jogo a partir de sua máquina ou seu repositório.*
-
+### Pré-requisitos
+ 
+O jogo roda inteiramente no navegador e **não requer instalação de dependências locais**. A biblioteca [Phaser 3](https://phaser.io/) (versão 3.55.2) é carregada via CDN diretamente no `index.html`, junto à fonte [Inclusive Sans](https://fonts.google.com/specimen/Inclusive+Sans) via Google Fonts.
+ 
+Para executar localmente, você precisará de:
+ 
+- Um **navegador moderno** (Google Chrome, Firefox, Edge ou Safari)
+- Um **servidor local HTTP** (necessário para evitar bloqueios de CORS ao carregar assets de áudio e imagem)
+ 
+> ⚠️ **Importante:** não abra o `index.html` diretamente como arquivo (`file://`) — os sons e imagens não carregarão corretamente sem um servidor HTTP.
+ 
+ 
+### Opção 1 - Jogar online (recomendado)
+ 
+Acesse diretamente pelo link publicado no GitLab Pages, sem necessidade de instalar nada:
+ 
+```
+https://graduacao.pages.git.inteli.edu.br/2026-1a/t24/g04
+```
+ 
+ 
+### Opção 2 - Executar localmente
+ 
+**Passo 1 - Clone o repositório:**
+ 
+```bash
+git clone https://git.inteli.edu.br/graduacao/2026-1a/t24/g04.git
+cd g04
+```
+ 
+**Passo 2 - Inicie um servidor local.** Escolha uma das opções abaixo:
+ 
+**Com VS Code:**
+Instale a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), clique com o botão direito no arquivo `index.html` e selecione **"Open with Live Server"**. O jogo abrirá automaticamente no navegador.
+ 
+**Com Python 3:**
+```bash
+python -m http.server 8000
+```
+Depois acesse `http://localhost:8000` no navegador.
+ 
+**Com Node.js:**
+```bash
+npx serve .
+```
+Depois acesse o endereço exibido no terminal (normalmente `http://localhost:3000`).
+ 
+**Passo 3 - Jogue!**
 
 ## 🗃 Histórico de lançamentos
 
