@@ -133,7 +133,7 @@ class TelaTutorial extends Phaser.Scene {
         circuloPontuacao.setAlpha(0);
 
         // Seta lateral apontando para a HUD de pontuação
-        const setaPontuacao = this.add.image(203, 42, 'seta')
+        const setaPontuacao = this.add.image(183, 42, 'seta')
             .setScale(0.5)
             .setTint(0xffffff)
             .setDepth(999)
@@ -160,6 +160,17 @@ class TelaTutorial extends Phaser.Scene {
         containerBotao.setInteractive({ useHandCursor: true });
 
         // Elas são guardadas para que possamos cancelar tudo caso o jogador escolha pular essa etapa/ clique em continuar antes das animações terminarem
+        const tweenParagrafo3 = this.tweens.add({
+            targets: textoParagrafo3,
+            alpha: 1,
+            duration: 600,
+            delay: delayEntreParagrafos * 2,
+            onComplete: () => {
+                // Aqui a função é chamada de fato para ligar a animação do botão
+                iniciarOndulacaoBotao();
+            }
+        });
+
         let tweenParagrafo4 = null;
         let tweenParagrafo5 = null;
         let tweenHudPontuacao = null;
@@ -227,17 +238,6 @@ class TelaTutorial extends Phaser.Scene {
                 ease: 'Sine.easeInOut'
             });
         };
-
-        const tweenParagrafo3 = this.tweens.add({
-            targets: textoParagrafo3,
-            alpha: 1,
-            duration: 600,
-            delay: delayEntreParagrafos * 2,
-            onComplete: () => {
-                // Aqui a função é chamada de fato para ligar a animação do botão
-                iniciarOndulacaoBotao();
-            }
-        });
 
         // Botão de voltar no canto inferior direito
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
