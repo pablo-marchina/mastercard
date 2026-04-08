@@ -792,19 +792,24 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 5 | Posicionar o jogador na tela de carregamento (telaCarregamento) | Esperar 1,5 segundos | As animações devem funcionar e o jogo deve redirecionar para a tela para inserir o nome (telaNome).
 6 | Posicionar o jogo na tela para inserir o nome (telaNome) | Esperar o texto todo aparecer | A caixa de inserção deve estar poscionada corretamente, sem tampar outros elementos.
 7 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar na caixa de inserção e digitar um nome | O texto deve ser exibido corretamente na caixa de inserção.
-8 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
+8 | Posicionar o jogo na tela para inserir o nome (telaNome) | Clicar no botão "Continuar" | A caixa de inserção deve ser removida da tela e o jogo deve redirecionar para a tela de tutorial (telaTutorial).
 9 | Posicionar o jogo na tela para inserir o nome (telaNome) | Inserir o máximo de caracteres | A caixa deve travar em um máximo de 15 caracteres.
 10 | Posicionar o jogo na tela para inserir o nome (telaNome) | Não inserir caracteres | O nome do jogador na tela das dificuldades deve ser "Jogador".
-11 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Observar a posição dos textos e elementos | O nome inserido na caixa de inserção deve estar posicioando corretamente, sem tampar outros textos.
-12 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome).
-13 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de contexto do iniciante (contextoFacil).
-14 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
-15 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão "Continuar" | O jogo deve redirecionar para a tela da trilha (telaTrilha).
-16 | Posicionar o jogo na tela da trilha (telaTrilha) | Observar todos os elementos | A imagem de fundo deve estar carregada, o primeiro ícone de fase deve estar colorido e "pulando", enquanto os outros devem estar escuros.
-17 | Posicionar o jogo na tela da trilha (telaTrilha) | Clicar no ícone de fase que estiver pulando | O jogo deve redirecionar para a parte da perguntas (cenaPergunta).
-18 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma errada | Um pop-up deve aparecer com uma explicação e a tela atrás deve levantar, sendo possível ver as alternativas, além de um botão para responder novamente.
-19 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma correta | Um pop-up deve aparecer parabenizando o jogador, com um botão de próxima pergunta.
-20 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente e clicar no "próxima pergunta" | Uma pergunta deve aparecer e devem ser repetidos os testes 18,19 e 20, até o término da fase.
+11 | Posicionar o jogo na tela de tutorial (telaTutorial) | Esperar todos os blocos de texto aparecerem | Os textos devem aparecer de cima para baixo com o mesmo delay.  
+12 | Posicionar o jogo na tela de tutorial (telaTutorial) | Esperar o botão "Continuar" iniciar a animação | O botão "Continuar" deve iniciar a animação de expansão e contração somente após o último texto aparecer.
+13 | Posicionar o jogo na tela de tutorial (telaTutorial) | Clicar o botão "Continuar" (1)| Deve imediatamente pausar a animação dos textos e redirecionar para a segunda parte do tutorial. 
+14 | Posicionar o jogo na tela de tutorial (telaTutorial) | Clicar o botão "Continuar" (2)| Deve imediatamente pausar a animação dos textos e redirecionar para a tela das dificuldades (telaDificuldade). 
+15 | Posicionar o jogo na tela de tutorial (telaTutorial) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela de inserir o nome (telaNome).
+16 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Observar a posição dos textos e elementos | O nome inserido na caixa de inserção deve estar posicionado corretamente, sem tampar outros textos.
+17 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome).
+18 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de contexto do iniciante (contextoFacil).
+19 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
+20 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão "Continuar" | O jogo deve redirecionar para a tela da trilha (telaTrilha).
+21 | Posicionar o jogo na tela da trilha (telaTrilha) | Observar todos os elementos | A imagem de fundo deve estar carregada, o primeiro ícone de fase deve estar colorido e "pulando", enquanto os outros devem estar escuros.
+22 | Posicionar o jogo na tela da trilha (telaTrilha) | Clicar no ícone de fase que estiver pulando | O jogo deve redirecionar para a parte da perguntas (cenaPergunta).
+23 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma errada | Um pop-up deve aparecer com uma explicação e a tela atrás deve levantar, sendo possível ver as alternativas, além de um botão para responder novamente.
+24 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma correta | Um pop-up deve aparecer parabenizando o jogador, com um botão de próxima pergunta.
+25 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente e clicar no "próxima pergunta" | Uma pergunta deve aparecer e devem ser repetidos os testes 18,19 e 20, até o término da fase.
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
