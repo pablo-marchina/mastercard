@@ -90,7 +90,7 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="assets/image.png">
+<img src="assets/matriz_analise_swot.png">
 
 **Matriz SWOT**
 A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, bem como as oportunidades e ameaças externas do mercado de educação financeira gamificada em 2026.
@@ -148,7 +148,7 @@ Masterclass — Educação Financeira Gamificada
 
 O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
-![Canvas do Jogo](assets/imagem_canvas.jpeg)
+![Canvas do Jogo](assets/imagem_canvas_proposta_de_valor.jpeg)
 
 A. Perfil do Cliente — Usuário em Consolidação Financeira
 
@@ -187,7 +187,7 @@ Os impactos gerados pela adoção da solução distribuem-se de forma tridimensi
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
-<img src="../assets/Matriz_de_Riscos_Masterclass_Heatmap.png">
+<img src="../assets/matriz_de_riscos_masterclass_heatmap.png">
 
 O risco R1, travamentos e baixa responsividade, apresenta probabilidade alta e impacto alto, pois pode ocorrer durante a execução do projeto e comprometer diretamente a navegação entre menu, carregamento, inserção do nome do jogador e fases. Seus principais KPIs são tempo médio de carregamento abaixo de 3 segundos, taxa de crash inferior a 1% e taxa de sucesso superior a 95% no fluxo inicial. A resposta deve combinar prevenção e mitigação, com testes em diferentes tamanhos de tela e aparelhos, correção de gargalos de renderização e validação de responsividade em cada sprint, tendo como meta SMART eliminar travamentos críticos no fluxo principal até a homologação final.
 
@@ -385,7 +385,7 @@ O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A exper
 
 O ambiente principal do jogo é um mapa em formato de trilha, inspirado na progressão visual de *Candy Crush*. As fases são representadas por "Ilhas da Vida" ou pontos sequenciais interconectados. Estas ilhas possuem designs diferentes e condizentes com a temática de "caminho da vida", agrupando cards de perguntas baseadas em situações reais do cotidiano financeiro.
 
-<img src="assets/tela.trilha.jpg">
+<img src="assets/telaTrilha.jpg">
 
 Abaixo estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
 
@@ -425,7 +425,7 @@ O Masterclass não possui condições climáticas ou elementos de tempo como fat
 
 ### 3.3.4. Concept Art (sprint 2)
 
-<img src="assets/Concept_Art_Atualizada.jpg">
+<img src="assets/conceptArt.jpg">
 
 Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
 
@@ -475,7 +475,7 @@ O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jo
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="../assets/gameflow_corrigido.png">
+<img src="../assets/gameflow.png">
 
 ## 3.6. Regras do jogo (sprint 3)
 
@@ -698,7 +698,7 @@ Em termos de jogo, a primeira versão entrega uma estrutura funcional composta p
 
 A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
-<img src="../assets/tela_jogo.jpeg">
+<img src="../assets/prints_tela_jogo_gdd4_1.jpeg">
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
@@ -728,7 +728,7 @@ Por fim, um ajuste vital em nosso projeto foi a inclusão de responsividade, par
 Como próximos passos para a continuidade do desenvolvimento, o projeto focará na imersão através da adição do NPC mentor "Wink", na integração de efeitos sonoros, na implementação de um sistema de pontuação financeira que reage às escolhas do jogador e no polimento visual com uma tela de configurações e transições fluidas entre todas as interfaces do jogo.
 
 
-<img src="../assets/tela_jogo1.png">
+<img src="../assets/prints_tela_jogo_gdd4_3.png">
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
@@ -739,7 +739,7 @@ Para garantir a responsividade, programamos uma lógica matemática que escuta o
 Por fim, embora o projeto já atue como um MVP sólido, nosso objetivo para a próxima sprint é entregar uma experiência ainda mais fluida e profissional. Nossas prioridades incluem a criação de animações de transição entre as cenas, a correção de bugs remanescentes e a integração oficial com o sistema do Mastercard Surpreenda. A etapa de finalização do jogo também contemplará a inserção completa do banco de perguntas, feedbacks e dicas, além de melhorias na linguagem e do ajuste do conteúdo para garantir maior diversidade.
 
 
-<img src="../assets/Prints-GDD4-4.png">
+<img src="../assets/prints_tela_jogo_gdd4_4.png">
 
 ## 4.5. Revisão do MVP (sprint 5)
 
