@@ -24,7 +24,7 @@ window.onload = function () {
         game.scene.add('telaInicial', TelaInicial);
         game.scene.add('telaCarregamento', TelaCarregamento);
         game.scene.add('telaNome', TelaNome);
-        game.scene.add('telaTutorial', TelaTutorial);
+        //game.scene.add('telaTutorial', TelaTutorial);
         game.scene.add('telaDificuldade', TelaDificuldade);
         game.scene.add('telaTrilha', TelaTrilha);
         game.scene.add('telaCreditos', TelaCreditos);

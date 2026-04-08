@@ -148,7 +148,7 @@ class TelaNome extends Phaser.Scene {
                     this.cameras.main.fadeOut(700);
                     // Espera o fade acabar para passar de tela
                     this.cameras.main.once('camerafadeoutcomplete', () => {
-                        this.scene.start('telaTutorial');
+                        this.scene.start('telaTrilha');
                     });
                 }
             });
