@@ -57,14 +57,14 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ### Pré-requisitos
  
-O jogo roda inteiramente no navegador e **não requer instalação de dependências locais**. A biblioteca [Phaser 3](https://phaser.io/) (versão 3.55.2) é carregada via CDN diretamente no `index.html`, junto à fonte [Inclusive Sans](https://fonts.google.com/specimen/Inclusive+Sans) via Google Fonts.
+O jogo roda inteiramente no navegador e não requer instalação de dependências locais. A biblioteca [Phaser 3](https://phaser.io/) (versão 3.55.2) é carregada via CDN diretamente no `index.html`, junto à fonte [Inclusive Sans](https://fonts.google.com/specimen/Inclusive+Sans) via Google Fonts.
  
 Para executar localmente, você precisará de:
  
-- Um **navegador moderno** (Google Chrome, Firefox, Edge ou Safari)
-- Um **servidor local HTTP** (necessário para evitar bloqueios de CORS ao carregar assets de áudio e imagem)
+- Um navegador moderno (Google Chrome, Firefox, Edge ou Safari)
+- Um servidor local HTTP (necessário para evitar bloqueios de CORS ao carregar assets de áudio e imagem)
  
-> ⚠️ **Importante:** não abra o `index.html` diretamente como arquivo (`file://`) — os sons e imagens não carregarão corretamente sem um servidor HTTP.
+> ⚠️ **Importante:** não abra o `index.html` diretamente como arquivo (`file://`) - os sons e imagens não carregarão corretamente sem um servidor HTTP.
  
  
 ### Opção 1 - Jogar online (recomendado)
@@ -85,18 +85,18 @@ git clone https://git.inteli.edu.br/graduacao/2026-1a/t24/g04.git
 cd g04
 ```
  
-**Passo 2 - Inicie um servidor local.** Escolha uma das opções abaixo:
+**Passo 2 - Inicie um servidor local. Escolha uma das opções abaixo:**
  
-**Com VS Code:**
+Com VS Code:
 Instale a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), clique com o botão direito no arquivo `index.html` e selecione **"Open with Live Server"**. O jogo abrirá automaticamente no navegador.
  
-**Com Python 3:**
+Com Python 3:
 ```bash
 python -m http.server 8000
 ```
 Depois acesse `http://localhost:8000` no navegador.
  
-**Com Node.js:**
+Com Node.js:
 ```bash
 npx serve .
 ```
@@ -106,16 +106,15 @@ Depois acesse o endereço exibido no terminal (normalmente `http://localhost:300
 
 ## 🗃 Histórico de lançamentos
 
-* 0.5.0 - XX/XX/2024
-    * 
-* 0.4.0 - XX/XX/2024
-    * 
-* 0.3.0 - XX/XX/2024
-    * 
-* 0.2.0 - XX/XX/2024
-    * 
-* 0.1.0 - XX/XX/2024
-    *
+* **0.5.0 - 11/04/2026** - Versão final (Sprint 5): revisão e polimento do MVP, playtests com 6 usuários com nota média de 8,7, correção de bugs identificados nos testes e refinamentos gerais de UX e conteúdo.
+ 
+* **0.4.0 - 28/03/2026** - Sprint 4: implementação do NPC Wink com dicas e feedbacks didáticos por questão, sistema de pontuação simbólica em R$, modal de configurações com controle de áudio e quatro modos de acessibilidade para daltonismo (Normal, Protanopia, Deuteranopia e Tritanopia), telas de contexto narrativo por ilha, animação matemática (MU + MUV) na tela inicial, e telas de parabéns com desbloqueio progressivo de dificuldades.
+ 
+* **0.3.0 - 14/03/2026** - Sprint 3: cena de perguntas com estrutura Data-Driven (`perguntas.js`), pop-ups de feedback com scroll de câmera e bloqueio de cliques externos, telas de contexto narrativo (ContextoFacil), redesign do mapa da trilha com destaque animado para a fase atual, tela de créditos e correções de bugs na tela de nome.
+ 
+* **0.2.0 - 28/02/2026** - Sprint 2: menu inicial com animações e identidade visual, tela de carregamento com barra de progresso animada, tela de inserção de nome com campo HTML sobreposto ao canvas, seleção de dificuldade com cartões visuais Mastercard e estrutura inicial do mapa de fases em formato de Ilhas da Vida.
+ 
+* **0.1.0 - 14/02/2026** - Sprint 1: concept art, definição da identidade visual e paleta de cores, criação do personagem Wink, estrutura inicial do projeto com tela inicial e fluxo básico de cenas.
 
 ## 📋 Licença/License
 
