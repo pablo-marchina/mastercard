@@ -159,13 +159,13 @@ A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, 
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
-Masterclass — Educação Financeira Gamificada 
+**Masterclass — Educação Financeira Gamificada **
 
 O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
 ![Canvas do Jogo](/documents/assets/imagem_canvas_proposta_de_valor.jpeg)
 
-A. Perfil do Cliente — Usuário em Consolidação Financeira
+**A. Perfil do Cliente — Usuário em Consolidação Financeira**
 
 O perfil do cliente engloba a população economicamente ativa, focando principalmente nas faixas etárias de 26 a 60 anos, que hoje representam 69,1% dos inadimplentes registrados no país segundo a Serasa (2026). De acordo com o IBGE (2024), 46% dessa faixa etária tem renda mensal de até dois salários mínimos, o que configura uma alta vulnerabilidade financeira e grande exposição ao crédito rotativo.
 
@@ -175,7 +175,7 @@ Dores (Pains) As dores do cliente refletem um cenário de vulnerabilidade sistê
 
 Ganhos (Gains) Os ganhos representam os resultados que o usuário espera alcançar, alinhados à estratégia de inclusão financeira da Mastercard. O principal ganho é a autonomia financeira, permitindo usar o crédito como instrumento de planejamento, tendo a Mastercard como parceira (Lusardi & Mitchell, 2014). O cliente também espera a recuperação e manutenção do seu score de crédito para viabilizar financiamentos futuros (SERASA, 2026; BACEN, 2026). Através das mecânicas de gamificação, espera-se uma alta retenção de conceitos financeiros, com um aumento de até 93% no tempo de atenção (Market.us, 2026). Por fim, busca-se a consolidação de hábitos financeiros preventivos, como o controle de gastos e a poupança, reduzindo as chances de inadimplência (IBGE, 2024; Lusardi & Mitchell, 2014).
 
-B. Mapa de Valor — A Solução Masterclass
+**B. Mapa de Valor — A Solução Masterclass**
 
 A solução utiliza a infraestrutura mobile como principal canal, validada pelo fato de que o smartphone é o meio de acesso à internet para 93% dos brasileiros (CETIC.br, 2026). A plataforma foca em educação ativa através da gamificação, respondendo à preferência de 74% do público por aprendizados interativos em vez de métodos expositivos tradicionais (PGB, 2026).
 
