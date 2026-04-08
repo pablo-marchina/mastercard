@@ -159,8 +159,6 @@ A análise SWOT abaixo sintetiza as forças e fraquezas internas da Mastercard, 
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
-**Masterclass — Educação Financeira Gamificada **
-
 O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
 ![Canvas do Jogo](/documents/assets/imagem_canvas_proposta_de_valor.jpeg)
