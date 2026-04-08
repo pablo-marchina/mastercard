@@ -178,10 +178,10 @@ Consolidar-se como referência nacional em educação financeira gamificada, amp
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
+O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
 ![Canvas do Jogo](/documents/assets/imagem_canvas_proposta_de_valor.jpeg)
 
-O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
 **A. Perfil do Cliente — Usuário em Consolidação Financeira**
 
@@ -203,7 +203,7 @@ Aliviadores de Dores (Pain Relievers): Os aliviadores atuam diretamente nas dore
 
 Criadores de Ganho (Gain Creators): Os criadores de ganho geram valor mensurável e alinham o usuário ao posicionamento da Mastercard. O engajamento por relevância contextual utiliza dados reais de inadimplência de 2026 para criar cenários práticos e úteis (SERASA, 2026; CETIC.br, 2026). A progressão visual e a ativação dopaminérgica, por meio de recompensas incrementais, sustentam o engajamento de longo prazo (Market.us, 2026). O reconhecimento simbólico Mastercard associa o esforço educativo aos benefícios da bandeira, criando um vínculo positivo de identidade (Brand Finance, 2026). Esse processo resulta na formação de hábitos financeiros mensuráveis, permitindo rastrear o desenvolvimento do usuário e gerar dados para futuras personalizações (Lusardi & Mitchell, 2014; IBGE, 2024).
 
-Evidência de Pesquisa e Alinhamento Estratégico Mastercard
+**Evidência de Pesquisa e Alinhamento Estratégico Mastercard**
 
 Com 81,7 milhões de inadimplentes no Brasil em fevereiro de 2026, a educação financeira torna-se o serviço de valor agregado mais importante que a Mastercard pode oferecer. O Masterclass converte os dados da crise do 'Mapa da Inadimplência' em cenários de aprendizado prático dentro do jogo, conectando dores reais do usuário a funcionalidades específicas de simulação e feedback. Intervenções práticas como essa possuem um impacto muito maior na mudança de comportamento a longo prazo, conforme apontam Lusardi e Mitchell (2014). Esse modelo é viável e promissor, apoiado pela preferência nacional por formatos interativos (PGB, 2026) e pela projeção de crescimento anual de 15,4% no mercado global de game-based learning até 2030 (Market.us, 2026).
 
