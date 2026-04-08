@@ -787,7 +787,7 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve na tela inicial (telaInicial) com todas as funcionalidades.
+1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve abrir na tela inicial (telaInicial) com todas as funcionalidades.
 2 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Créditos" | O jogo deve redirecionar para a tela de créditos (telaCreditos).
 3 | Posicionar o jogo na tela de créditos (telaCreditos) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela inicial (telaInicial).
 4 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no Botão "Jogar" | O jogo deve redirecionar para a tela de carregamento (telaCarregamento).
@@ -804,14 +804,18 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 15 | Posicionar o jogo na tela de tutorial (telaTutorial) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela de inserir o nome (telaNome).
 16 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Observar a posição dos textos e elementos | O nome inserido na caixa de inserção deve estar posicionado corretamente, sem tampar outros textos.
 17 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para inserir o nome (telaNome).
-18 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco) | O jogo deve redirecionar para a tela do menu de contexto do iniciante (contextoFacil).
-19 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
-20 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil) | Clicar no botão "Continuar" | O jogo deve redirecionar para a tela da trilha (telaTrilha).
-21 | Posicionar o jogo na tela da trilha (telaTrilha) | Observar todos os elementos | A imagem de fundo deve estar carregada, o primeiro ícone de fase deve estar colorido e "pulando", enquanto os outros devem estar escuros.
-22 | Posicionar o jogo na tela da trilha (telaTrilha) | Clicar no ícone de fase que estiver pulando | O jogo deve redirecionar para a parte da perguntas (cenaPergunta).
+18 | Posicionar o jogo na tela das dificuldades (telaDificuldade) | Clicar no botão de iniciante (cartão branco), intermediário (cartão marrom) ou avançado (preto), dependendo do nível de compleção | O jogo deve redirecionar para a tela do menu de contexto do iniciante (contextoFacil), intermediário (contextoIntermediario) ou avançado (contextoAvancado).
+19 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil), intermediário (contextoIntermediario) ou avançado (contextoAvancado) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela das dificuldades (telaDificuldade).
+20 | Posicionar o jogo na tela do menu de contexto do iniciante (contextoFacil), intermediário (contextoIntermediario) ou avançado (contextoAvancado) | Clicar no botão "Continuar" | O jogo deve redirecionar para a tela da trilha (telaTrilha, telaTrilhaIntermediaria ou telaTrilhaAvancada).
+21 | Posicionar o jogo na tela da trilha (telaTrilha, telaTrilhaIntermediaria ou telaTrilhaAvancada) | Observar todos os elementos | A imagem de fundo deve estar carregada, o primeiro ícone de fase deve estar colorido e "pulando", enquanto os outros devem estar escuros.
+22 | Posicionar o jogo na tela da trilha (telaTrilha, telaTrilhaIntermediaria ou telaTrilhaAvancada) | Clicar no ícone de fase que estiver pulando | O jogo deve redirecionar para a parte das perguntas (cenaPergunta).
 23 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma errada | Um pop-up deve aparecer com uma explicação e a tela atrás deve levantar, sendo possível ver as alternativas, além de um botão para responder novamente.
 24 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder a questão de forma correta | Um pop-up deve aparecer parabenizando o jogador, com um botão de próxima pergunta.
-25 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente e clicar no "próxima pergunta" | Uma pergunta deve aparecer e devem ser repetidos os testes 18,19 e 20, até o término da fase.
+25 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Utilizar o Wink para obter uma dica | Um pop-up deve aparecer oferecendo uma dica contextualizada da pergunta e contexto para o jogador. 
+26 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Observar a pontuação representada por "R$" no canto superior direto da tela | A pontuação deve aumentar 10 pontos caso a pergunta for respondida corretamente na primeira tentativa, 3 pontos caso respondida corretamente na segunda tentativa e 5 pontos caso respondida corretamente após uso do Wink. 
+27 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) | O jogo deve redirecionar para a tela para das trilhas (telaTrilha, telaTrilhaIntermediario, telaTrilhaAvancado).
+28 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Clicar no botão de retorno (ícone de retorno no canto inferior direito) após responder uma ou mais perguntas | A pontuação permanece e ao responder a(s) mesma(s) pergunta(s) não haverá ganhos adicionais de pontuação.
+29 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente e clicar no "próxima pergunta" | Uma pergunta deve aparecer e devem ser repetidos os testes 23, 24, 25, 26, 27 e 28, até o término da fase.
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
