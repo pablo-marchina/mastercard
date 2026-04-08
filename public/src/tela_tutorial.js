@@ -1,25 +1,34 @@
-﻿class TelaTutorial extends Phaser.Scene {
+﻿// Extende a classe Phaser.Scene para criar a tela de tutorial
+class TelaTutorial extends Phaser.Scene {
     constructor() {
         super({ key: 'telaTutorial' });
     }
 
+    // Preload: carrega os assets visuais usados na tela de tutorial
     preload() {
         this.load.image('branco', 'assets/identidade_de_marca/branco.jpg');
         this.load.image('retangulo', 'assets/identidade_de_marca/retangulo_2.png');
-        this.load.image('lista', 'assets/navegacao/lista_branca.png');
-        this.load.image('botao', 'assets/identidade_de_marca/retangulo_2.png');
         this.load.image('seta', 'assets/navegacao/seta.png');
         this.load.image('voltar', 'assets/navegacao/voltar.png');
     }
 
+    // Create: monta os textos, destaques visuais, animações e o fluxo de navegação do tutorial
     create() {
+        // Background e barra superior: constroem a base visual da cena
         this.add.image(182.5, 300, 'branco');
         this.add.image(182.5, 45, 'retangulo').setDisplaySize(365, 90);
 
+        // true = primeiro clique avança para a segunda parte do tutorial
+        // false = segundo clique sai da cena e vai para a seleção de dificuldade
         this.primeiroClique = true;
+
+        // Guardamos isso para conseguir parar a animação quando o usuário clicar no "continuar", evitando que ela continue pulsando durante as transições
         this.animacaoBotao = null;
+
+        // Intervalo padrão entre a aparição dos parágrafos sequenciais. Guardados para não precisar alterar vários trechos manualmente
         const delayEntreParagrafos = 2700;
 
+        // Primeiro bloco do tutorial: explica a progressão por níveis
         const textoParagrafo1 = this.add.text(
             this.cameras.main.centerX,
             115,
@@ -33,13 +42,14 @@
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
+        // Fade do primeiro texto. O delay está em zero para ele aparecer imediatamente depois da cena ser criada
         this.tweens.add({
             targets: textoParagrafo1,
             alpha: 1,
-            duration: 600,
-            delay: 0
+            duration: 600
         });
 
+        // Segundo bloco: detalha que cada nível muda contexto e dificuldade
         const textoParagrafo2 = this.add.text(
             this.cameras.main.centerX,
             221,
@@ -53,6 +63,7 @@
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
+        // O segundo texto aparece depois do intervalo padrão para criar leitura escalonada
         this.tweens.add({
             targets: textoParagrafo2,
             alpha: 1,
@@ -60,6 +71,7 @@
             delay: delayEntreParagrafos
         });
 
+        // Terceiro bloco da primeira etapa: apresenta o Wink como ajuda do jogador
         const textoParagrafo3 = this.add.text(
             this.cameras.main.centerX,
             355,
@@ -73,6 +85,7 @@
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
+        // Quarto bloco: detalhamento da pontuação. Ele só se revela depois do primeiro clique no botão continuar
         const textoParagrafo4 = this.add.text(
             this.cameras.main.centerX,
             165,
@@ -86,6 +99,7 @@
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
+        // Quinto bloco: complementa a explicação da pontuação mostrando como os pontos são ganhos.
         const textoParagrafo5 = this.add.text(
             this.cameras.main.centerX,
             330,
@@ -99,6 +113,7 @@
             }
         ).setOrigin(0.5, 0).setAlpha(0);
 
+        // Recupera a pontuação global para exibir o mesmo HUD usado em outras cenas
         const pontuacao = this.registry.get('pontuacao') || 0;
         const textoPontuacao = this.add.text(335, 30, `R$ ${pontuacao}`, {
             fontFamily: 'Inclusive Sans',
@@ -107,23 +122,27 @@
             align: 'right'
         }).setOrigin(1, 0).setDepth(1000).setAlpha(0);
 
-        const circuloPontuacao = this.add.circle(314, 42, 28);
+        // Círculo de destaque em volta do HUD da pontuação
+        const circuloPontuacao = this.add.circle(312, 42, 28);
         circuloPontuacao.setStrokeStyle(3, 0xffffff, 1);
         circuloPontuacao.setFillStyle(0xffffff, 0.08);
         circuloPontuacao.setDepth(999);
         circuloPontuacao.setAlpha(0);
 
+        // Seta lateral apontando para a HUD de pontuação
         const setaPontuacao = this.add.image(203, 42, 'seta')
             .setScale(0.5)
             .setTint(0xffffff)
             .setDepth(999)
             .setAlpha(0);
 
+        // Usando make.graphics evita depender de um asset separado e mantém o estilo padronizado da interface.
         let graphics = this.make.graphics();
         graphics.fillStyle(0xB60000, 1);
         graphics.fillRoundedRect(0, 0, 180, 50, 25);
         graphics.generateTexture('botao_continuar', 180, 50);
 
+        // O botão é montado com imagem + texto dentro de um container, que facilita mover, escalar e animar tudo como uma coisa só
         const botaoImg = this.add.image(0, 0, 'botao_continuar');
         const botaoTexto = this.add.text(0, -2, 'Continuar', {
             fontFamily: 'Inclusive Sans',
@@ -136,6 +155,7 @@
         containerBotao.setSize(180, 50);
         containerBotao.setInteractive({ useHandCursor: true });
 
+        // Cria o effeito de expansão e contração do botão para chamar atenção do jogador
         const iniciarOndulacaoBotao = () => {
             this.animacaoBotao = this.tweens.add({
                 targets: containerBotao,
@@ -153,65 +173,74 @@
             duration: 600,
             delay: delayEntreParagrafos * 2,
             onComplete: () => {
+                // Aqui a função é chamada de fato para ligar a animação do botão.
                 iniciarOndulacaoBotao();
             }
         });
 
+        // Botão de voltar no canto inferior direito
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaInicial');
         });
 
+        // O botão continuar deve ter dois comportamentos:
+        // 1. no primeiro clique, troca os textos iniciais pelos textos sobre pontuação
+        // 2. no segundo clique, sai do tutorial e vai para a tela de dificuldade
         containerBotao.on('pointerdown', () => {
             if (this.primeiroClique) {
+                // Mudamos a flag para lembrar que a primeira etapa já foi concluída
+                // Assim, se o jogador clicar de novo depois, o código entra no outro bloco
                 this.primeiroClique = false;
+
+                // Desligamos o clique do botão por enquanto para evitar vários cliques seguidos durante a troca de textos e animações
                 containerBotao.disableInteractive();
 
+                // Se o botão estiver ondulando, a animação precisa parar agora. Isso evita que ele continue chamando atenção enquanto a próxima parte ainda está sendo explicada.
                 if (this.animacaoBotao) {
                     this.animacaoBotao.stop();
                     this.animacaoBotao = null;
                 }
+
+                // Garantimos que o botão volte ao tamanho normal antes de continuar a transição.
                 containerBotao.setScale(1);
 
+                // Reposta visual ao clique para dar o efeito de apertar
                 this.tweens.add({
                     targets: containerBotao,
                     scale: 0.95,
                     duration: 100,
                     yoyo: true,
                     onComplete: () => {
+                        // Depois do efeito do clique, escondemos os três primeiros textos com fade out
                         this.tweens.add({
                             targets: [textoParagrafo1, textoParagrafo2, textoParagrafo3],
                             alpha: 0,
                             duration: 600,
                             onComplete: () => {
-                                containerBotao.setAlpha(1);
+                                // Quarto parágrafo aparece
                                 this.tweens.add({
                                     targets: textoParagrafo4,
                                     alpha: 1,
                                     duration: 600,
-                                    delay: 0,
                                     onComplete: () => {
+                                        // Assim que o texto fala sobre pontuação, mostramos também o elemento real da interface: o R$, o círculo e a seta.
                                         this.tweens.add({
                                             targets: [circuloPontuacao, textoPontuacao, setaPontuacao],
                                             alpha: 0.65,
                                             duration: 400
                                         });
 
-                                        this.tweens.add({
-                                            targets: setaPontuacao,
-                                            x: setaPontuacao.x + 10,
-                                            duration: 600,
-                                            yoyo: true,
-                                            repeat: -1,
-                                            ease: 'Sine.easeInOut'
-                                        });
-
+                                        // Depois de um intervalo, mostramos o quinto parágrafo
                                         this.tweens.add({
                                             targets: textoParagrafo5,
                                             alpha: 1,
                                             duration: 600,
                                             delay: delayEntreParagrafos,
                                             onComplete: () => {
+                                                // Só quando o último texto termina de aparecer o botão volta a aceitar clique
                                                 containerBotao.setInteractive({ useHandCursor: true });
+
+                                                // A ondulação retoma quando o último parágrafo aparece
                                                 this.time.delayedCall(delayEntreParagrafos, () => {
                                                     iniciarOndulacaoBotao();
                                                 });
@@ -224,21 +253,26 @@
                     }
                 });
             } else {
+                // Se entrou aqui, significa que o jogador já viu as duas partes do tutorial, então ele pode seguir para a próxima tela
                 containerBotao.disableInteractive();
 
+                // Se o botão ainda estiver ondulando, a animação precisa parar antes da troca de cena
                 if (this.animacaoBotao) {
                     this.animacaoBotao.stop();
                     this.animacaoBotao = null;
                 }
-                containerBotao.setScale(1);
 
+                // Efeito de apertar o botão
                 this.tweens.add({
                     targets: containerBotao,
                     scale: 0.95,
                     duration: 100,
                     yoyo: true,
                     onComplete: () => {
+                        // Quando o efeito do clique termina, a câmera faz um fade out
                         this.cameras.main.fadeOut(700);
+
+                        // A nova cena só começa depois que o fade acabar completamente
                         this.cameras.main.once('camerafadeoutcomplete', () => {
                             this.scene.start('telaDificuldade');
                         });
