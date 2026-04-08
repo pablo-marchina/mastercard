@@ -105,12 +105,6 @@ class CenaPergunta extends Phaser.Scene {
         // Recria o texto da pontuação sempre que uma nova pergunta entra em tela
         this.criarPontuacao();
 
-        // Botão de saída direta para abandonar a cena e voltar
-        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true })
-            .on('pointerdown', () => {
-                this.scene.start('contextoFacil');
-            });
-
         // Cria os botões de alternativa com base nos dados da questão
         this.criarBotoes(dadosQuestao);
 
@@ -153,25 +147,16 @@ class CenaPergunta extends Phaser.Scene {
         // Balão decorativo usado como base visual para a fala do Wink
         this.add.image(168, 550, 'wink_bolha').setScale(0.6).setDepth(100);
 
-        // Segundo botão de voltar com navegação interna entre perguntas já visitadas
-        this.add.image(315, 560, 'voltar')
-            .setScale(0.8)
-            .setInteractive({ useHandCursor: true })
-            .on('pointerdown', () => {
-                if (this.indiceQuestao > 0) {
-                    // Ainda há perguntas anteriores: volta uma questão
-                    this.indiceQuestao--;
-                    this.montarQuestao();
-                } else {
-                    if (this.modo === 'intermediario') {
-                    this.scene.start('contextoIntermediario'); // O nome da sua cena de contexto intermediária
-                } else if (this.modo === 'avancado') {
-                    this.scene.start('contextoAvancado'); // O nome da sua cena de contexto avançada
-                } else {
-                    this.scene.start('contextoFacil');
-                    }
-                }
-            });
+        // Botão de voltar com navegação interna entre perguntas já visitadas
+        this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
+            if (this.indiceQuestao > 0) {
+                this.indiceQuestao--;
+                this.montarQuestao();
+            } else {
+                // Passa ilha e modo para que contextoFacil.init() exiba o contexto correto
+                this.scene.start('contextoFacil', { ilha: this.ilha, modo: this.modo });
+            }
+        });
 
         // Timer que troca a frase do Wink em intervalos fixos para não deixar a HUD parada
         this.time.addEvent({
@@ -262,7 +247,7 @@ class CenaPergunta extends Phaser.Scene {
             this.timerBloqueioAlternativas.remove(false);
         }
 
-        // O desbloqueio acontece sozinho após 6 segundos, sem feedback visual, como pedido para manter a tela limpa
+        // O desbloqueio acontece sozinho após "500ms, sem feedback visual, como pedido para manter a tela limpa
         this.timerBloqueioAlternativas = this.time.delayedCall(500, () => {
             this.alternativasBloqueadas = false;
             this.timerBloqueioAlternativas = null;

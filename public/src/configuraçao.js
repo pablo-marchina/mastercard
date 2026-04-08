@@ -172,7 +172,7 @@ class Configuracao extends Phaser.Scene {
 
         // Lê o estado atual (se não existir, o padrão é true/ligado)
         let estadoMusica = this.registry.get('musica_ligada') !== false;
-        let estadoSom = this.registry.get('sfx_ligado') !== false;
+        let estadoSom = this.registry.get('sfxLigado') !== false;
 
         // Cria o botão de música já com a imagem correta baseada no estado atual
         this.btnMusica = this.add.image(160, 360, estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
@@ -203,9 +203,9 @@ class Configuracao extends Phaser.Scene {
         this.btnSom.on('pointerdown', () => {
             // Inverte o estado
             estadoSom = !estadoSom;
-            let permissaoSom = this.registry.get('sfx_ligado');
+            let permissaoSom = this.registry.get('sfxLigado');
             // Salva no registry para as Cenas de Pergunta lerem
-            this.registry.set('sfx_ligado', estadoSom);
+            this.registry.set('sfxLigado', estadoSom);
             
             // Atualiza a imagem do botão
             this.btnSom.setTexture(estadoSom ? 'som' : 'som-off').setScale(0.8);
