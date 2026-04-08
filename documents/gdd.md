@@ -112,7 +112,7 @@ A análise a seguir detalha o posicionamento estratégico da Mastercard no desen
 
 **Forças (Strengths)**
 
-Marca Global com Credibilidade Consolidada: A Mastercard detém um reconhecimento internacional inigualável, consolidando-se como uma das maiores bandeiras de cartões do mundo. No Brasil, sua dominância é expressiva, controlando aproximadamente 60% do mercado. Avaliada em $22,495 bilhões pela Brand Finance (2025), a marca carrega décadas de construção de confiança e segurança, ativos que serão transferidos diretamente para o aplicativo Masterclass, reduzindo a barreira de entrada e aumentando a confiança do usuário no conteúdo educativo oferecido.
+- Marca Global com Credibilidade Consolidada: A Mastercard detém um reconhecimento internacional inigualável, consolidando-se como uma das maiores bandeiras de cartões do mundo. No Brasil, sua dominância é expressiva, controlando aproximadamente 60% do mercado. Avaliada em $22,495 bilhões pela Brand Finance (2025), a marca carrega décadas de construção de confiança e segurança, ativos que serão transferidos diretamente para o aplicativo Masterclass, reduzindo a barreira de entrada e aumentando a confiança do usuário no conteúdo educativo oferecido.
 
 Rede Ampla de Parceiros e Interoperabilidade B2B: O modelo de negócio da Mastercard é pautado em uma vasta rede de parcerias com as principais instituições financeiras do país (Itaú, Bradesco, Santander, Banco do Brasil, Nubank, Inter, entre outros). Essa capilaridade facilita a integração tecnológica e a promoção do jogo dentro de ecossistemas bancários já consolidados, permitindo que a solução alcance milhões de usuários por meio de canais de distribuição pré-existentes.
 
@@ -122,7 +122,7 @@ Expertise Tecnológica e Infraestrutura de Dados: A capacidade técnica da compa
 
 **Oportunidades (Opportunities)**
 
-Déficit de Alfabetização Financeira no Brasil: Dados da FEBRABAN e do IBGE revelam um cenário crítico: 40% dos brasileiros possuem baixo letramento financeiro e 72% das famílias enfrentam dificuldades severas para fechar o orçamento mensal. Essa lacuna estrutural representa uma oportunidade de "oceano azul" para uma solução digital que transforme a educação financeira em um ativo acessível, posicionando a Mastercard como uma líder em responsabilidade social e educação econômica.
+- Déficit de Alfabetização Financeira no Brasil: Dados da FEBRABAN e do IBGE revelam um cenário crítico: 40% dos brasileiros possuem baixo letramento financeiro e 72% das famílias enfrentam dificuldades severas para fechar o orçamento mensal. Essa lacuna estrutural representa uma oportunidade de "oceano azul" para uma solução digital que transforme a educação financeira em um ativo acessível, posicionando a Mastercard como uma líder em responsabilidade social e educação econômica.
 
 Ascensão do Game-Based Learning (Educação Gamificada): Com projeções da Market.us (2025/2026) indicando que 72% dos jovens se engajam mais com conteúdos gamificados, o Masterclass se posiciona na vanguarda pedagógica. A capacidade de reter a atenção em até 93% em comparação a métodos tradicionais permite que a Mastercard crie um novo padrão de fidelização e aprendizado para as gerações Z e Alpha.
 
@@ -134,7 +134,7 @@ Aumento da Inserção Produtiva da Juventude: A queda na proporção da geraçã
 
 **Fraquezas (Weaknesses)**
 
-Dependência Estrutural do Modelo B2B: Devido à sua natureza de bandeira e não de banco emissor, a Mastercard possui autonomia limitada para oferecer recompensas financeiras diretas (como cashbacks ou isenções) sem a adesão e aprovação contratual das instituições parceiras, o que pode engessar a agilidade estratégica de certas campanhas de incentivo dentro do jogo.
+- Dependência Estrutural do Modelo B2B: Devido à sua natureza de bandeira e não de banco emissor, a Mastercard possui autonomia limitada para oferecer recompensas financeiras diretas (como cashbacks ou isenções) sem a adesão e aprovação contratual das instituições parceiras, o que pode engessar a agilidade estratégica de certas campanhas de incentivo dentro do jogo.
 
 Distanciamento da Jornada B2C Direta: A ausência de uma interface direta de conta bancária com o consumidor final pode dificultar a promoção orgânica do aplicativo, tornando o projeto Masterclass dependente de esforços de marketing conjuntos ou da integração dentro dos aplicativos dos bancos emissores.
 
@@ -144,7 +144,7 @@ Alta Dependência da Percepção de Valor da Bandeira: Como o aplicativo é posi
 
 **Ameaças (Threats)**
 
-Concorrência Agressiva de Fintechs Nativas (B2C): Players como Nubank e C6 Bank possuem acesso direto ao usuário final e já implementam programas educativos gamificados (Nunos, C6 Experience) dentro de suas próprias plataformas, o que pode canibalizar o tempo de atenção do público-alvo que já está fidelizado a essas interfaces.
+- Concorrência Agressiva de Fintechs Nativas (B2C): Players como Nubank e C6 Bank possuem acesso direto ao usuário final e já implementam programas educativos gamificados (Nunos, C6 Experience) dentro de suas próprias plataformas, o que pode canibalizar o tempo de atenção do público-alvo que já está fidelizado a essas interfaces.
 
 Desintermediação Tecnológica via Sistemas Account-to-Account (A2A): A hegemonia do Pix e a evolução do Open Finance (BCB, 2026) reduzem a centralidade do uso do cartão nas transações cotidianas. Essa mudança de comportamento pode diminuir o interesse dos usuários em se aprofundar nas mecânicas específicas de crédito e bandeiras tradicionais ensinadas no jogo.
 
