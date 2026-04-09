@@ -787,7 +787,6 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --------------- | --- 
-
 1 | Pegar o link do GitLab Pages | Clicar no link do GitLab Pages | O jogo deve abrir na tela inicial (telaInicial) com todas as funcionalidades.
 2 | Posicionar o jogo na tela inicial (telaInicial) | Clicar no ícone de som | O som deve ser desativado e o ícone deve mudar visualmente para indicar som desligado.
 3 | Posicionar o jogo na tela inicial (telaInicial) com o ícone de som indicando som desligado | Clicar novamente no ícone de som | O som deve ser reativado e o ícone deve mudar visualmente para indicar som ligado.
