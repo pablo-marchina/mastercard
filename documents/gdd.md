@@ -375,9 +375,7 @@ Em conjunto, essas referências contribuem para três pilares do Masterclass: (1
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
-*Sessão que será atualizada após a instrução de playtest com a Bruna*
-
-# <a name="c3"></a>3. Game Design (sprints 2 e 3)
+A jornada completa do jogo foi desenhada para oferecer uma experiência imersiva e engajadora, com duração média de: 45 minutos.
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
@@ -982,10 +980,25 @@ Achou o jogo com diversidade? | Pra ela sim, mas não sabe dizer no geral
 Nota geral do jogo | 9 
 O que poderia melhorar? | Adaptar o nível de difculdades
 
+### 5.2.1.2 Registro dos testes com público-alvo
 
+Para consultar os dados consolidados, comentários detalhados e as métricas completas que embasaram este plano de melhorias, acesse a planilha oficial com os resultados dos testes de público-alvo no link abaixo:
 
+<a href="https://docs.google.com/spreadsheets/d/1jCE2-ZjgHhukSENORrhPYpbHNvBDWiINYda6syd2lDQ/edit?resourcekey=&gid=1858847429#gid=1858847429">Teste com o Público-Alvo</a>
 
+### 5.2.1.3 Análise das respostas e principais conclusões
 
+Os testes do Masterclass foram realizados em dois formatos complementares: um teste de jogabilidade conduzido com 6 jogadores internos do Inteli em 1º de abril de 2026, e um teste com o público-alvo respondido por 11 participantes externos entre 8 e 9 de abril de 2026, com perfis variados, faixas etárias de menos de 18 até 54 anos, diferentes níveis de educação financeira (de 1 a 10 na autoavaliação) e diferentes relações com jogos digitais, incluindo jogadores frequentes, casuais e pessoas que nunca jogam.
+
+**Recepção geral positiva**. A nota média atribuída ao jogo no teste com o público-alvo foi de aproximadamente 9,1 em 10, com 6 dos 11 participantes dando nota máxima. No teste de jogabilidade, a média ficou em 8,7, com notas variando entre 7 e 10. A grande maioria dos participantes afirmou que indicaria o jogo para algum conhecido, e nenhum respondente classificou o jogo como frustrante, irritante ou entediante de forma relevante, as médias nessas dimensões ficaram todas próximas de 1 em uma escala de 1 a 5.
+
+**Intuitividade e facilidade de uso confirmadas**. Praticamente todos os participantes do teste com o público-alvo atribuíram nota máxima para clareza das instruções (campo "as instruções foram fáceis de compreender") e para a progressão ("ficou claro o que eu precisava fazer para avançar"). No teste de jogabilidade, 100% dos 6 jogadores conseguiram iniciar o jogo sem dificuldades e progredir nas fases. Isso valida que a jornada do usuário foi bem estruturada e que o jogo não impõe barreiras de entrada relevantes.
+
+**Wink subutilizado**. Um achado consistente nos dois testes foi o baixo uso do mascote Wink. No teste com o público-alvo, a maioria dos participantes declarou não ter utilizado o Wink em nenhum momento. No teste de jogabilidade, dois jogadores relataram explicitamente não ter percebido a presença do Wink na tela, e uma participante relatou que "perguntou o que é o Wink" por falta de apresentação prévia do personagem. Esse dado indica que o recurso de dica — central para a proposta pedagógica do jogo, não está sendo ativado de forma natural pela maioria dos jogadores.
+
+**Problemas técnicos recorrentes**. Os dois testes identificaram bugs que afetaram a experiência de parte dos jogadores. O mais citado foi a resolução baixa do texto e das imagens, descrita como "embaçado", "borrado" ou "pouco nítido" por múltiplos participantes de perfis diferentes. O segundo problema mais frequente foi o bug no desbloqueio do nível avançado: ao menos três participantes do teste com o público-alvo relataram não conseguir avançar para o terceiro nível após concluir o intermediário, sendo obrigados a repetir fases ou desistir da progressão. Um participante também identificou uma questão com pergunta e alternativa de resposta trocadas no nível intermediário.
+
+**Percepção de ritmo e dinâmica**. Dois dos seis jogadores do teste de jogabilidade classificaram a progressão como "muito lenta" e sugeriram que o jogo fosse mais ágil. Além disso, alguns participantes mencionaram a ausência de dinâmicas adicionais além do formato de quiz, sinalizando que a estrutura de trivia, embora eficaz, pode se tornar repetitiva para jogadores mais experientes ao longo de sessões mais longas.
 
 ### 5.2.2 Melhorias
 
