@@ -989,7 +989,51 @@ O que poderia melhorar? | Adaptar o nível de difculdades
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+## Plano de Melhorias do Jogo
+
+Com base nos resultados consolidados dos testes de jogabilidade e testes com o público-alvo, a equipe identificou oportunidades essenciais para refinar a experiência do usuário, corrigir falhas técnicas e aumentar o engajamento. O plano de melhorias foi estruturado nas seguintes frentes de ação:
+
+---
+
+### 1. Correções Técnicas e de Bugs
+**Prioridade: Alta**
+
+Vários jogadores relataram problemas técnicos que prejudicaram a fluidez da experiência ou impediram o progresso. As ações para mitigar esses problemas incluem:
+
+- **Correção de Bloqueio de Progressão:** Solucionar o bug relatado onde o jogador fica preso em um loop (ex: *"refazendo 3 vezes a última fase do segundo nível e não consegui avançar"*).
+- **Ajuste de Rolagem e Clique:** Corrigir a falha em que rolar a tela para baixo faz com que o jogador clique acidentalmente na alternativa errada.
+- **Calibragem de Sensibilidade:** Reduzir a "sensibilidade alta ao toque nas respostas" relatada por usuários mobile, implementando um pequeno delay ou confirmação para evitar respostas acidentais.
+
+---
+
+### 2. Melhorias de Interface (UI) e Acessibilidade Visual
+**Prioridade: Média**
+
+Embora o design geral tenha sido muito elogiado e considerado alinhado à proposta, alguns detalhes visuais prejudicaram a leitura e a imersão:
+
+- **Legibilidade Textual:** Corrigir o problema de "textos embaçados/borrados" e aumentar a espessura e o tamanho da fonte, que foi considerada muito fina e pequena para leitura confortável em dispositivos móveis.
+- **Ajuste de Layout:** Remover as barras pretas de formatação que apareceram na tela de alguns testadores, garantindo que o jogo seja perfeitamente responsivo ao tamanho da tela do celular.
+
+---
+
+### 3. Onboarding e Contextualização
+**Prioridade: Média**
+
+Alguns jogadores iniciaram a partida sem entender plenamente o objetivo e os elementos da interface. Para melhorar os primeiros minutos de jogo, propõe-se:
+
+- **Introdução Clara:** Adicionar uma tela rápida de tutorial no início que explique o contexto do jogo, como a pontuação funciona e instruções básicas (como indicativos visuais de "clique aqui").
+- **Apresentação do NPC Wink:** Como relatado por testadores, o personagem Wink apareceu sem aviso prévio. Será criada uma breve introdução do personagem no início da jornada, explicando quem ele é e que sua função é fornecer dicas e apoio didático.
+
+---
+
+### 4. Ritmo de Jogo e Engajamento
+**Prioridade: Baixa / Trabalhos Futuros**
+
+Testadores mais experientes (Hardcore e Casuais) acharam a percepção de progressão do jogo "muito lenta". Para tornar a experiência mais dinâmica:
+
+- **Ajuste de Pacing:** Acelerar as transições entre perguntas e fases para deixar a dinâmica de respostas mais ágil.
+- **Inclusão de Áudio:** Implementar uma trilha sonora de fundo e efeitos sonoros (SFX) para acertos, erros e cliques nos botões, melhorando o *game feel*.
+- **Novas Dinâmicas:** Estudar a inclusão de mecânicas adicionais além de perguntas e respostas para diversificar a interação e aumentar a retenção.
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
 
