@@ -533,7 +533,6 @@
 &emsp;	\# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
 &emsp;	1 | Quiz Master | Trilha em loop durante a navegação no mapa das Ilhas da Vida (telaTrilha) | Música | BackgroundMusicMaster | https://pixabay.com/pt/music/otimista-quiz-master-382651/
-&emsp;	2 | Game loading (Tela Inicial) | Jingle de abertura ao passar pela loading screen |  SFX | Pixabay | 
 
 &emsp;**Efeitos sonoros – Interface**
 
@@ -543,8 +542,8 @@
 
 &emsp;	\# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
-&emsp;	3 | Game Loading Sound Effect | Reproduzido durante a tela de carregamento inicial ao abrir o jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-game-loading-sound-effect-380367/
-&emsp;	4 | Som de Clique | Toque ao clicar em elementos do jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/ui-click/
+&emsp;	2 | Game Loading Sound Effect | Reproduzido durante a tela de carregamento inicial ao abrir o jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-game-loading-sound-effect-380367/
+&emsp;	3 | Som de Clique | Toque ao clicar em elementos do jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/ui-click/
 
 &emsp;**Efeitos sonoros – Respostas**
 
@@ -554,10 +553,10 @@
 
 &emsp;	\# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
-&emsp;	5 | Pop up Sound | Acionado após clique na ilha ao mostrar contexto | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-pop-up-notify-smooth-modern-332448/
-&emsp;	6 | Som Resposta Correta | Reforço positivo adicional exibido junto ao pop-up de parabenização do Wink | SFX | freesound_community | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
-&emsp;	7 | Incorrect Answer Game Show Alert | Acionado imediatamente ao jogador selecionar a alternativa errada | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-incorrect-answer-game-show-alert-1-504513/
-&emsp;	8 | Som Resposta Errada | Som de erro ao clicar em algo que não está desbloqueado | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-wrong-47985/
+&emsp;	4 | Pop up Sound | Acionado após clique na ilha ao mostrar contexto | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-pop-up-notify-smooth-modern-332448/
+&emsp;	5 | Som Resposta Correta | Reforço positivo adicional exibido junto ao pop-up de parabenização do Wink | SFX | freesound_community | https://pixabay.com/pt/sound-effects/tecnologia-correct-game-show-alert-499485/
+&emsp;	6 | Incorrect Answer Game Show Alert | Acionado imediatamente ao jogador selecionar a alternativa errada | SFX | Pixabay | https://pixabay.com/pt/sound-effects/tecnologia-incorrect-answer-game-show-alert-1-504513/
+&emsp;	7 | Som Resposta Errada | Som de erro ao clicar em algo que não está desbloqueado | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-wrong-47985/
 
 &emsp;**Efeitos sonoros – Progressão e Conquistas**
 
@@ -567,8 +566,9 @@
 
 &emsp;	\# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
-&emsp;	10 | Musical Cartoon Game Upgrade | Desbloqueio de nível de dificuldade (Iniciante → Intermediário → Avançado) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/musical-cartoon-game-upgrade-494470/
-&emsp;	11 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
+&emsp;	8 | Musical Cartoon Game Upgrade | Desbloqueio de nível de dificuldade (Iniciante → Intermediário → Avançado) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/musical-cartoon-game-upgrade-494470/
+&emsp;	9 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
+&emsp;  10 | Inspiring Corporate - Short | Conclusão surpreenda | SFX | freesound_community | https://pixabay.com/pt/music/corporativo-inspiring-corporate-short-110359/
 
 ## 3.4. Inventário e Bestiário
 
