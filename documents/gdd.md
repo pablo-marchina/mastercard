@@ -1,4 +1,4 @@
-<img src="../documents/assets/logointeli.png">
+<p align="center"><img src="../documents/assets/logointeli.png"></p>
 
 
 # GDD - Game Design Document - Módulo 1 - Inteli
@@ -103,7 +103,10 @@ Como o setor financeiro está em constante transformação digital, as empresas 
 
 ### 1.1.2. Análise SWOT
 
-<img src="/documents/assets/matriz_analise_swot.png">
+<p align="center"><img src="/documents/assets/matriz_analise_swot.png"></p>
+
+<p align="center"><strong>Figura 2 — Matriz SWOT do projeto Masterclass.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 **Matriz SWOT**
 A análise a seguir detalha o posicionamento estratégico da Mastercard no desenvolvimento do projeto Masterclass, avaliando as forças e fraquezas inerentes à organização, bem como as oportunidades e ameaças que permeiam o dinâmico mercado de meios de pagamento e educação financeira em 2026.
@@ -178,7 +181,10 @@ Consolidar-se como referência nacional em educação financeira gamificada, amp
 
 O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
-![Canvas do Jogo](/documents/assets/imagem_canvas_proposta_de_valor.jpeg)
+<p align="center"><img src="/documents/assets/imagem_canvas_proposta_de_valor.jpeg"></p>
+
+<p align="center"><strong>Figura 3 — Canvas de Proposta de Valor.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 
 **A. Perfil do Cliente — Usuário em Consolidação Financeira**
@@ -209,17 +215,20 @@ Com 81,7 milhões de inadimplentes no Brasil em fevereiro de 2026, a educação 
 
 ### 1.1.5. Descrição da Solução Desenvolvida
 
-O desenvolvimento do Masterclass parte do reconhecimento de um déficit estrutural crônico: a ausência de educação financeira acessível e prática para o público brasileiro. O problema central que o nosso projeto ataca é o ciclo de endividamento gerado pela tomada de decisões impulsivas e pelo uso inadequado de linhas de crédito de alto custo. Esse diagnóstico é drasticamente sustentado pelos dados mais recentes: conforme o Mapa da Inadimplência da Serasa (Fev/2026), o Brasil atingiu o recorde histórico de 81,7 milhões de inadimplentes. A raiz deste sufocamento reflete-se nos índices da FEBRABAN, que apontam que 40% da população possui baixo letramento financeiro, um comportamento que leva a erros críticos de gestão. Para a Mastercard, que detém cerca de 60% de market share no país (NORBR), essa assimetria de informação representa não apenas um risco reputacional, mas uma oportunidade estratégica de intervir de forma pedagógica através do Game-Based Learning.
+O desenvolvimento do Masterclass parte do reconhecimento de um déficit estrutural crônico: a ausência de educação financeira acessível e prática para o público brasileiro. O problema central que o nosso projeto ataca é o ciclo de endividamento gerado pela tomada de decisões impulsivas e pelo uso inadequado de linhas de crédito de alto custo. Esse diagnóstico é drasticamente sustentado pelos dados mais recentes: conforme o Mapa da Inadimplência da Serasa (Fev/2026), o Brasil atingiu o recorde histórico de 81,7 milhões de inadimplentes. A raiz deste sufocamento reflete-se nos índices da FEBRABAN, que apontam que 40% da população possui baixo letramento financeiro, um comportamento que leva a erros críticos de gestão. Para a Mastercard, que detém cerca de 60% de participação de mercado no país (NORBR), essa assimetria de informação representa não apenas um risco reputacional, mas uma oportunidade estratégica de intervir de forma pedagógica através do Game-Based Learning.
 
 Para mitigar esse cenário, o Masterclass é estruturado como uma trivia narrativa mobile que utiliza a gamificação para transformar conceitos abstratos em uma experiência de aprendizado interativo e ativo. A proposta de valor reside em simular a vida real por meio de missões financeiras progressivas divididas em cinco "Ilhas da Vida". Diferente de um quiz estático, a experiência prática do usuário ocorre por meio de tomada de decisões em cenários críticos: o jogador vivencia dilemas como a escolha entre pagar o valor mínimo ou total de uma fatura sob juros de 440% a.a., ou a necessidade de gerenciar o limite de um cartão pré-pago para emergências na Ilha da Juventude. Essas funcionalidades representam a evolução temporal do jogador, dos 14 anos até a aposentadoria, introduzindo gradativamente o portfólio Mastercard (Pré-pago, Débito e Crédito).
 
-A experiência do usuário (UX) foi projetada estritamente para dispositivos móveis, visto que 99% dos brasileiros acessam a internet via smartphones (CETIC, 2026). A jornada segue um fluxo fluído de entrada, interação, aprendizado e resultado. Durante a interação, o usuário não apenas responde perguntas, mas enfrenta desafios de gestão de orçamento onde cada escolha impacta seu saldo simbólico em R$. O aprendizado ocorre via feedback imediato e contextual: a cada decisão, o mascote NPC "Wink" intervém com um "tradutor de economês", explicando o raciocínio matemático e prático por trás daquela escolha. Caso o jogador tome uma decisão prejudicial, o ambiente safe-to-fail permite que ele visualize a "bola de neve" dos juros antes de reiniciar a missão com uma nova estratégia, consolidando o repertório de forma progressiva.
+A experiência do usuário (UX) foi projetada estritamente para dispositivos móveis, visto que 99% dos brasileiros acessam a internet via smartphones (CETIC, 2026). A jornada segue um fluxo fluido de entrada, interação, aprendizado e resultado. Durante a interação, o usuário não apenas responde perguntas, mas enfrenta desafios de gestão de orçamento onde cada escolha impacta seu saldo simbólico em R$. O aprendizado ocorre via feedback imediato e contextual: a cada decisão, o mascote NPC "Wink" intervém com um "tradutor de economês", explicando o raciocínio matemático e prático por trás daquela escolha. Caso o jogador tome uma decisão prejudicial, o ambiente safe-to-fail permite que ele visualize a "bola de neve" dos juros antes de reiniciar a missão com uma nova estratégia, consolidando o repertório de forma progressiva.
 
 Os impactos gerados pela solução distribuem-se de forma tridimensional. Para o usuário final, o benefício é a construção de autonomia e a redução drástica de erros cotidianos, refletindo na melhoria do seu score de crédito a longo prazo. Para a Mastercard, a plataforma atua como branding institucional e captadora de dados comportamentais sobre as reais dificuldades do mercado, gerando ativos estratégicos para a diferenciação competitiva. Por fim, para a sociedade, o projeto gera impacto real em inclusão financeira, dialogando com os Objetivos de Desenvolvimento Sustentável (ODS) da Agenda 2030 para a promoção do crescimento econômico sustentável e consciente.
 
 ### 1.1.6. Matriz de Riscos
 
-<img src="../documents/assets/matriz_de_riscos_masterclass_heatmap.png">
+<p align="center"><img src="../documents/assets/matriz_de_riscos_masterclass_heatmap.png"></p>
+
+<p align="center"><strong>Figura 4 — Matriz de riscos do projeto Masterclass.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 O risco R1, travamentos e baixa responsividade, apresenta probabilidade alta e impacto alto, pois pode ocorrer durante a execução do projeto e comprometer diretamente a navegação entre menu, carregamento, inserção do nome do jogador e fases. Seus principais KPIs são tempo médio de carregamento abaixo de 3 segundos, taxa de crash inferior a 1% e taxa de sucesso superior a 95% no fluxo inicial. A resposta deve combinar prevenção e mitigação, com testes em diferentes tamanhos de tela e aparelhos, correção de gargalos de renderização e validação de responsividade em cada sprint, tendo como meta SMART eliminar travamentos críticos no fluxo principal até a homologação final.
 
@@ -253,7 +262,7 @@ Por fim, o verdadeiro teste de fogo do Masterclass reside na sua eficácia pedag
 
 
 ## 1.2. Requisitos do Projeto
--Requisitos necessários para o desenvolvimento do jogo.
+Requisitos necessários para o desenvolvimento do jogo.
 
     - Desenvolver o jogo para WebMobile
     
@@ -323,7 +332,7 @@ Por fim, o verdadeiro teste de fogo do Masterclass reside na sua eficácia pedag
         - Criar um botão para continuar para a próxima pergunta
     
     - Criar um sistema de pontuação
-        - Desenhá-lo de forma que, a pontuação seja conta em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
+        - Desenhá-lo de forma que, a pontuação seja contada em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
     
     - Implementar sistema de avanço entre as fases
         - Decidir se será baseado na pontuação do Jogador ou em completar as fases anteriores
@@ -355,7 +364,7 @@ O Masterclass enquadra-se no gênero de Trívia Narrativa, combinando a mecânic
 
 ### 2.2.2. Plataforma do Jogo
 
-O jogo foi desenvolvido para a plataforma WebMobile, com execução direta no navegador. A escolha pelo formato mobile visa maximizar a acessibilidade, adequando-se ao facto de que 78% do público-alvo utiliza o smartphone como dispositivo principal de acesso. A opção técnica pelo ambiente Web foi adotada para contornar restrições de instalação de software, permitindo acesso imediato multiplataforma (Android e iOS) sem a necessidade de descarregar aplicações.
+O jogo foi desenvolvido para a plataforma WebMobile, com execução direta no navegador. A escolha pelo formato mobile visa maximizar a acessibilidade, adequando-se ao fato de que 78% do público-alvo utiliza o smartphone como dispositivo principal de acesso. A opção técnica pelo ambiente Web foi adotada para contornar restrições de instalação de software, permitindo acesso imediato multiplataforma (Android e iOS) sem a necessidade de baixar aplicativos.
 
 ### 2.2.3. Número de jogadores
 
@@ -363,7 +372,7 @@ Single-player (Um jogador), focado na jornada de progressão e aprendizagem indi
 
 ### 2.2.4. Títulos semelhantes e inspirações
 
-A construção do Masterclass foi inspirada por diferentes jogos que combinam progressão visual por fases, tomadas de decisão com consequências e simulação de situações reais, elementos fundamentais para a proposta do projeto. Entre as principais referências visuais está o Candy Crush Saga. O jogo utiliza um mapa em formato de trilha com fases representadas por "ilhas" ou pontos sequenciais, criando uma sensação de progresso. Essa estrutura inspira diretamente a ideia de organizar as fases do Masterclass em um “caminho da vida”, no qual cada etapa representa um momento da jornada financeira do jogador. Além disso, a lógica de desbloqueio progressivo e botão individual para cada fase serve como base paA construção do Masterclass foi inspirada por diferentes jogos que combinam progressão por fases, tomada de ra o design de navegação e progressão por dificuldade (iniciante, intermediário e expert).
+A construção do Masterclass foi inspirada por diferentes jogos que combinam progressão por fases, tomadas de decisão com consequências e simulação de situações reais, elementos fundamentais para a proposta do projeto. Entre as principais referências visuais está o Candy Crush Saga. O jogo utiliza um mapa em formato de trilha com fases representadas por "ilhas" ou pontos sequenciais, criando uma sensação de progresso. Essa estrutura inspira diretamente a ideia de organizar as fases do Masterclass em um “caminho da vida”, no qual cada etapa representa um momento da jornada financeira do jogador. Além disso, a lógica de desbloqueio progressivo e o botão individual para cada fase serve como base para o design de navegação e progressão por dificuldade (iniciante, intermediário e expert).
 
 Outra referência essencial é o BitLife, que trabalha a progressão da vida do personagem por meio de decisões sequenciais. No BitLife, o jogador vivencia diferentes fases da vida (infância, juventude, vida adulta) tomando decisões que impactam indicadores como dinheiro, felicidade e carreira. Essa estrutura inspira o conceito do Masterclass de criar fases que possam seguir uma sequência lógica (por exemplo, da infância à vida adulta financeira) ou apresentar situações independentes, sempre baseadas em escolhas e consequências mensuráveis.
 
@@ -377,7 +386,7 @@ A jornada completa do jogo foi desenhada para oferecer uma experiência imersiva
 
 ## 3.1. Enredo do Jogo
 
-O Masterclass é um jogo de trivia narrativa que conduz o jogador por uma jornada financeira simulada ao longo das diferentes fases da vida. A experiência é estruturada 3 trilhas: Iniciante, Intermediário e Avançado, com dificuldade crescente, todos dividos em "Ilhas da Vida". Cada ilha representa um período etário, da pré-adolescência à aposentadoria, e introduz progressivamente os produtos e conceitos do ecossistema Mastercard: cartão pré-pago, junto com conceitos iniciais e hábitos financeiros saudáveis, débito e crédito.
+O Masterclass é um jogo de trivia narrativa que conduz o jogador por uma jornada financeira simulada ao longo das diferentes fases da vida. A experiência é estruturada em 3 trilhas: Iniciante, Intermediário e Avançado, com dificuldade crescente, todos divididos em "Ilhas da Vida". Cada ilha representa um período etário, da pré-adolescência à aposentadoria, e introduz progressivamente os produtos e conceitos do ecossistema Mastercard: cartão pré-pago, junto com conceitos iniciais e hábitos financeiros saudáveis, débito e crédito.
 
 A narrativa é construída por cenários contextuais apresentados em cards de perguntas escritos em primeira pessoa. Ao responder cada questão, o jogador ocupa o papel de protagonista de sua própria jornada financeira, tomando decisões que afetam um saldo simbólico e desbloqueiam fases subsequentes. Assim, a progressão é condicionada ao desempenho: avançar de trilha requer uma taxa de acerto mínima, sendo direta ou indireta (errar ou pedir dica e depois acertar, ao custo de pontuação reduzida).
 
@@ -393,7 +402,10 @@ Diferente de jogos de aventura ou RPG, o Masterclass opta pela ausência de um p
 
 O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. 
 
-<img src="../documents/assets/wink.png">
+<p align="center"><img src="../documents/assets/wink.png"></p>
+
+<p align="center"><strong>Figura 5 — Wink, robô pedagógico do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
@@ -415,9 +427,14 @@ O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A exper
 
 O ambiente principal do jogo é um mapa em formato de trilha, inspirado na progressão visual de *Candy Crush*. As fases são representadas por "Ilhas da Vida" ou pontos sequenciais interconectados. Estas ilhas possuem designs diferentes e condizentes com a temática de "caminho da vida", agrupando cards de perguntas baseadas em situações reais do cotidiano financeiro.
 
-<img src="/documents/assets/telaTrilha.jpg">
+<p align="center"><img src="/documents/assets/telaTrilha.jpg"></p>
 
-Abaixo estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
+<p align="center"><strong>Figura 6 — Mapa das Ilhas da Vida.</strong><br><em>Fonte: elaboração própria.</em></p>
+
+
+A seguir estão detalhadas as fases presentes no mapa, que representam os diferentes momentos da jornada de vida do jogador:
+
+<p align="center"><strong>Tabela 1 — Fases presentes no mapa das ilhas da vida.</strong><br><em>Fonte: elaboração própria.</em></p>
 
 | Fase | Etapa da Vida | Faixa Etária | Tema das Perguntas e Foco Financeiro | Quantidade de Questões |
 | :--- | :--- | :--- | :--- | :--- |
@@ -442,10 +459,10 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
     A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
     * **Nível Iniciante:** Desbloqueado por padrão. É o ponto de partida obrigatório para qualquer trilha escolhida.
     * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante.
-    * **Nível Díficil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário.
+    * **Nível Difícil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário.
 
 * **Navegação Dentro das Fases (Ilhas):**
-    * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da fase Pré-adolescente até a Aposentadoria).
+    * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da pré-adolescência à aposentadoria).
     * Dentro da fase, a navegação ocorre card a card. Após responder, o jogador deve usar o botão de "continuar" para ir à próxima questão.
     * **Condição de avanço na pergunta:** Se o jogador errar uma questão, ele recebe uma explicação e é obrigado a responder a mesma pergunta novamente até acertar, sendo este um requisito para prosseguir na fase.
 
@@ -455,15 +472,18 @@ O Masterclass não possui condições climáticas ou elementos de tempo como fat
 
 ### 3.3.4. Concept Art
 
-<img src="/documents/assets/conceptArt.jpg">
+<p align="center"><img src="/documents/assets/conceptArt.jpg"></p>
 
-Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
+<p align="center"><strong>Figura 7 — Concept art inicial do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ### 3.3.5. Trilha sonora
 
 A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo e oferecem feedback imediato ao jogador em cada ação relevante.
 
 **Músicas de fundo**
+
+<p align="center"><strong>Tabela 2 — Músicas de fundo.</strong><br><em>Fonte: elaboração própria, com trilhas da Pixabay.</em></p>
 
 \# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
@@ -472,12 +492,16 @@ A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeit
 
 **Efeitos sonoros – Interface**
 
+<p align="center"><strong>Tabela 3 — Efeitos sonoros — Interface.</strong><br><em>Fonte: elaboração própria, com trilhas da Pixabay.</em></p>
+
 \# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
 3 | Game Loading Sound Effect | Reproduzido durante a tela de carregamento inicial ao abrir o jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-game-loading-sound-effect-380367/
 4 | Som de Clique | Toque ao clicar em elementos do jogo | SFX | Pixabay | https://pixabay.com/pt/sound-effects/search/ui-click/
 
 **Efeitos sonoros – Respostas**
+
+<p align="center"><strong>Tabela 4 — Efeitos sonoros — Respostas.</strong><br><em>Fonte: elaboração própria, com trilhas da Pixabay e FreeSound.</em></p>
 
 \# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
@@ -487,6 +511,8 @@ A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeit
 8 | Som Resposta Errada | Som de erro ao clicar em algo que não está desbloqueado | SFX | Pixabay | https://pixabay.com/pt/sound-effects/filme-e-efeitos-especiais-wrong-47985/
 
 **Efeitos sonoros – Progressão e Conquistas**
+
+<p align="center"><strong>Tabela 5 — Efeitos sonoros — Progressão e conquistas.</strong><br><em>Fonte: elaboração própria, com trilhas da Pixabay e FreeSound.</em></p>
 
 \# | Título | Ocorrência | Tipo | Autor | Link
 --- | --- | --- | --- | --- | ---
@@ -505,20 +531,25 @@ O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jo
 
 ## 3.5. Gameflow (Diagrama de cenas)
 
-<img src="../documents/assets/gameflow.png">
+<p align="center"><img src="../documents/assets/gameflow.png"></p>
+
+<p align="center"><strong>Figura 8 — Diagrama de cenas (gameflow).</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ## 3.6. Regras do jogo
 
-O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores ao concluir as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
+O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores à medida que as fases do nível anterior forem concluídas. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
  
 O sistema de pontuação atribui +10 R$ por acerto direto, +5 R$ por acerto após usar a dica do Wink, e +3 R$ por acerto após uma tentativa errada. Cada pergunta só é pontuada uma única vez por sessão, ao revisitar uma fase já concluída, as questões anteriores não somam pontos novamente. O jogador não perde saldo ao errar, a penalidade é apenas a redução da recompensa. Após um erro, as alternativas ficam bloqueadas por 500ms antes de liberarem nova tentativa.
  
-O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e, após ler o feedback didático, deve tentar novamente até acertar. Cada questão só pode gerar pontuação uma única vez, independentemente de quantas vezes for revisitada. Caso o jogador use a dica e também erre, prevalece a penalidade maior, ou seja, a pontuação pelo acerto será de R$ 3.
+O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e, após ler o feedback didático, deve tentar novamente até acertar. Cada questão só pode gerar pontuação uma única vez, independentemente de quantas vezes for revisitada. Caso o jogador use a dica e também erre, prevalece a penalidade maior; ou seja, a pontuação pelo acerto será de R$ 3.
 
 ## 3.7. Mecânicas do jogo
 
-O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. Abaixo estão detalhadas as formas de controle e as consequências de cada comando:
+O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. A seguir, estão detalhadas as formas de controle e as consequências de cada comando:
  
+<p align="center"><strong>Tabela 6 — Mecânicas do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 | Comando | Ação do Jogador | Consequência no Jogo |
 | :--- | :--- | :--- |
 | **Toque Simples (Tap)** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
@@ -543,11 +574,16 @@ Os elementos animados são as duas metades da logo do jogo, que partem de posiç
 * `this.logoAnim1` — elemento que parte do canto inferior esquerdo [linha 85 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L85)
 * `this.logoAnim2` — elemento que parte do canto superior direito[linha 86 de tela_inicial.js](https://git.inteli.edu.br/graduacao/2026-1a/t24/g04/-/blob/29a0bbda6b846a544bdbe1658187ca0aadcbdd8a/public/tela_inicial.js#L86)
 
-<img src="/documents/assets/animMatElem.png">
+<p align="center"><img src="/documents/assets/animMatElem.png"></p>
+
+<p align="center"><strong>Figura 9 — Elementos animados da logomarca na tela inicial.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ### 3.8.2. Parâmetros de entrada da função
 
 A lógica de animação recebe os seguintes parâmetros, definidos no método `create()` da cena e utilizados a cada frame no método `update()`:
+
+<p align="center"><strong>Tabela 7 — Parâmetros de entrada da função de animação.</strong><br><em>Fonte: elaboração própria.</em></p>
 
 | \# | Parâmetro | Tipo | Descrição |
 | --- | --- | --- | --- |
@@ -726,9 +762,12 @@ O processo de criação começou com uma concept art simples, que definiu a iden
 
 Em termos de jogo, a primeira versão entrega uma estrutura funcional composta por: tela inicial, seleção de modo de jogo e progressão por níveis de dificuldade. Na tela principal, o usuário pode escolher entre três modos representados por cartões visuais: “crédito”, “pré-pago” e “débito”. Essa escolha define o contexto das situações apresentadas ao longo da jornada. Após selecionar o modo, o jogador inicia obrigatoriamente no nível “iniciante”, sendo necessário concluir esse estágio para desbloquear os níveis “intermediário” e “expert”. Essa progressão foi implementada para garantir a construção gradual do conhecimento. 
 
-A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
+A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o saldo que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
 
-<img src="../documents/assets/prints_tela_jogo_gdd4_1.jpeg">
+<p align="center"><img src="../documents/assets/prints_tela_jogo_gdd4_1.jpeg"></p>
+
+<p align="center"><strong>Figura 10 — Captura de tela do desenvolvimento básico do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ## 4.2. Desenvolvimento básico do jogo
 
@@ -758,7 +797,10 @@ Por fim, um ajuste vital em nosso projeto foi a inclusão de responsividade, par
 Como próximos passos para a continuidade do desenvolvimento, o projeto focará na imersão através da adição do NPC mentor "Wink", na integração de efeitos sonoros, na implementação de um sistema de pontuação financeira que reage às escolhas do jogador e no polimento visual com uma tela de configurações e transições fluidas entre todas as interfaces do jogo.
 
 
-<img src="../documents/assets/prints_tela_jogo_gdd4_3.png">
+<p align="center"><img src="../documents/assets/prints_tela_jogo_gdd4_3.png"></p>
+
+<p align="center"><strong>Figura 11 — Captura de tela do desenvolvimento intermediário do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ## 4.4. Desenvolvimento final do MVP
 
@@ -769,7 +811,10 @@ Para garantir a responsividade, programamos uma lógica matemática que escuta o
 Por fim, embora o projeto já atue como um MVP sólido, nosso objetivo para a próxima sprint é entregar uma experiência ainda mais fluida e profissional. Nossas prioridades incluem a criação de animações de transição entre as cenas, a correção de bugs remanescentes e a integração oficial com o sistema do Mastercard Surpreenda. A etapa de finalização do jogo também contemplará a inserção completa do banco de perguntas, feedbacks e dicas, além de melhorias na linguagem e do ajuste do conteúdo para garantir maior diversidade.
 
 
-<img src="../documents/assets/prints_tela_jogo_gdd4_4.png">
+<p align="center"><img src="../documents/assets/prints_tela_jogo_gdd4_4.png"></p>
+
+<p align="center"><strong>Figura 12 — Captura de tela do desenvolvimento final do MVP.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 
 ## 4.5. Revisão do MVP
 
@@ -780,6 +825,8 @@ Por fim, embora o projeto já atue como um MVP sólido, nosso objetivo para a pr
 ## 5.1. Casos de Teste 
 
 Nesta seção estão registrados os casos de teste que podem ser executados a qualquer momento para verificar o funcionamento e a integração das cenas do jogo. Cada teste é descrito em termos de pré-condição (estado em que o jogo deve estar para que o teste seja realizado), descrição passo a passo das ações a serem executadas, e pós-condição (estado esperado do jogo após o teste, que determina seu sucesso ou falha).
+
+<p align="center"><strong>Tabela 8 — Casos de teste do jogo.</strong><br><em>Fonte: elaboração própria.</em></p>
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --------------- | --- 
@@ -840,11 +887,13 @@ As sessões de playtest foram realizadas no dia 1 de Abril de 2026. Os testes oc
 
 ### 5.2.1.1 Teste de Guerrilha
 **Teste 1**
+<p align="center"><strong>Tabela 9 — Teste de Guerrilha 1.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Gabriel Lorenzo
 --- | ---
 Email | gabriel.loyola@sou.inteli.edu.br
 Já possuía experiência prévia com games? | Sim, é um jogador casual.
-Nìvel de Educação Financeira | 8
+Nível de Educação Financeira | 8
 Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos
 Conseguiu iniciar o jogo? | Sim
 Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
@@ -864,12 +913,14 @@ O que poderia melhorar? | No início adicionar instruções de indicativo de cli
 
 **Teste 2**
 
+<p align="center"><strong>Tabela 10 — Teste de Guerrilha 2.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Miguel Rodrigues 
 --- | ---
 Email | miguel.rodrigues@sou.inteli.edu.br
 Já possuía experiência prévia com games? | Sim, é um jogador casual
-Nìvel de Educação Financeira | 8
-Quais temas financeiros sabe responder | Poupança/Investimento, Controle de Gastos/Dívidas, Juro Simples e Compostos, Planejamento de Sonhos/Objetivos 
+Nível de Educação Financeira | 8
+Quais temas financeiros sabe responder | Poupança/Investimento, Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos 
 Conseguiu iniciar o jogo? | Sim
 Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comandos complexos)
 Conseguiu progredir no jogo? | Sim, sem dificuldades
@@ -887,11 +938,13 @@ Nota geral do jogo | 8, dá para aprender jogando
 O que poderia melhorar? | Sensibilidade alta ao toque nas respostas
 
 **Teste 3**
+<p align="center"><strong>Tabela 11 — Teste de Guerrilha 3.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Vitor Lisboa 
 --- | ---
 Email | vitor.lisboa@sou.inteli.edu.br
 Já possuía experiência prévia com games? | Sim, é um jogador casual
-Nìvel de Educação Financeira | 8
+Nível de Educação Financeira | 8
 Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos
 Conseguiu iniciar o jogo? | Sim
 Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
@@ -910,14 +963,16 @@ Nota geral do jogo | 9, gostou do jogo, achou a dinâmica das fases legal porque
 O que poderia melhorar? | Resolver os bugs só, colocar trilha sonora além da responsividade aos botões
 
 **Teste 4**
+<p align="center"><strong>Tabela 12 — Teste de Guerrilha 4.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Gabriel Leon
 --- | ---
 Email | gabriel.costa@sou.inteli.edu.br
 Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
-Nìvel de Educação Financeira | 10
-Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dividas, Planejamento de Sonhos/Objetivos
+Nível de Educação Financeira | 10
+Quais temas financeiros sabe responder | Poupança/Investimentos, Controle de Gastos/Dívidas, Planejamento de Sonhos/Objetivos
 Conseguiu iniciar o jogo? | Sim
-Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essencias (não explorou comandos complexos)
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comandos complexos)
 Conseguiu progredir no jogo? | Sim, sem dificuldades 
 Entendeu e utilizou o Wink? | Não, pois não gosta de pedir dicas
 Número de questões respondidas | 25
@@ -933,11 +988,13 @@ Nota geral do jogo | 10, segue bem a proposta
 O que poderia melhorar? | Ser mais rápido e dinâmico 
 
 **Teste 5**
+<p align="center"><strong>Tabela 13 — Teste de Guerrilha 5.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Lucas Andrade 
 --- | ---
 Email | lucas.silva@sou.inteli.edu.br
 Já possuía experiência prévia com games? | Sim, é um jogador experiente/"Hardcore"
-Nìvel de Educação Financeira | 5
+Nível de Educação Financeira | 5
 Quais temas financeiros sabe responder | Controle de Gastos/Dívidas, Juros Simples e Compostos, Planejamento de Sonhos/Objetivos 
 Conseguiu iniciar o jogo? | Sim
 Entendeu as regras e mecânicas do jogo? | Entendeu tudo perfeitamente
@@ -956,14 +1013,16 @@ Nota geral do jogo | 9, adicionar dinâmicas
 O que poderia melhorar? | O embaçado dos textos, formatação (barra preta) e adicionar dinâmicas
 
 **Teste 6**
+<p align="center"><strong>Tabela 14 — Teste de Guerrilha 6.</strong><br><em>Fonte: elaboração própria.</em></p>
+
 Nome | Isabela Teixeira 
 --- | ---
 Email | isabela.coldibella@sou.inteli.edu.br
-Já possuía experiência prévia com games? | Não, raramento joga.
-Nìvel de Educação Financeira | 5
+Já possuía experiência prévia com games? | Não, raramente joga.
+Nível de Educação Financeira | 5
 Quais temas financeiros sabe responder | Poupanças/Investimentos, Controle de Gastos/Dívidas 
 Conseguiu iniciar o jogo? | Sim
-Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comands complexos)
+Entendeu as regras e mecânicas do jogo? | Entendeu as regras, mas sobre as mecânicas, apenas as essenciais (não explorou comandos complexos)
 Conseguiu progredir no jogo? | Sim, sem dificuldades 
 Entendeu e utilizou o Wink? | Perguntou o que é o "Wink", na contextualização de fase, falta explicar antes sobre ele. Viu e não utilizou
 Número de questões respondidas | 21
@@ -1115,7 +1174,7 @@ RIBEIRO, Cristina Tauaf. Agenda em políticas públicas: a estratégia de educa�
 
 SAVOIA, José Roberto Ferreira; SAITO, André Taue; SANTANA, Flávia de Angelis. Paradigmas da educação financeira no Brasil. Revista de Administração Pública — RAP, Rio de Janeiro, v. 41, n. 6, p. 1121–1141, nov./dez. 2007. Disponível em: https://www.scielo.br/j/rap/a/XhqxBt4Cr9FLctVvzh8gLPb/. Acesso em: 24 fev. 2026.
 
-SERASA EXPERIAN. Mapa da inadimplência e renegociação de dívidas no Brasil: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-e-dividas-no-brasil/. Acesso em: 3 mar. 2026.
+SERASA EXPERIAN. Mapa da inadimplência e renegociação de dívidas no Brasil: fevereiro 2026. São Paulo, 2026. Disponível em: https://www.serasa.com.br/limpa-nome-online/blog/mapa-da-inadimplencia-e-renegociacao-e-dívidas-no-brasil/. Acesso em: 3 mar. 2026.
 
 STATISTA. Visa, Mastercard and American Express: statistics & facts. [S.l.], 2026. Disponível em: https://www.statista.com/topics/13029/visa-mastercard-and-american-express/#topicOverview. Acesso em: 18 fev. 2026.
 
