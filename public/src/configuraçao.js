@@ -185,12 +185,12 @@ class Configuracao extends Phaser.Scene {
         this.registry.set('musica_ligada', estadoMusica);
         this.btnMusica.setTexture(estadoMusica ? 'musica' : 'musica-off').setScale(0.8);
 
-        // CORREÇÃO AQUI: Busca a música direto do registry
+        // Busca a música direto do registry
         const musicaGlobal = this.registry.get('instanciaMusica');
 
         if (musicaGlobal) {
             if (estadoMusica) {
-                musicaGlobal.resume(); // ou musicaGlobal.play() se preferir
+                musicaGlobal.resume(); 
             } else {
                 musicaGlobal.pause();
             }
