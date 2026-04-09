@@ -57,7 +57,7 @@ class TelaTrilha extends Phaser.Scene {
         // Círculo branco semi-transparente atrás do botão melhora o contraste com o fundo da trilha.
         this.add.circle(315, 560, 28, 0xffffff, 0.7)
             .setDepth(11)
-            .setScale(0.85);
+            .setScale(0.75);
 
         // Botão de voltar permanece acima do círculo para ficar legível e clicável.
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
@@ -68,6 +68,8 @@ class TelaTrilha extends Phaser.Scene {
         const adicionarEfeitoHover = (item) => {
             // Cada evento ajusta a escala para passar sensação de botão vivo
             item.on('pointerover', () => {
+                // Se a ilha estiver bloqueada, ela não reage ao passar o mouse.
+                if (item.getData('bloqueado')) return;
                 this.tweens.add({
                     targets: item,
                     scale: 0.25, // pointerover > Aumenta um pouco ao passar o mouse
@@ -77,6 +79,8 @@ class TelaTrilha extends Phaser.Scene {
             });
 
             item.on('pointerout', () => {
+                // Se a ilha estiver bloqueada, mantém o visual parado.
+                if (item.getData('bloqueado')) return;
                 this.tweens.add({
                     targets: item,
                     scale: 0.22, // pointerout > Volta ao tamanho original ao tirar o mouse
@@ -86,6 +90,8 @@ class TelaTrilha extends Phaser.Scene {
             });
 
             item.on('pointerdown', () => {
+                // Se a ilha estiver bloqueada, não faz a animação de clique.
+                if (item.getData('bloqueado')) return;
                 this.tweens.add({
                     targets: item,
                     scale: 0.20, // pointerdown > Encolhe ao clicar
@@ -119,20 +125,23 @@ class TelaTrilha extends Phaser.Scene {
         const configurarNivel = (item, index) => {
             if (index < this.nivelDesbloqueado) {
                 // Nível já completado: aparência normal, pode ser rejogado
+                item.setData('bloqueado', false);
                 item.setAlpha(1);
                 item.clearTint();
                 item.setInteractive({ useHandCursor: true });
             } else if (index === this.nivelDesbloqueado) {
                 // Nível atual: aparência normal e flutuação para chamar atenção
+                item.setData('bloqueado', false);
                 item.setAlpha(1);
                 item.clearTint();
                 item.setInteractive({ useHandCursor: true });
                 adicionarFlutuacao(item); // Só o atual flutua
             } else {
-                // Nível bloqueado: semi-transparente, cinza e sem interação
+                // A ilha continua escura e parada, mas ainda pode abrir o pop-up.
+                item.setData('bloqueado', true);
                 item.setAlpha(0.6);
                 item.setTint(0x888888);
-                item.setInteractive(false); // Remove qualquer clique ou hover
+                item.setInteractive({ useHandCursor: true });
             }
         };
 
@@ -200,6 +209,10 @@ class TelaTrilha extends Phaser.Scene {
 
     // Exibe o pop-up com o resumo da ilha ao clicar no ícone do nível
     exibirPopupIlha(titulo, descricao, index) {
+        // Descobre se a ilha já pode ser acessada ou se ainda está bloqueada.
+        const nivelDesbloqueado = index <= this.nivelDesbloqueado;
+        // Quando a ilha está bloqueada, o botão Fechar fica centralizado.
+        const posicaoBotaoFechar = nivelDesbloqueado ? -70 : 0;
 
         // Bloqueador escuro cobre a tela para impedir cliques fora do pop-up
         const bloqueador = this.add.rectangle(182.5, 300, 365, 600, 0x000000, 0.6)
@@ -239,7 +252,7 @@ class TelaTrilha extends Phaser.Scene {
         }).setOrigin(0.5);
 
         // Botão Fechar: fecha o pop-up e permanece na tela da trilha
-        const btnFechar = this.add.text(-70, 110, 'Fechar', {
+        const btnFechar = this.add.text(posicaoBotaoFechar, 110, 'Fechar', {
             fontFamily: 'Inclusive Sans',
             fontSize: '15px',
             color: '#B60000',
@@ -248,20 +261,27 @@ class TelaTrilha extends Phaser.Scene {
         }).setOrigin(0.5).setInteractive({ useHandCursor: true });
 
         // Borda vermelha no botão Fechar para destaque sem preenchimento
-        const bordaBtnFechar = this.add.rectangle(-70, 110, 100, 36, 0xffffff)
+        const bordaBtnFechar = this.add.rectangle(posicaoBotaoFechar, 110, 100, 36, 0xffffff)
             .setStrokeStyle(2, 0xB60000);
 
-        // Botão Continuar: fecha o pop-up e navega para a fase
-        const btnContinuar = this.add.text(70, 110, 'Continuar', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '15px',
-            color: '#ffffff',
-            backgroundColor: '#B60000',
-            padding: { x: 16, y: 8 }
-        }).setOrigin(0.5).setInteractive({ useHandCursor: true });
-
         // Agrupa todos os itens visuais para o tween atuar no pop-up inteiro
-        containerPopup.add([fundoPopup, txtTitulo, separador, txtDescricao, bordaBtnFechar, btnFechar, btnContinuar]);
+        const elementosPopup = [fundoPopup, txtTitulo, separador, txtDescricao, bordaBtnFechar, btnFechar];
+
+        // Toda ilha mostra o botão Fechar. O Continuar só aparece nas liberadas.
+        let btnContinuar = null;
+        if (nivelDesbloqueado) {
+            btnContinuar = this.add.text(70, 110, 'Continuar', {
+                fontFamily: 'Inclusive Sans',
+                fontSize: '15px',
+                color: '#ffffff',
+                backgroundColor: '#B60000',
+                padding: { x: 16, y: 8 }
+            }).setOrigin(0.5).setInteractive({ useHandCursor: true });
+
+            elementosPopup.push(btnContinuar);
+        }
+
+        containerPopup.add(elementosPopup);
 
         // Anima a entrada do pop-up com efeito elástico de crescimento
         this.tweens.add({
@@ -298,11 +318,9 @@ class TelaTrilha extends Phaser.Scene {
         });
 
         // Botão Continuar: fecha o pop-up e navega para a fase se estiver desbloqueada
-        btnContinuar.on('pointerdown', () => {
-            fecharPopup(() => {
-                // Só entra na fase se o nível clicado já estiver liberado pela progressão atual
-                if (index <= this.nivelDesbloqueado) {
-                    
+        if (btnContinuar) {
+            btnContinuar.on('pointerdown', () => {
+                fecharPopup(() => {
                     // 1. Verifica e toca o som (Isolado no seu próprio IF)
                     let permissaoSom = this.registry.get('sfx_ligado');
                     if (permissaoSom !== false) {
@@ -317,9 +335,9 @@ class TelaTrilha extends Phaser.Scene {
                         ilha: ilhaEscolhida,
                         modo: modoSelecionado
                     });
-                }
+                });
             });
-        });
+        }
 
         // Clicar no bloqueador fecha o pop-up sem navegar, igual ao botão Fechar
         bloqueador.on('pointerdown', () => {
