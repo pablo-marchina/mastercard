@@ -61,7 +61,7 @@ class CenaPergunta extends Phaser.Scene {
     create() {
         // Se a rodada ainda não tem pontuação salva, começa do zero
         if (this.registry.get('pontuacao') === undefined) {
-            this.registry.set('pontuacao', 0);
+            localStorage.setItem('pontuacao', String(this.registry.get('pontuacao')));
             localStorage.setItem('pontuacao', String(valor));
         }
 
@@ -202,6 +202,8 @@ class CenaPergunta extends Phaser.Scene {
     atualizarPontuacao(valor) {
         // Salva o novo total para que outras cenas também possam reutilizar esse valor
         this.registry.set('pontuacao', valor);
+
+        localStorage.setItem('pontuacao', String(valor));
 
         // Se o texto já estiver em tela, atualiza a HUD imediatamente
         if (this.textoPontuacao) {
