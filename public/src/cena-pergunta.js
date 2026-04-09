@@ -27,16 +27,16 @@ class CenaPergunta extends Phaser.Scene {
     // Preload: carrega os fundos das perguntas e os elementos visuais da interface
     preload() {
         // Lista os modos usados para montar dinamicamente as chaves das imagens
-        const dificuldades = ['iniciante', 'intermediario', 'avancado'];
+        const dificuldades = ['iniciante', 'intermediario', 'dificil'];
 
         for (let i = 1; i <= 5; i++) {
             dificuldades.forEach(d => {
                 // Carrega os fundos de cada pergunta combinando modo, ilha e número da questão
-                this.load.image(`${d}_i${i}_q1`, `assets/perguntas/${d}_i${i}_q1.png`);
-                this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.png`);
-                this.load.image(`${d}_i${i}_q3`, `assets/perguntas/${d}_i${i}_q3.png`);
-                this.load.image(`${d}_i${i}_q4`, `assets/perguntas/${d}_i${i}_q4.png`);
-                this.load.image(`${d}_i${i}_q5`, `assets/perguntas/${d}_i${i}_q5.png`);
+                this.load.image(`${d}_i${i}_q1`, `assets/perguntas/${d}_i${i}_q1.jpg`);
+                this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.jpg`);
+                this.load.image(`${d}_i${i}_q3`, `assets/perguntas/${d}_i${i}_q3.jpg`);
+                this.load.image(`${d}_i${i}_q4`, `assets/perguntas/${d}_i${i}_q4.jpg`);
+                this.load.image(`${d}_i${i}_q5`, `assets/perguntas/${d}_i${i}_q5.jpg`);
             });
         }
 
@@ -101,7 +101,7 @@ class CenaPergunta extends Phaser.Scene {
         }
 
         // Exibe a imagem de fundo correspondente à questão atual
-        this.add.image(182.5, 300, dadosQuestao.fundo).setScale(0.226);
+        this.add.image(182.5, 300, dadosQuestao.fundo).setScale(0.7);
         // Recria o texto da pontuação sempre que uma nova pergunta entra em tela
         this.criarPontuacao();
 
