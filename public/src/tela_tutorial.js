@@ -133,7 +133,7 @@ class TelaTutorial extends Phaser.Scene {
         circuloPontuacao.setAlpha(0);
 
         // Seta lateral apontando para a HUD de pontuação
-        const setaPontuacao = this.add.image(183, 42, 'seta')
+        const setaPontuacao = this.add.image(203, 42, 'seta')
             .setScale(0.5)
             .setTint(0xffffff)
             .setDepth(999)
