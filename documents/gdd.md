@@ -574,7 +574,7 @@
 
 ### 3.4.1. Inventário
 
-&emsp;	O Masterclass não utiliza sistema de inventário. Por se tratar de um jogo de trivia narrativa orientado por interface, não há coleta, armazenamento ou uso de itens ao longo da jornada. O único elemento acumulável é o saldo simbólico em R$ fictícios, que funciona como sistema de pontuação, não como inventário jogável.
+&emsp;	O Masterclass não utiliza sistema de inventário. Por se tratar de um jogo de trivia narrativa orientado por interface, não há coleta, armazenamento ou uso de itens ao longo da jornada. O único elemento acumulável é o saldo simbólico em R$ fictícios, que funciona como sistema de pontuação acumulados entre as 3 trilhas, não como inventário jogável.
 
 ### 3.4.2. Bestiário
 
@@ -593,11 +593,17 @@
 
 ## 3.6. Regras do jogo
 
-&emsp;	O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores à medida que as fases do nível anterior forem concluídas. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
+&emsp;	O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores, respeitando pontuações mínimas acumulativas por trilha. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
  
 &emsp;	O sistema de pontuação atribui +10 R$ por acerto direto, +5 R$ por acerto após usar a dica do Wink, e +3 R$ por acerto após uma tentativa errada. Cada pergunta só é pontuada uma única vez por sessão, ao revisitar uma fase já concluída, as questões anteriores não somam pontos novamente. O jogador não perde saldo ao errar, a penalidade é apenas a redução da recompensa. Após um erro, as alternativas ficam bloqueadas por 500ms antes de liberarem nova tentativa.
  
 &emsp;	O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e, após ler o feedback didático, deve tentar novamente até acertar. Cada questão só pode gerar pontuação uma única vez, independentemente de quantas vezes for revisitada. Caso o jogador use a dica e também erre, prevalece a penalidade maior; ou seja, a pontuação pelo acerto será de R$ 3.
+
+&emsp;  Os limiares mínimos para a progressão são as seguintes: 
+
+- Trilha Iniciante: pontuação mínima de *120 pontos* para concluir (equivalente a 6/10 das questões acertadas diretamente). Caso não seja atingida, o jogador deve repetir a trilha Iniciante.
+- Trilha Intermediária: pontuação acumulada mínima de *300 pontos* para concluir (equivalente a 9/10 na Iniciante + 6/10 na Intermediária). Caso não seja atingida, o jogador pode repetir a trilha Intermediária ou a Iniciante para maximizar os pontos acumulados. 
+- Trilha Avançada: pontuação acumulada mínima de *500 pontos* para concluir o jogo integralmente (equivalente a 10/10 na Iniciante + 9/10 na Intermediária + 6/10 na Avançada). Caso não seja atingida, o jogador pode repetir qualquer trilha anterior para recuperar pontos. 
 
 ## 3.7. Mecânicas do jogo
 
@@ -610,7 +616,7 @@
 | Comando | Ação do Jogador | Consequência no Jogo |
 | :--- | :--- | :--- |
 | **Toque Simples (Tap)** | Pressionar botões de menu ou cartões de resposta. | Seleciona opções, confirma escolhas e realiza a transição entre telas. |
-| **Seleção de Alternativa** | Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo de acordo com a regra de pontuação (+R$ 10, +R$ 5 ou +R$ 3); se incorreta, fica vermelho, a câmera faz um efeito de tremida (shake) e exibe o pop-up de feedback educativo. Após fechar o pop-up, o botão errado tem o tint removido, permitindo nova tentativa. |
+| **Seleção de Alternativa** | Tocar em um dos cards de resposta na fase. | O sistema valida a resposta: se correta, o card fica verde e soma saldo de acordo com a regra de pontuação (+R$ 10 por acerto direto, +R$ 5 por acerto após dica do Wink, ou +R$ 3 por acerto após erro); se incorreta, fica vermelho, a câmera faz um efeito de tremida (shake) e exibe o pop-up de feedback educativo. Após fechar o pop-up, o botão errado tem o tint removido, permitindo nova tentativa. A pontuação é acumulativa entre ilhas para fins de comparação e desbloqueio progressivo. 
 | **Pop-up de Feedback** | Ler o pop-up exibido após a resposta. | Se incorreta, exibe explicação didática e botão "OK" para tentar novamente, com scroll da câmera para visualização simultânea da questão e das alternativas. Se correta, exibe parabenização com o texto de feedback positivo e botão de próxima pergunta. Cliques na área externa ao pop-up são bloqueados. |
 | **Cooldown de tentativa** | Aguardar após um erro ou após acionar a dica. | Após uma resposta errada ou uso da dica, as alternativas ficam bloqueadas por 500 ms. Cliques durante esse período são ignorados silenciosamente, sem feedback visual extra. |
 | **Acionamento do Wink** | Tocar no NPC Wink antes de responder. | Exibe um pop-up de dica contextual sobre a questão. O uso da dica marca reduz a recompensa para +R$ 5 caso o jogador acerte sem errar em seguida. O Wink também exibe frases aleatórias de encorajamento que se alternam a cada 8 segundos via tween de fade. |
