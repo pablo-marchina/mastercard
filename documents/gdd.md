@@ -994,7 +994,7 @@ Os testes do Masterclass foram realizados em dois formatos complementares: um te
 
 **Intuitividade e facilidade de uso confirmadas**. Praticamente todos os participantes do teste com o público-alvo atribuíram nota máxima para clareza das instruções (campo "as instruções foram fáceis de compreender") e para a progressão ("ficou claro o que eu precisava fazer para avançar"). No teste de jogabilidade, 100% dos 6 jogadores conseguiram iniciar o jogo sem dificuldades e progredir nas fases. Isso valida que a jornada do usuário foi bem estruturada e que o jogo não impõe barreiras de entrada relevantes.
 
-**Wink subutilizado**. Um achado consistente nos dois testes foi o baixo uso do mascote Wink. No teste com o público-alvo, a maioria dos participantes declarou não ter utilizado o Wink em nenhum momento. No teste de jogabilidade, dois jogadores relataram explicitamente não ter percebido a presença do Wink na tela, e uma participante relatou que "perguntou o que é o Wink" por falta de apresentação prévia do personagem. Esse dado indica que o recurso de dica — central para a proposta pedagógica do jogo, não está sendo ativado de forma natural pela maioria dos jogadores.
+**Wink subutilizado**. Um achado consistente nos dois testes foi o baixo uso do mascote Wink. No teste com o público-alvo, a maioria dos participantes declarou não ter utilizado o Wink em nenhum momento. No teste de jogabilidade, dois jogadores relataram explicitamente não ter percebido a presença do Wink na tela, e uma participante relatou que "perguntou o que é o Wink" por falta de apresentação prévia do personagem. Esse dado indica que o recurso de dica, central para a proposta pedagógica do jogo, não está sendo ativado de forma natural pela maioria dos jogadores.
 
 **Problemas técnicos recorrentes**. Os dois testes identificaram bugs que afetaram a experiência de parte dos jogadores. O mais citado foi a resolução baixa do texto e das imagens, descrita como "embaçado", "borrado" ou "pouco nítido" por múltiplos participantes de perfis diferentes. O segundo problema mais frequente foi o bug no desbloqueio do nível avançado: ao menos três participantes do teste com o público-alvo relataram não conseguir avançar para o terceiro nível após concluir o intermediário, sendo obrigados a repetir fases ou desistir da progressão. Um participante também identificou uma questão com pergunta e alternativa de resposta trocadas no nível intermediário.
 
@@ -1006,8 +1006,6 @@ Os testes do Masterclass foram realizados em dois formatos complementares: um te
 
 Com base nos resultados consolidados dos testes de jogabilidade e testes com o público-alvo, a equipe identificou oportunidades essenciais para refinar a experiência do usuário, corrigir falhas técnicas e aumentar o engajamento. O plano de melhorias foi estruturado nas seguintes frentes de ação:
 
----
-
 ### 1. Correções Técnicas e de Bugs
 **Prioridade: Alta**
 
@@ -1017,8 +1015,6 @@ Vários jogadores relataram problemas técnicos que prejudicaram a fluidez da ex
 - **Ajuste de Rolagem e Clique:** Corrigir a falha em que rolar a tela para baixo faz com que o jogador clique acidentalmente na alternativa errada.
 - **Calibragem de Sensibilidade:** Reduzir a "sensibilidade alta ao toque nas respostas" relatada por usuários mobile, implementando um pequeno delay ou confirmação para evitar respostas acidentais.
 
----
-
 ### 2. Melhorias de Interface (UI) e Acessibilidade Visual
 **Prioridade: Média**
 
@@ -1027,8 +1023,6 @@ Embora o design geral tenha sido muito elogiado e considerado alinhado à propos
 - **Legibilidade Textual:** Corrigir o problema de "textos embaçados/borrados" e aumentar a espessura e o tamanho da fonte, que foi considerada muito fina e pequena para leitura confortável em dispositivos móveis.
 - **Ajuste de Layout:** Remover as barras pretas de formatação que apareceram na tela de alguns testadores, garantindo que o jogo seja perfeitamente responsivo ao tamanho da tela do celular.
 
----
-
 ### 3. Onboarding e Contextualização
 **Prioridade: Média**
 
@@ -1036,8 +1030,6 @@ Alguns jogadores iniciaram a partida sem entender plenamente o objetivo e os ele
 
 - **Introdução Clara:** Adicionar uma tela rápida de tutorial no início que explique o contexto do jogo, como a pontuação funciona e instruções básicas (como indicativos visuais de "clique aqui").
 - **Apresentação do NPC Wink:** Como relatado por testadores, o personagem Wink apareceu sem aviso prévio. Será criada uma breve introdução do personagem no início da jornada, explicando quem ele é e que sua função é fornecer dicas e apoio didático.
-
----
 
 ### 4. Ritmo de Jogo e Engajamento
 **Prioridade: Baixa / Trabalhos Futuros**
