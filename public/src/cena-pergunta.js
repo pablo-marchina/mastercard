@@ -59,12 +59,6 @@ class CenaPergunta extends Phaser.Scene {
 
     // Create: garante a pontuação inicial e monta a primeira pergunta da cena
     create() {
-        let pontuacaoSalva = localStorage.getItem('pontuacao');
-
-        this.registry.set(
-            'pontuacao',
-            pontuacaoSalva !== null ? Number(pontuacaoSalva) : 0
-        );
 
         this.montarQuestao();
     }
