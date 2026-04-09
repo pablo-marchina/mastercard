@@ -1,22 +1,3 @@
-<style>
-p {
-  text-indent: 1.25cm;
-  text-align: justify;
-}
-img {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  max-width: 100%;
-}
-ul, ol {
-  display: table;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: left;
-}
-</style>
-
 <p align="center"><img src="../documents/assets/logointeli.png"></p>
 
 
