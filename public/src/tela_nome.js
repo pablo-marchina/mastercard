@@ -135,6 +135,7 @@ class TelaNome extends Phaser.Scene {
 
                     if (nomeJogador !== "") {
                         this.registry.set('nomeJogador', nomeJogador);
+                        localStorage.setItem('nomeJogador', nomeJogador);
                         // O registry armazena o nome de forma global, e vai permitir que seja acessado de outras cenas
                     }
 

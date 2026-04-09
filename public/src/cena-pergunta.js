@@ -62,6 +62,7 @@ class CenaPergunta extends Phaser.Scene {
         // Se a rodada ainda não tem pontuação salva, começa do zero
         if (this.registry.get('pontuacao') === undefined) {
             this.registry.set('pontuacao', 0);
+            localStorage.setItem('pontuacao', String(valor));
         }
 
         this.montarQuestao();
@@ -234,6 +235,7 @@ class CenaPergunta extends Phaser.Scene {
         // Marca a questão como já pontuada para bloquear ganhos duplicados
         questoesPontuadas[chaveQuestao] = true;
         this.registry.set('questoesPontuadas', questoesPontuadas);
+        localStorage.setItem('questoesPontuadas', JSON.stringify(questoesPontuadas));
         // Soma os pontos e atualiza o texto exibido ao jogador
         this.atualizarPontuacao(pontuacaoAtual + pontosGanhos);
     }
@@ -436,6 +438,8 @@ class CenaPergunta extends Phaser.Scene {
         botaoAlternativaImage.clearTint();
 
         // 2. Restaura a câmera e remove os elementos do pop-up
+        // Cancelar todos os tweens ativos na câmera antes de redefinir scrollY
+        this.tweens.killTweensOf(this.cameras.main);
         this.cameras.main.scrollY = 0;
         containerAcerto.destroy();
         bloqueador.destroy();
@@ -464,6 +468,7 @@ class CenaPergunta extends Phaser.Scene {
             // Atualiza o progresso específico deste modo
             if (numeroIlhaAtual > nivelMaximoAlcancado) {
                 this.registry.set(chaveProgresso, numeroIlhaAtual);
+                localStorage.setItem(chaveProgresso, String(numeroIlhaAtual));
             }
 
             // --- LÓGICA DE DIRECIONAMENTO ---
@@ -560,6 +565,8 @@ class CenaPergunta extends Phaser.Scene {
             txtFeedbackErro.destroy();
             btnOkErro.destroy();
             bloqueador.destroy();
+            // Cancelar todos os tweens ativos na câmera antes de redefinir scrollY
+            this.tweens.killTweensOf(this.cameras.main);
             this.cameras.main.scrollY = 0;
         });
     }
