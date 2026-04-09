@@ -283,55 +283,72 @@
         - Inserir nome do jogo
         - Inserir logo
         - Inserir botão de “Jogar”
-    
+        - Inserir botão de som (desligar/ligar)
+        - Inserir botão "Créditos"
+        - Inserir animações no menu
+
     - Criar tela de carregamento
         - Conectá-la para aparecer quando clicar o botão “Jogar” do menu de início
         - Programar para passar para a tela de Nome após um tempo
-    
+        - Animação da logo enquanto carrega
+        - Texto de carregamento
+
     - Criar a tela de nome
         - Texto na parte de cima da tela
         - Caixa para o jogador adicionar o nome
+        - Botão de continuar
+        - Botão de voltar
+        - Mensagem de introdução
+    
+    - Criar a tela explicação do jogo
+        - Texto explicando e contextualizando o jogo
+        - Botão de jogar
+        - Mostrar a dinamica de pontuação do jogo
         
     - Criar um menu de seleção de dificuldade para o jogo
         - Texto na parte de cima da tela
         - Iniciante (botão)
         - Intermediário (botão)
-        - Expert (botão)
+        - Avançado (botão)
         - Os botões são os cartões da Mastercard
-    
+        - Botão de voltar
+        - Botão de configurações na parte superior esquerda (modo daltonismo, mudar nome, sons e música) 
+
     - Criar uma tela de fases para cada dificuldade, no formato de ilhas, como “Candy Crush”, com designs diferentes e condizentes com uma temática de “caminho da vida”.
         - Criar os elementos visuais que serão usados
         - Criar um botão para cada uma das fases
         - Criar as questões e a tela com um tema de vida, começando com a pessoa nova até chegar na aposentadoria
+        - Botão de voltar
+        - Botão de configurações 
+        - Botão de pontuação
+        - Pop-up com contextualização antes de cada fase com opcão de fechar e continuar 
         - Separar as fases ou perguntas por cores
-            - Pré-pago
-            - Débito
-            - Crédito
-            - Mesclado
-            - talvez perguntas sobre conceitos financeiros
+            - Pré-pago (rosa)
+            - Débito (verde)
+            - Crédito (azul)
+            - Mesclado(roxo)
+            - perguntas sobre conceitos financeiros
         - Fases:
             - 1 fase: Pré-adolescente
                 - 14 a 16 anos
                 - Pré-pago
-                - 3 a 5 questões
+                - 4 questões
             - 2 fase: Final adolescência
                 - 16 a 19 anos
                 - Débito
-                - Última pergunta sobre ter ou não cartão de crédito sem ter renda
-                - 5 questões
+                - 4 questões
             - 3 fase: Jovem adulto
                 - 20 a 40 anos
                 - Crédito e perguntas mescladas
-                - Começar com noções de dívidas para aprofundar na próxima fase
-                - 6+ questões
+                - 4 questões
             - 4 fase: Final da fase adulta
                 - 40 a 65 anos
                 - Mesclado e endividamento
-                - 6 + questões
+                - 4 questões
             - 5 fase: Final: Pré-aposentadoria e aposentadoria
                 - 65+ anos
                 - Mesclado e foco forte em endividamento e projeto de vida
-                - 5+ questões
+                - 4 questões
     
     - Criar as fases em um formato de questionário, com número de questões à definir baseado na pesquisa para as questões, podendo variar.
         - Modelar como será o design do questionário
@@ -339,13 +356,12 @@
         - Criar perguntas para cada fase, que sejam condizentes com a dificuldade escolhida, utilizando exemplos reais do dia-a-dia.
         - Criar dicas para cada pergunta, que podem ajudar a pessoa a chegar na resposta.
         - Implementar o design de um robô para que, quando clicado, ele mostre a dica daquela questão.
-        - Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou, amarelo caso acerte com a ajuda do robô e vermelho caso erre.
-        - Mostrar uma explicação da pergunta após a pessoa terminá-la, de forma fácil e clara de entender, independentemente do desempenho do jogador.
+        - Programar de modo que, após terminar cada pergunta, o questionário fique verde se a pessoa acertou e vermelho caso erre.
         - Programar de modo que, quando a pessoa erre, ela receba a explicação e tenha que responder novamente a pergunta até acertar.
         - Criar um botão para continuar para a próxima pergunta
     
     - Criar um sistema de pontuação
-        - Desenhá-lo de forma que, a pontuação seja contada em R$ (simbólico), acertos verdes valem muitos pontos, amarelos poucos e vermelhos façam perder pontos
+        - Desenhá-lo de forma que, a pontuação seja contada em R$ (simbólico), acertos verdes valem muitos pontos, e ao errar muitas vezes  depois de acertar a quantidade de pontos será menor
     
     - Implementar sistema de avanço entre as fases
         - Decidir se será baseado na pontuação do Jogador ou em completar as fases anteriores
