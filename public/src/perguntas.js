@@ -306,30 +306,37 @@ const perguntas = {
     },
 
     // Perguntas do Nível Intermediário
-  intermediario: {
+    intermediario: {
 
-        // Ilha 1: Cartão Pré-pago
+    // Ilha 1: Cartão Pré-pago
         ilha1: [
             { 
                 fundo: 'intermediario_i1_q1', 
-                alternativas: ['Ele permite gastar além do saldo e pagar depois com juros.', 'Você só gasta o valor exato que recarregou, evitando surpresas no orçamento.', 'O banco dobra o valor da sua recarga automaticamente todo mês.'], 
-                correta: 1, 
-                dica: 'Use o pré-pago para "caixinhas" de gastos específicos.', 
-                feedback: ['Controle Total! Sem risco de dívidas, você define seu próprio limite.', 'O pré-pago não permite crédito. Ele é seu aliado para manter o gasto sob rédea curta.'] 
+                alternativas: ['O banco dobra o valor da sua recarga automaticamente todo mês.', 'Ele permite que você gaste além do saldo e pague depois com juros.', 'Você só gasta o valor exato que recarregou, evitando surpresas no seu orçamento.'], 
+                correta: 2, 
+                dica: 'Use o pré-pago para "caixinhas" de gastos específicos; se o saldo acabar, suas contas essenciais continuam pagas!', 
+                feedback: ['Controle Total! Sem risco de dívidas, você define seu próprio limite de diversão.', 'O pré-pago não permite crédito. Ele é seu aliado para manter o gasto sob rédea curta.'] 
             },
             { 
                 fundo: 'intermediario_i1_q2', 
-                alternativas: ['Digitar os dados e salvar no navegador para facilitar a próxima compra.', 'Pesquisar a reputação da loja e nunca fornecer a senha do cartão no site.', 'Passar os dados e depois cancelar o cartão físico por segurança.'], 
-                correta: 1, 
-                dica: 'No mundo digital, a pressa é inimiga do seu saldo. Sites legítimos nunca pedem sua senha de 4 dígitos!', 
-                feedback: ['Escudo Ativado! Verificar a loja protege seu saldo de recarga.', 'Segurança em primeiro lugar! Sites falsos roubam dados; sempre use canais oficiais.'] 
+                alternativas: ['Pesquisar a reputação da loja e nunca fornecer a senha do seu cartão no site.', 'Digitar os seus dados e salvá-los no navegador para facilitar sua próxima compra.', 'Passar os dados e depois cancelar o seu cartão físico por segurança.'], 
+                correta: 0, 
+                dica: 'No mundo digital, a pressa é inimiga do seu saldo. Sites legítimos nunca pedem sua senha de 4 dígitos do cartão!', 
+                feedback: ['Escudo Ativado! Credenciais são valiosas. Verificar a loja protege seu saldo de recarga.', 'Segurança em primeiro lugar! Sites falsos roubam dados; sempre use canais oficiais.'] 
             },
             { 
                 fundo: 'intermediario_i1_q3', 
-                alternativas: ['Ele oferece viagens ilimitadas mesmo se você estiver sem saldo.', 'Ele permite separar o "dinheiro do transporte" do restante do seu orçamento.', 'Ele só funciona se você cadastrar o cartão de um responsável legal.'], 
+                alternativas: ['Porque o seu saldo em real se transforma em dobro quando você cruza a fronteira.', 'Porque você trava a cotação da moeda no dia exato da sua recarga.', 'Porque o seu cartão pré-pago é o único que não cobra IOF internacional.'], 
                 correta: 1, 
-                dica: 'Definir um valor fixo semanal te ajuda a perceber se está gastando demais com deslocamento.', 
-                feedback: ['Organização é Tudo! Separar orçamentos evita surpresas no fim do mês.', 'Lembre-se: o pré-pago exige saldo prévio para funcionar.'] 
+                dica: 'Recarregar aos poucos (fazer preço médio) é a tática dos grandes investidores para fugir das altas repentinas do dólar.', 
+                feedback: ['Planejamento Certeiro! Você evita a flutuação do câmbio e sabe exatamente quanto pode gastar.', 'No câmbio, o mercado oscila todo dia. O pré-pago é seu porto seguro.'] 
+            },
+            { 
+                fundo: 'intermediario_i1_q4', 
+                alternativas: ['Ele oferece viagens ilimitadas para você, mesmo se você estiver sem saldo.', 'Ele só funciona se você cadastrar o cartão de uma pessoa responsável por você.', 'Ele permite que você separe o "dinheiro do transporte" do restante do seu orçamento.'], 
+                correta: 2, 
+                dica: 'Definir um valor fixo semanal para transporte no pré-pago te ajuda a perceber se você está gastando mais do que deveria com deslocamento.', 
+                feedback: ['Organização é Tudo! Separar orçamentos por "caixinhas" evita que você fique a pé no fim do mês.', 'Misturar gastos de lazer com transporte na mesma conta dificulta saber para onde o dinheiro está indo.'] 
             }
         ],
 
@@ -337,24 +344,31 @@ const perguntas = {
         ilha2: [
             { 
                 fundo: 'intermediario_i2_q1', 
-                alternativas: ['Ter o valor total da compra disponível na conta corrente no momento.', 'Ter um limite de crédito aprovado, mesmo estando sem dinheiro na conta.', 'Estar com a fatura do mês anterior totalmente paga e liberada.'], 
-                correta: 0, 
-                dica: 'Antes de passar grandes compras, dê uma olhadinha rápida no extrato pelo app.', 
-                feedback: ['Dinheiro na Mão! O débito é o uso imediato do seu patrimônio disponível.', 'No débito, o banco não "empresta" o dinheiro; ele precisa estar na conta.'] 
+                alternativas: ['Ter um limite de crédito aprovado, mesmo que você esteja sem dinheiro na conta.', 'Ter o valor total da compra disponível na sua conta corrente no momento.', 'Estar com a fatura do seu mês anterior totalmente paga e liberada.'], 
+                correta: 1, 
+                dica: 'Antes de passar grandes compras, dê uma olhadinha rápida no extrato pelo app para evitar o "cartão recusado".', 
+                feedback: ['Dinheiro na Mão! O débito é o uso imediato do seu patrimônio disponível.', 'O débito não é crédito. Se o saldo não estiver na conta agora, a compra não passa.'] 
             },
             { 
                 fundo: 'intermediario_i2_q2', 
-                alternativas: ['Pagar um imposto bancário obrigatório para manter a conta ativa.', 'Criar um micro-investimento ou poupança automática sem esforço.', 'Pagar uma taxa de serviço por cada uso do cartão físico.'], 
-                correta: 1, 
-                dica: 'Centavos acumulados diariamente podem pagar uma conta inteira no final do ano.', 
-                feedback: ['Grão em Grão! Automatizar a economia faz seu patrimônio crescer sem você perceber.', 'O arredondamento é para o seu benefício, não é uma taxa do banco.'] 
+                alternativas: ['O seu cartão físico só funciona se você o inserir na máquina em uma posição específica.', 'Ela obriga o vendedor a ditar todos os valores para você em voz alta.', 'Pagamentos por aproximação até certos valores dispensam a senha, facilitando o seu uso e o de seus amigos.'], 
+                correta: 2, 
+                dica: 'A aproximação não é só rapidez, é inclusão! Ela permite que todos paguem com dignidade e privacidade.', 
+                feedback: ['Autonomia é Direito! A tecnologia contactless torna o pagamento acessível e rápido para todos.', 'Tecnologias que dependem de movimentos complexos ou inserção exata podem excluir pessoas.'] 
             },
             { 
                 fundo: 'intermediario_i2_q3', 
-                alternativas: ['Tentar remover o dispositivo com as mãos para ajudar o banco.', 'Não utiliza a máquina e informa o banco ou a segurança imediatamente.', 'Faz o saque rápido e tenta esconder a senha com a mão.'], 
-                correta: 1, 
-                dica: 'Prefira caixas eletrônicos dentro de agências ou locais vigiados.', 
-                feedback: ['Prevenção é Tudo! "Chupa-cabras" roubam dados; nunca use máquinas suspeitas.', 'Nunca manipule dispositivos suspeitos, você pode se colocar em risco.'] 
+                alternativas: ['Criar um micro-investimento ou poupança automática para você sem esforço.', 'Pagar um imposto bancário obrigatório para você manter a conta ativa.', 'Pagar uma taxa de serviço por cada vez que você usar o cartão físico.'], 
+                correta: 0, 
+                dica: 'Centavos acumulados diariamente podem pagar uma conta inteira no final do ano. Investimento invisível é investimento inteligente!', 
+                feedback: ['Grão em Grão! Automatizar a economia faz seu patrimônio crescer sem você perceber.', 'Gastar os centavos sem rumo não constrói futuro. O arredondamento é a forma mais indolor de começar a investir.'] 
+            },
+            { 
+                fundo: 'intermediario_i2_q4', 
+                alternativas: ['Você faz o saque rápido e tenta esconder a sua senha com a mão.', 'Tentar remover o dispositivo com as próprias mãos para ajudar o banco.', 'Você não utiliza a máquina e informa o banco ou a segurança imediatamente.'], 
+                correta: 2, 
+                dica: 'Prefira caixas eletrônicos dentro de agências ou locais vigiados; eles são muito mais difíceis de serem adulterados.', 
+                feedback: ['Prevenção é Tudo! Dispositivos estranhos (chupa-cabras) roubam dados; nunca use máquinas suspeitas.', 'Ignorar sinais de adulteração é colocar seu saldo em risco total. Na dúvida, proteja seus dados e saia do local.'] 
             }
         ],
 
@@ -362,85 +376,97 @@ const perguntas = {
         ilha3: [
             { 
                 fundo: 'intermediario_i3_q1', 
-                alternativas: ['Porque assim sobra mais limite para gastar em roupas e lazer.', 'Porque seu dinheiro fica rendendo na conta enquanto você paga com sua renda mensal.', 'Porque o banco dá descontos automáticos para quem parcela muitas vezes.'], 
-                correta: 1, 
-                dica: 'Parcelar sem juros é usar o dinheiro do banco de graça enquanto o seu rende no CDI.', 
-                feedback: ['Inteligência Financeira! Se não há juros, o tempo trabalha a favor do seu dinheiro.', 'Cuidado: parcelar para "sobrar limite" para supérfluos pode gerar bola de neve.'] 
+                alternativas: ['Porque o seu dinheiro fica rendendo na conta enquanto você paga as parcelas com sua renda mensal.', 'Porque assim sobra mais limite para você gastar com lazer imediato.', 'Porque o banco dá descontos automáticos para você se parcelar muitas vezes.'], 
+                correta: 0, 
+                dica: 'Parcelar sem juros é usar o dinheiro do banco de graça. Mantenha o valor total rendendo no CDI e lucre com a diferença!', 
+                feedback: ['Inteligência Financeira! Se não há juros, o tempo trabalha a favor do seu dinheiro investido.', 'Desembolsar o valor total sem desconto à vista é perder o rendimento que esse dinheiro teria no seu banco.'] 
             },
             { 
                 fundo: 'intermediario_i3_q2', 
-                alternativas: ['É o dia em que todas as lojas do shopping oferecem 50% de desconto.', 'É o dia logo após o fechamento da fatura, garantindo até 40 dias para pagar.', 'É o dia em que o banco aumenta seu limite de crédito automaticamente.'], 
+                alternativas: ['O banco deleta uma das suas compras anteriores como um prêmio para você.', 'Você libera seu limite de crédito mais cedo e evita o risco de esquecer a conta.', 'Nenhuma, o ideal para você é segurar o pagamento até o último segundo.'], 
                 correta: 1, 
-                dica: 'Planeje compras grandes para o dia seguinte ao fechamento da fatura.', 
-                feedback: ['Estratégia de Prazo! É como ganhar um empréstimo gratuito de um mês do banco.', 'O melhor dia não tem a ver com descontos na loja, mas com o prazo de pagamento.'] 
+                dica: 'Pagar antes do vencimento ajuda a construir um "score" melhor, facilitando aumentos de limite no futuro.', 
+                feedback: ['Organização e Crédito! Antecipar ajuda a manter um bom histórico e libera seu limite para emergências.', 'Esperar o último dia pode causar atrasos por imprevistos técnicos, gerando juros desnecessários.'] 
             },
             { 
                 fundo: 'intermediario_i3_q3', 
-                alternativas: ['Pagar sempre o valor mínimo da fatura rigorosamente no dia do vencimento.', 'Usar o cartão com frequência e pagar o valor total da fatura em dia.', 'Deixar o cartão guardado na gaveta para mostrar que não precisa de crédito.'], 
+                alternativas: ['É o dia em que o banco aumenta o seu limite de crédito automaticamente.', 'É o dia em que todas as lojas oferecem 50% de desconto para você.', 'É o dia logo após o fechamento da sua fatura, garantindo a você até 40 dias para pagar.'], 
+                correta: 2, 
+                dica: 'Planeje compras grandes para o dia seguinte ao fechamento da fatura para ganhar o máximo de prazo possível sem pagar juros.', 
+                feedback: ['Estratégia de Prazo! Saber essa data é como ganhar um empréstimo gratuito de um mês do banco.', 'Comprar no dia anterior ao fechamento faz a conta chegar "amanhã". O mestre do crédito usa o calendário a seu favor.'] 
+            },
+            { 
+                fundo: 'intermediario_i3_q4', 
+                alternativas: ['Deixar o cartão guardado na gaveta para mostrar que você não precisa de crédito.', 'Usar o seu cartão com frequência e pagar o valor total da fatura em dia.', 'Pagar sempre o valor mínimo da fatura rigorosamente no dia do vencimento.'], 
                 correta: 1, 
-                dica: 'Concentrar gastos e pagar o total em dia é a forma mais rápida de aumentar o limite.', 
-                feedback: ['Histórico Positivo! Pagamento integral mostra que você é um bom gestor.', 'O pagamento mínimo gera juros altos e sinaliza risco para o banco.'] 
+                dica: 'Concentrar seus gastos mensais no cartão e pagar tudo em dia é a forma mais rápida de provar que você merece um limite maior.', 
+                feedback: ['Histórico Positivo! O uso consciente e o pagamento integral mostram que você é um bom gestor.', 'Pagar o mínimo ou não usar o crédito mostra instabilidade ou desinteresse. O banco quer parceiros previsíveis.'] 
             }
         ],
 
-        // Ilha 4: Benefícios e Gestão (Mastercard Platinum/Black)
+        // Ilhas 4 e 5: Gestão e Legado
         ilha4: [
             { 
                 fundo: 'intermediario_i4_q1', 
-                alternativas: ['O banco cancela sua fatura do mês atual como pedido de desculpas.', 'Você aciona o Seguro de Atraso de Viagem para reembolso de alimentação e hotel.', 'Você ganha um upgrade gratuito para a primeira classe no próximo voo.'], 
-                correta: 1, 
-                dica: 'Para esses seguros valerem, você PRECISA ter pago a passagem com o cartão elegível.', 
-                feedback: ['Conforto na Crise! Benefícios transformam imprevistos em situações gerenciáveis.', 'Embora fosse ótimo, o banco não cancela faturas por atrasos de voo!'] 
+                alternativas: ['Você aciona o Seguro de Atraso de Viagem para reembolso de sua alimentação e hotel.', 'O banco cancela a sua fatura do mês atual como um pedido de desculpas.', 'Você ganha um upgrade gratuito para a primeira classe no seu próximo voo.'], 
+                correta: 0, 
+                dica: 'Para esses seguros valerem, você PRECISA ter pago a passagem integralmente com o cartão elegível.', 
+                feedback: ['Conforto na Crise! Benefícios de viagem transformam imprevistos em situações gerenciáveis.', 'Ficar no saguão gastando do próprio bolso sem saber que tem cobertura é o erro de quem não lê os benefícios.'] 
             },
             { 
                 fundo: 'intermediario_i4_q2', 
-                alternativas: ['O seguro do cartão paga o conserto ou repõe o produto comprado com ele.', 'O banco obriga a loja a te dar um aparelho novo de graça.', 'O benefício só funciona se você tiver pago um seguro extra na loja.'], 
-                correta: 0, 
-                dica: 'Verifique se seu cartão já oferece Proteção de Compra antes de pagar seguros extras.', 
-                feedback: ['Seguro Invisível! Esse benefício poupa muito dinheiro em acidentes.', 'A loja não é obrigada pelo banco, mas o seguro do cartão cobre o prejuízo.'] 
+                alternativas: ['O benefício só funciona se você tiver pago um seguro extra na loja.', 'O seguro do cartão paga o conserto ou repõe o produto que você comprou com ele.', 'O banco obriga a loja a te dar um aparelho novo de graça.'], 
+                correta: 1, 
+                dica: 'Antes de pagar por um seguro estendido na loja, verifique se seu cartão já não oferece essa proteção de graça!', 
+                feedback: ['Seguro Invisível! Esse benefício já está incluso em muitas categorias e poupa muito dinheiro.', 'Aceitar o prejuízo ou gastar fortunas em consertos externos sem consultar o seguro do cartão é desperdício de recurso.'] 
             },
             { 
                 fundo: 'intermediario_i4_q3', 
-                alternativas: ['Bloquear o cartão físico para forçar o cancelamento de todas as contas.', 'Cancelar no site oficial e usar um Cartão Virtual para novas assinaturas.', 'Deixar cobrando, pois o valor é pequeno e não afeta o longo prazo.'], 
-                correta: 1, 
-                dica: 'Use um cartão virtual diferente para cada assinatura importante.', 
-                feedback: ['Gestão Ativa! Pequenos gastos são "vazamentos" de dinheiro.', 'Ignorar gastos pequenos pode comprometer centenas de reais ao longo do ano.'] 
+                alternativas: ['Deixar cobrando, pois o valor é pequeno e não afetará o seu longo prazo.', 'Bloquear o seu cartão físico para forçar o cancelamento de todas as suas contas.', 'Cancelar no site oficial e passar a usar um Cartão Virtual para suas novas assinaturas.'], 
+                correta: 2, 
+                dica: 'Use um cartão virtual diferente para cada assinatura importante; assim, se um site vazar dados, você só precisa cancelar um virtual.', 
+                feedback: ['Gestão Ativa! Pequenos gastos são "vazamentos" de dinheiro. Use a tecnologia a seu favor.', 'Ignorar "gastos formiga" ou bloquear o cartão físico desnecessariamente causa caos. O cartão virtual é sua linha de defesa inteligente.'] 
             },
             { 
                 fundo: 'intermediario_i4_q4', 
-                alternativas: ['O IOF é uma taxa fixa de 10% aplicada em qualquer compra online.', 'O IOF incide sobre o valor convertido em reais na data do processamento.', 'Compras em sites estrangeiros são totalmente isentas de impostos brasileiros.'], 
+                alternativas: ['Compras em sites estrangeiros são totalmente isentas de impostos brasileiros para você.', 'O IOF incide sobre o valor convertido em reais na data do processamento da sua compra.', 'O IOF é uma taxa fixa de 10% aplicada em qualquer compra que você fizer pela internet.'], 
                 correta: 1, 
-                dica: 'Verifique se o site internacional aceita pagamentos em Reais para comparar taxas.', 
-                feedback: ['Olho no Câmbio! Considere sempre o imposto federal no seu planejamento.', 'Não há isenção; compras internacionais sempre possuem tributação de IOF.'] 
+                dica: 'Verifique se o site internacional aceita pagamentos em Reais; às vezes a conversão direta deles é melhor que a do IOF.', 
+                feedback: ['Olho no Câmbio! Considere sempre o imposto federal e a cotação da moeda no seu planejamento.', 'Acreditar que o preço do site estrangeiro é o preço final na fatura é um erro comum. O estrategista já soma o IOF no orçamento.'] 
             }
         ],
 
-        // Ilha 5: Segurança Avançada e Legado
         ilha5: [
             { 
                 fundo: 'intermediario_i5_q1', 
-                alternativas: ['Dar seu cartão físico e anotar a senha em um papel.', 'Gerar um Cartão Virtual com limite específico para aquela compra e deletar depois.', 'Enviar uma foto nítida da frente e do verso do seu cartão.'], 
+                alternativas: ['Enviar uma foto nítida da frente e do verso do seu cartão por mensagem.', 'Gerar um Cartão Virtual com limite específico para aquela compra e deletá-lo depois.', 'Dar o seu cartão físico e anotar a sua senha em um papel para a pessoa levar.'], 
                 correta: 1, 
-                dica: 'Nunca envie fotos do seu cartão. O cartão virtual é a única forma segura de "emprestar".', 
-                feedback: ['Segurança Compartilhada! O cartão virtual protege seus dados reais.', 'Enviar fotos ou entregar o cartão físico retira todo o seu controle sobre o saldo.'] 
+                dica: 'Nunca envie fotos do seu cartão. O cartão virtual é a única forma segura de emprestar limite sem perder o controle.', 
+                feedback: ['Segurança Compartilhada! O cartão virtual protege seus dados e o seu limite total.', 'Compartilhar dados sensíveis ou o cartão físico expõe você a fraudes e perda de controle.'] 
             },
             { 
                 fundo: 'intermediario_i5_q2', 
-                alternativas: ['É o código que mostra quanto de limite você ainda tem.', 'É a chave de segurança de 3 dígitos que valida transações sem o cartão físico.', 'É a data codificada de quando o seu cartão foi fabricado.'], 
-                correta: 1, 
-                dica: 'O CVV é como a sua assinatura digital. Quem tem o número e o CVV, tem seu dinheiro.', 
-                feedback: ['Chave de Segurança! Nunca compartilhe o CVV; ele é o "token" final.', 'O CVV não tem relação com o saldo, mas sim com a autorização da compra.'] 
+                alternativas: ['O cartão permite que você dirija acima do limite de velocidade permitido.', 'Ele garante que você não precise pagar o valor diário do aluguel do veículo.', 'Muitas categorias oferecem o Seguro de Aluguel de Veículos gratuito se você pagar com o cartão.'], 
+                correta: 2, 
+                dica: 'Para o seguro de aluguel valer, você deve recusar o seguro (CDW/LDW) da locadora. Leia os termos no portal Mastercard antes!', 
+                feedback: ['Economia Inteligente! Esse benefício pode economizar centenas de reais em uma única viagem.', 'Pagar o seguro da locadora sem checar se seu cartão já cobre é queimar dinheiro.'] 
             },
             { 
                 fundo: 'intermediario_i5_q3', 
-                alternativas: ['Ele garante que todas as suas dívidas de cartão sejam perdoadas.', 'Ele oferece uma indenização financeira para dar suporte aos seus dependentes.', 'Ele permite que seus herdeiros usem seu limite de crédito vitaliciamente.'], 
+                alternativas: ['É a data codificada de quando o seu cartão foi fabricado.', 'É a chave de segurança de 3 dígitos que valida suas transações sem o cartão físico.', 'É o código que mostra para você quanto de limite ainda resta no banco.'], 
                 correta: 1, 
-                dica: 'Um mestre das finanças garante que quem ele ama esteja protegido em qualquer cenário.', 
-                feedback: ['Legado e Cuidado! Pensar no futuro traz tranquilidade para a família.', 'O limite de crédito não é herdável, mas a proteção financeira do seguro sim.'] 
+                dica: 'O CVV é como a sua assinatura digital. Quem tem o número do cartão e o CVV, tem acesso ao seu dinheiro na web.', 
+                feedback: ['Chave de Segurança! Nunca compartilhe o CVV; ele é o "token" final de autorização.', 'Achar que o CVV é apenas um número irrelevante facilita a ação de hackers. Ele é a tranca final do seu cofre digital.'] 
+            },
+            { 
+                fundo: 'intermediario_i5_q4', 
+                alternativas: ['Ele permite que seus herdeiros usem o seu limite de crédito vitaliciamente.', 'Ele oferece uma indenização financeira para dar suporte imediato aos seus dependentes.', 'Ele garante que todas as suas dívidas de cartão sejam perdoadas e nada mais.'], 
+                correta: 1, 
+                dica: 'Um mestre das finanças não cuida apenas do presente, mas garante que quem ele ama esteja protegido em qualquer cenário.', 
+                feedback: ['Legado e Cuidado! Pensar no futuro é o topo da educação financeira; traz tranquilidade para quem você ama.', 'Focar apenas no presente ignora a necessidade de proteção patrimonial em momentos difíceis.'] 
             }
-    
         ]
-    },
+        },
 // Perguntas do Nível Avançado
     avancado: {
 
