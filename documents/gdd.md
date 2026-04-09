@@ -361,13 +361,13 @@
         - Criar um botão para continuar para a próxima pergunta
     
     - Criar um sistema de pontuação
-        - Desenhá-lo de forma que, a pontuação seja contada em R$ (simbólico), acertos verdes valem muitos pontos, e ao errar muitas vezes  depois de acertar a quantidade de pontos será menor
+        - Desenhá-lo de forma que, a pontuação seja contada em R$ (simbólico), acertos verdes valem muitos pontos, e ao errar muitas vezes depois de acertar a quantidade de pontos será menor
     
     - Implementar sistema de avanço entre as fases
         - Decidir se será baseado na pontuação do Jogador ou em completar as fases anteriores
     
-    - Criar uma parte de conquistas
-        - Fazer com que, quando a pessoa termine certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão Mastercard)
+    - Criar uma parte do Mastercard Surpreenda
+        - Fazer com que, quando a pessoa terminar o jogo ela receba o código do Surpreenda
 
 ## 1.3. Público-alvo do Projeto
 
