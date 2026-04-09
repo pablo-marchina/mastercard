@@ -70,15 +70,8 @@ class TelaInicial extends Phaser.Scene {
 
     // Criação dos elementos da cena e configuração de interações/animações
     create() {
-        let pontuacaoSalva = localStorage.getItem('pontuacao');
 
-        this.registry.set(
-            'pontuacao',
-            pontuacaoSalva !== null ? Number(pontuacaoSalva) : 0
-        );
-
-
-         // Imagem de background
+        // Imagem de background
         this.add.image(182.5, 300, 'branco').setScale(1);
         // 1. Limpa o evento global quando a cena for fechada para evitar memory leak
         this.events.on('shutdown', () => {
