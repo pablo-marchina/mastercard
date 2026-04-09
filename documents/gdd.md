@@ -3,19 +3,17 @@
 
 # GDD - Game Design Document - Módulo 1 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
-
 ## Nome do Grupo
 **Masterminds**
 
 #### Nomes dos integrantes do grupo
-- Raissa Guimarães  
-- Lucas D'Addazio  
-- Pietra Feitoza  
-- Davi Lopes  
-- Enzo Faria  
-- Pablo Marchina  
-- Rafael Botelho 
+- <a href="https://www.linkedin.com/in/dg-lopes/">Davi Lopes</a>
+- <a href="https://www.linkedin.com/in/lucas-daddazio/">Lucas D'Addazio</a>
+- <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
+- <a href="https://www.linkedin.com/in/enzo-c-a221b23b3/">Enzo Faria</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
+- <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Feitoza</a> 
+- <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
 
 ## Sumário
 
@@ -36,11 +34,11 @@
 [Anexos](#c8)
 <br>
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4)
+# <a name="c1"></a>1. Introdução
 
 ## 1.1. Plano Estratégico do Projeto
 
-### 1.1.1. Contexto da indústria (sprint 2)
+### 1.1.1. Contexto da indústria
 
 A indústria global de meios de pagamento passa por uma fase de disrupção tecnológica, deixando de ser um sistema centrado em cartões físicos para se tornar um ecossistema de pagamentos digitais e fluxos de dados. Este setor é caracterizado por uma rede complexa de interdependência entre bancos emissores, credenciadores (adquirentes), estabelecimentos comerciais e consumidores finais.
 
@@ -56,7 +54,7 @@ Inclusão e Multicanalidade: O setor evolui para soluções que integram crédit
 
 Inserida neste contexto, a Mastercard opera como uma organização de tecnologia voltada ao setor financeiro. Sua atuação principal é o modelo B2B, estabelecendo a rede que permite que outras instituições utilizem sua tecnologia para processar pagamentos globalmente. A empresa transcende a simples intermediação ao oferecer soluções de análise de dados e cibersegurança, posicionando-se não apenas como uma "bandeira", mas como uma provedora de infraestrutura para a economia digital global.
 
-#### 1.1.2. Modelo de 5 Forças de Porter (sprint 2)
+#### 1.1.2. Modelo de 5 Forças de Porter
 
 **Análise da Ameaça de Novos Entrantes: Baixa**
 
@@ -103,7 +101,7 @@ A rivalidade no setor é alta e intensa. No Brasil, a Mastercard domina aproxima
 Como o setor financeiro está em constante transformação digital, as empresas precisam investir continuamente em novas soluções, como pagamentos por aproximação, tokenização e inteligência artificial. A alta rivalidade exige diferenciação estratégica constante e forte investimento em tecnologia para manter participação de mercado.
 
 
-### 1.1.2. Análise SWOT (sprint 2)
+### 1.1.2. Análise SWOT
 
 <img src="/documents/assets/matriz_analise_swot.png">
 
@@ -152,7 +150,7 @@ A análise a seguir detalha o posicionamento estratégico da Mastercard no desen
 
 - Barreira de Engajamento Cognitivo e Competição por Atenção: O Masterclass exige do jogador esforço mental para resolver dilemas financeiros reais. No mercado de apps, ele compete diretamente por atenção com jogos puramente casuais (hiper-casuais) e redes sociais, o que exige um balanceamento de gamificação extremamente refinado para evitar o abandono por fadiga cognitiva.
 
-### 1.1.3. Missão / Visão / Valores (sprint 2)
+### 1.1.3. Missão / Visão / Valores
 
 **Missão:** 
 
@@ -176,7 +174,7 @@ Consolidar-se como referência nacional em educação financeira gamificada, amp
 
 - Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
 
-### 1.1.4. Proposta de Valor (sprint 4)
+### 1.1.4. Proposta de Valor
 
 O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
@@ -209,7 +207,7 @@ Com 81,7 milhões de inadimplentes no Brasil em fevereiro de 2026, a educação 
 
 
 
-### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
+### 1.1.5. Descrição da Solução Desenvolvida
 
 O desenvolvimento do Masterclass parte do reconhecimento de um déficit estrutural crônico: a ausência de educação financeira acessível e prática para o público brasileiro. O problema central que o nosso projeto ataca é o ciclo de endividamento gerado pela tomada de decisões impulsivas e pelo uso inadequado de linhas de crédito de alto custo. Esse diagnóstico é drasticamente sustentado pelos dados mais recentes: conforme o Mapa da Inadimplência da Serasa (Fev/2026), o Brasil atingiu o recorde histórico de 81,7 milhões de inadimplentes. A raiz deste sufocamento reflete-se nos índices da FEBRABAN, que apontam que 40% da população possui baixo letramento financeiro, um comportamento que leva a erros críticos de gestão. Para a Mastercard, que detém cerca de 60% de market share no país (NORBR), essa assimetria de informação representa não apenas um risco reputacional, mas uma oportunidade estratégica de intervir de forma pedagógica através do Game-Based Learning.
 
@@ -219,7 +217,7 @@ A experiência do usuário (UX) foi projetada estritamente para dispositivos mó
 
 Os impactos gerados pela solução distribuem-se de forma tridimensional. Para o usuário final, o benefício é a construção de autonomia e a redução drástica de erros cotidianos, refletindo na melhoria do seu score de crédito a longo prazo. Para a Mastercard, a plataforma atua como branding institucional e captadora de dados comportamentais sobre as reais dificuldades do mercado, gerando ativos estratégicos para a diferenciação competitiva. Por fim, para a sociedade, o projeto gera impacto real em inclusão financeira, dialogando com os Objetivos de Desenvolvimento Sustentável (ODS) da Agenda 2030 para a promoção do crescimento econômico sustentável e consciente.
 
-### 1.1.6. Matriz de Riscos (sprint 4)
+### 1.1.6. Matriz de Riscos
 
 <img src="../documents/assets/matriz_de_riscos_masterclass_heatmap.png">
 
@@ -241,7 +239,7 @@ Por fim, o risco R8, atraso no cronograma, apresenta probabilidade alta e impact
 
 A análise de oportunidades evidencia que o Masterclass dialoga com uma demanda real de mercado por educação financeira aplicada e acessível. Há lacunas relevantes de alfabetização financeira no Brasil, ao mesmo tempo em que o endividamento e as dificuldades de pagamento permanecem presentes no cotidiano de muitas famílias. Nesse contexto, a oportunidade O1, demanda por educação, apresenta probabilidade muito alta e impacto alto, pois a necessidade por conteúdos financeiros práticos é recorrente e socialmente relevante. A oportunidade O2, gamificação na educação, apresenta probabilidade alta e impacto muito alto, já que a gamificação tende a ampliar engajamento, retenção e aprendizagem. A oportunidade O3, diferenciação no mercado, possui probabilidade moderada e impacto alto, uma vez que a proposta visual e pedagógica pode destacar o jogo frente a soluções mais lineares. Já a oportunidade O4, parcerias com escolas, apresenta probabilidade baixa e impacto moderado, mas com potencial de crescimento futuro, especialmente se a solução for validada em contextos educacionais. Em conjunto, essas oportunidades permitem posicionar o jogo não apenas como produto de entretenimento, mas como ferramenta de aprendizagem com potencial de uso educacional, institucional e promocional.
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+### 1.1.7. Objetivos, Metas e Indicadores
 
 O desenvolvimento do Masterclass nasce de uma urgência latente e muito real: a falta de planejamento financeiro é, hoje, o principal motor de endividamento das novas gerações (USP, 2026). Diante desse cenário complexo, nosso objetivo estratégico primário é democratizar a educação financeira para o público brasileiro, transformando conceitos até então abstratos e distantes em vivências práticas. Em total alinhamento com a visão e o TAPI da Mastercard, utilizamos a gamificação não apenas como um mero recurso de engajamento, mas como a ferramenta pedagógica central para promover o uso consciente do crédito e dos meios de pagamento. Mais do que entregar um MVP funcional ao final das 10 semanas de desenvolvimento, o projeto busca validar uma hipótese crítica: atestar que uma trivia narrativa consegue, de fato, alterar a percepção do jogador e construir um repertório que o ajude a tomar decisões mais seguras no mundo real.
 
@@ -254,7 +252,7 @@ No entanto, atrair o jogador é apenas metade do desafio; mantê-lo na jornada �
 Por fim, o verdadeiro teste de fogo do Masterclass reside na sua eficácia pedagógica. Não basta que o usuário avance de forma mecânica; ele precisa sair do jogo com um conhecimento que não possuía ao entrar. Para garantir que esse impacto seja mensurável, será aplicado um teste diagnóstico breve antes do início da jornada e um teste equivalente ao final da experiência, focado em conceitos de crédito, parcelamento, juros e organização financeira. A meta SMART é que pelo menos 70% dos usuários apresentem melhora mínima de 30% entre o pré-teste e o pós-teste, evidenciando evolução concreta do entendimento financeiro. Além disso, para validar a efetividade do feedback corretivo oferecido pelo NPC Wink, fixamos a meta de que os jogadores alcancem 70% ou mais de acerto nas questões durante suas segundas tentativas. Esse conjunto de indicadores — evolução de conhecimento, taxa de reaprendizado e desempenho por tentativa — é o que permitirá comprovar à Mastercard que o nosso MVP não é apenas um jogo bem programado, mas uma plataforma com potencial real para escalar e gerar impacto social positivo.
 
 
-## 1.2. Requisitos do Projeto (sprints 1 e 2)
+## 1.2. Requisitos do Projeto
 -Requisitos necessários para o desenvolvimento do jogo.
 
     - Desenvolver o jogo para WebMobile
@@ -333,37 +331,37 @@ Por fim, o verdadeiro teste de fogo do Masterclass reside na sua eficácia pedag
     - Criar uma parte de conquistas
         - Fazer com que, quando a pessoa termine certa dificuldade, ela ganhe um troféu especial que seria armazenado em um menu de conquistas (Cartão Mastercard)
 
-## 1.3. Público-alvo do Projeto (sprint 2)
+## 1.3. Público-alvo do Projeto
 
 O jogo é direcionado a pessoas de diferentes faixas etárias que buscam desenvolver ou aprofundar seus conhecimentos em educação financeira. Abrange jovens em fase escolar, adultos em início ou consolidação de carreira e até indivíduos que desejam reorganizar sua vida financeira, com o foco sendo aqueles que começaram agora ou estão consolidando sua vida financeira. O público pode estar localizado em qualquer região do Brasil ou em outros países de língua portuguesa, uma vez que a plataforma está disponível exclusivamente em português.
 
 Em termos de perfil comportamental, o jogo atende usuários que valorizam aprendizado aplicado ao cotidiano. São pessoas interessadas em melhorar sua relação com o planejamento estratégico e consumo consciente. O formato é especialmente atrativo para quem aprecia jogos baseados em quizzes e desafios de conhecimento, priorizando raciocínio em vez de mecânicas de arcade.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
+# <a name="c2"></a>2. Visão Geral do Jogo
 
 Nesta seção 2, serão apresentados alguns detalhes do jogo, como o objetivo para o qual foi construído, detalhando os efeitos que o jogo provocará, bem como as características mais técnicas do jogo, a exemplo do gênero, a plataforma, o número de jogadores, as inspirações e o tempo para completá-lo.
 
-## 2.1. Objetivos do Jogo (sprint 2)
+## 2.1. Objetivos do Jogo
 
 O objetivo do Masterclass é promover o desenvolvimento da educação financeira por meio de situações imersivas que simulam decisões recorrentes ao longo da 'Trilha da Vida'. A meta principal é que, ao final da experiência, o jogador tenha uma compreensão clara de como funcionam as diferentes formas de pagamento (cartões de crédito, débito e pré-pago) e entenda a dimensão das consequências de suas decisões.
 
 Dentro da mecânica do jogo, esse aprendizado é testado pelo objetivo de avançar pelas fases cronológicas mantendo um saldo positivo para desbloquear as melhores categorias de cartões Mastercard. Assim, o sucesso do jogo se dá quando o usuário termina a jornada não apenas conquistando o nível máximo no jogo, mas adquirindo o pensamento crítico necessário para tomar decisões financeiras conscientes em situações reais.
 
-## 2.2. Características do Jogo (sprint 2)
+## 2.2. Características do Jogo
 
-### 2.2.1. Gênero do Jogo (sprint 2)
+### 2.2.1. Gênero do Jogo
 
 O Masterclass enquadra-se no gênero de Trívia Narrativa, combinando a mecânica clássica de perguntas e respostas com uma estrutura de progressão baseada na 'Jornada da Vida'. O diferencial desta abordagem é o protagonismo direto: o jogador não apenas responde perguntas, mas assume o papel principal em uma narrativa cronológica dividida em ilhas, onde cada dilema financeiro simula situações reais que impactam seu saldo simbólico e determinam sua evolução no sistema de cartões Mastercard.
 
-### 2.2.2. Plataforma do Jogo (sprint 2)
+### 2.2.2. Plataforma do Jogo
 
 O jogo foi desenvolvido para a plataforma WebMobile, com execução direta no navegador. A escolha pelo formato mobile visa maximizar a acessibilidade, adequando-se ao facto de que 78% do público-alvo utiliza o smartphone como dispositivo principal de acesso. A opção técnica pelo ambiente Web foi adotada para contornar restrições de instalação de software, permitindo acesso imediato multiplataforma (Android e iOS) sem a necessidade de descarregar aplicações.
 
-### 2.2.3. Número de jogadores (sprint 2)
+### 2.2.3. Número de jogadores
 
 Single-player (Um jogador), focado na jornada de progressão e aprendizagem individual.
 
-### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
+### 2.2.4. Títulos semelhantes e inspirações
 
 A construção do Masterclass foi inspirada por diferentes jogos que combinam progressão visual por fases, tomadas de decisão com consequências e simulação de situações reais, elementos fundamentais para a proposta do projeto. Entre as principais referências visuais está o Candy Crush Saga. O jogo utiliza um mapa em formato de trilha com fases representadas por "ilhas" ou pontos sequenciais, criando uma sensação de progresso. Essa estrutura inspira diretamente a ideia de organizar as fases do Masterclass em um “caminho da vida”, no qual cada etapa representa um momento da jornada financeira do jogador. Além disso, a lógica de desbloqueio progressivo e botão individual para cada fase serve como base paA construção do Masterclass foi inspirada por diferentes jogos que combinam progressão por fases, tomada de ra o design de navegação e progressão por dificuldade (iniciante, intermediário e expert).
 
@@ -373,11 +371,11 @@ No campo da educação financeira com simulação realista, destaca-se o SPENT. 
 
 Em conjunto, essas referências contribuem para três pilares do Masterclass: (1) progressão visual organizada em mapa de fases, como em Candy Crush; (2) jornada de vida estruturada por decisões sequenciais, como em BitLife; e (3) simulação financeira realista com consequências claras, como em SPENT. A combinação desses elementos permite criar uma experiência que une narrativa, desafio, aprendizado prático e impacto direto das escolhas, alinhada à proposta educativa e interativa do projeto.
 
-### 2.2.5. Tempo estimado de jogo (sprint 5)
+### 2.2.5. Tempo estimado de jogo
 
 A jornada completa do jogo foi desenhada para oferecer uma experiência imersiva e engajadora, com duração média de: 45 minutos.
 
-## 3.1. Enredo do Jogo (sprints 2 e 3)
+## 3.1. Enredo do Jogo
 
 O Masterclass é um jogo de trivia narrativa que conduz o jogador por uma jornada financeira simulada ao longo das diferentes fases da vida. A experiência é estruturada 3 trilhas: Iniciante, Intermediário e Avançado, com dificuldade crescente, todos dividos em "Ilhas da Vida". Cada ilha representa um período etário, da pré-adolescência à aposentadoria, e introduz progressivamente os produtos e conceitos do ecossistema Mastercard: cartão pré-pago, junto com conceitos iniciais e hábitos financeiros saudáveis, débito e crédito.
 
@@ -385,7 +383,7 @@ A narrativa é construída por cenários contextuais apresentados em cards de pe
 
 O arco completo simula o amadurecimento financeiro de um cidadão brasileiro médio, desde os primeiros contatos com dinheiro na adolescência até o planejamento da aposentadoria, passando por desafios como o primeiro emprego, compras semanais ou até endividamento. 
 
-## 3.2. Personagens (sprints 2 e 3)
+## 3.2. Personagens
 
 ### 3.2.1. Controláveis
 
@@ -409,9 +407,9 @@ Dentre as medidas tomadas visando à inclusão, também se destaca a organizaç�
 
 Por último, algo que planejamos implementar futuramente em nosso jogo são questões de acessibilidade, como um modo de leitura automática, visando garantir que esse grupo consiga usufruir do jogo de forma plena e, consequentemente, ter sua experiência potencializada.
 
-## 3.3. Mundo do jogo (sprints 2 e 3)
+## 3.3. Mundo do jogo
 
-### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
+### 3.3.1. Locações Principais e/ou Mapas 
 
 O Masterclass utiliza uma abordagem UI-driven (orientada por interface). A experiência é centrada na interação com menus, botões e elementos visuais, sem a necessidade de movimentação 3D ou controle direto de avatares.
 
@@ -430,7 +428,7 @@ Abaixo estão detalhadas as fases presentes no mapa, que representam os diferent
 | **Fase 5** | Pré-aposentadoria e aposentadoria | 65+ anos | **Mesclado.** Foco forte em endividamento e projeto de vida. | 4 questões |
 
 
-### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
+### 3.3.2. Navegação pelo mundo
 
 Como o Masterclass utiliza uma abordagem UI-driven (orientada por interface) e não possui um personagem controlável, a "movimentação" pelo mundo do jogo ocorre inteiramente por meio da interação com menus, botões e elementos visuais no mapa. 
 
@@ -451,17 +449,17 @@ A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, e
     * Dentro da fase, a navegação ocorre card a card. Após responder, o jogador deve usar o botão de "continuar" para ir à próxima questão.
     * **Condição de avanço na pergunta:** Se o jogador errar uma questão, ele recebe uma explicação e é obrigado a responder a mesma pergunta novamente até acertar, sendo este um requisito para prosseguir na fase.
 
-### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
+### 3.3.3. Condições climáticas e temporais
 
 O Masterclass não possui condições climáticas ou elementos de tempo como fatores de jogo. Esta seção não se aplica ao jogo.
 
-### 3.3.4. Concept Art (sprint 2)
+### 3.3.4. Concept Art
 
 <img src="/documents/assets/conceptArt.jpg">
 
 Imagem 1: Concept art inicial do jogo, com tela de início do jogo, configuração do perfil, e seleção das trilhas.
 
-### 3.3.5. Trilha sonora (sprint 4)
+### 3.3.5. Trilha sonora
 
 A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeitos sonoros (SFX) pontuais, todos originários do [Pixabay](https://pixabay.com/pt/), plataforma gratuita e livre de royalties. Os sons reforçam a identidade do jogo e oferecem feedback imediato ao jogador em cada ação relevante.
 
@@ -495,7 +493,7 @@ A trilha sonora do Masterclass é composta por músicas de fundo em loop e efeit
 10 | Musical Cartoon Game Upgrade | Desbloqueio de nível de dificuldade (Iniciante → Intermediário → Avançado) | SFX | Pixabay | https://pixabay.com/pt/sound-effects/musical-cartoon-game-upgrade-494470/
 11 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
 
-## 3.4. Inventário e Bestiário (sprint 3)
+## 3.4. Inventário e Bestiário
 
 ### 3.4.1. Inventário
 
@@ -505,11 +503,11 @@ O Masterclass não utiliza sistema de inventário. Por se tratar de um jogo de t
 
 O Masterclass não conta com inimigos ou criaturas adversárias. O desafio do jogo é cognitivo: a "oposição" ao jogador é representada pelas próprias questões financeiras e pelas consequências de escolhas equivocadas, materializadas na perda de saldo simbólico e na retenção na questão até o acerto.
 
-## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
+## 3.5. Gameflow (Diagrama de cenas)
 
 <img src="../documents/assets/gameflow.png">
 
-## 3.6. Regras do jogo (sprint 3)
+## 3.6. Regras do jogo
 
 O jogador deve completar a "Trilha da Vida", progredindo por cinco fases cronológicas (da pré-adolescência à aposentadoria) através do acerto obrigatório de perguntas. O objetivo central é acumular o maior saldo possível de "R$ simbólicos" e desbloquear níveis de dificuldade superiores ao concluir as fases do nível anterior. Dentro de cada nível, as fases devem ser concluídas na ordem cronológica apresentada no mapa, uma fase é considerada concluída quando o jogador responde corretamente a todas as suas perguntas.
  
@@ -517,7 +515,7 @@ O sistema de pontuação atribui +10 R$ por acerto direto, +5 R$ por acerto apó
  
 O jogo não deduz pontos por erro, ao errar, o jogador fica retido na questão e, após ler o feedback didático, deve tentar novamente até acertar. Cada questão só pode gerar pontuação uma única vez, independentemente de quantas vezes for revisitada. Caso o jogador use a dica e também erre, prevalece a penalidade maior, ou seja, a pontuação pelo acerto será de R$ 3.
 
-## 3.7. Mecânicas do jogo (sprint 3)
+## 3.7. Mecânicas do jogo
 
 O Masterclass utiliza interações baseadas em toque (touch) para dispositivos móveis, focando na facilidade de navegação e na tomada de decisão rápida. Abaixo estão detalhadas as formas de controle e as consequências de cada comando:
  
@@ -534,7 +532,7 @@ O Masterclass utiliza interações baseadas em toque (touch) para dispositivos m
 | **Menu de Configurações** | Tocar no ícone de lista (≡) no canto superior esquerdo de qualquer tela. | Abre a cena `Configuração` como modal sobreposto ao jogo. O jogador pode editar o nome de perfil, ativar/desativar música e efeitos sonoros (botões preparados, integração de áudio pendente para próxima sprint) e alternar entre quatro modos de acessibilidade para daltonismo (Normal, Protanopia, Deuteranopia e Tritanopia), aplicando filtros CSS diretamente no canvas do jogo. |
 | **Botão "Créditos"** | Tocar no botão "Créditos" na tela inicial. | Navega para a tela de créditos, que lista os integrantes do grupo e possui botão de retorno à tela inicial. |
 
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
+## 3.8. Implementação Matemática de Animação/Movimento
 
 Nesta seção, é descrita a modelagem matemática e a implementação em código da animação de dois elementos gráficos presentes na tela inicial do jogo. O movimento ocorre simultaneamente nos eixos x e y: o eixo x segue **Movimento Uniforme (MU)** e o eixo y segue **Movimento Uniformemente Variado (MUV)** com velocidade inicial nula.
 
@@ -720,7 +718,7 @@ Ao final da animação (`t = T = 2s`), os valores coincidem exatamente com as po
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
-## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
+## 4.1. Desenvolvimento preliminar do jogo
 
 A versão 1.0 do jogo Masterclass foi desenvolvida com o objetivo de criar uma experiência interativa e acessível de educação financeira, suprindo lacunas identificadas em jogos já existentes no mercado. Desde o início, o foco esteve na construção de uma jornada intuitiva, visualmente atrativa e pedagógica, capaz de guiar o jogador desde conceitos básicos até decisões financeiras mais complexas. 
 
@@ -732,7 +730,7 @@ A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cen
 
 <img src="../documents/assets/prints_tela_jogo_gdd4_1.jpeg">
 
-## 4.2. Desenvolvimento básico do jogo (sprint 2)
+## 4.2. Desenvolvimento básico do jogo
 
 Nesta etapa do desenvolvimento, focamos na implementação da base estrutural do jogo para mobile e na criação das primeiras experiências visuais e interativas. Configuramos corretamente o projeto para rodar em dispositivos móveis, estruturando a inicialização do jogo e organizando o fluxo entre as telas.
 
@@ -748,7 +746,7 @@ Por fim, estruturamos a tela de fases em formato de ilhas, organizando o conceit
 
 Assim, até o momento, já cumprimos os requisitos de desenvolvimento para mobile, criação do menu inicial completo, implementação da tela de carregamento com transição automática, criação da tela de nome e desenvolvimento do menu de seleção de dificuldade, além da estrutura inicial da tela de fases com organização temática.
 
-## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
+## 4.3. Desenvolvimento intermediário do jogo 
 A versão intermediária do projeto Masterclass consolidou os pilares fundamentais da experiência através de uma trilha de aprendizado gamificada e uma mecânica de ilhas, garantindo uma imersão gradual que começa nas telas preliminares de perfil e seleção de dificuldade. O grande diferencial desta etapa é a introdução de telas de contexto dinâmicas, que funcionam como guias estratégicos ao situar o jogador acerca do contexto das perguntas, uma vez que o jogo simula uma jornada da vida. Por exemplo, ao clicar em iniciante, a tela de contexto descreve que o jogador acaba de completar 14 anos e terá acesso ao seu primeiro cartão pré-pago.
 
 A progressão ocorre por meio de ilhas temáticas com conjuntos de cinco perguntas, onde a narrativa evolui conforme o avanço do jogador, simulando o amadurecimento financeiro da vida adulta até a fase final. Tecnicamente, adotamos uma estrutura Data-Driven em que as perguntas estão isoladas em um objeto literal dentro de um arquivo .js dedicado, facilitando a manutenção e permitindo que o arquivo cena-pergunta.js monte a interface de forma dinâmica. Para otimizar a experiência do usuário, implementamos pop-ups de feedback com animação de scroll para visualização simultânea da questão e das opções e corrigimos um bug de interação com a implementação de um bloqueador de cliques na área externa ao pop-up.
@@ -762,7 +760,7 @@ Como próximos passos para a continuidade do desenvolvimento, o projeto focará 
 
 <img src="../documents/assets/prints_tela_jogo_gdd4_3.png">
 
-## 4.4. Desenvolvimento final do MVP (sprint 4)
+## 4.4. Desenvolvimento final do MVP
 
 O MVP do jogo Masterclass atua como a versão BETA do produto final, reunindo todas as mecânicas e atributos principais da experiência. Nesta Sprint 4, entregamos uma versão significativamente mais refinada, com foco especial em Interface do Usuário (UI) e Experiência do Usuário (UX). Como parte dessa melhoria, aprimoramos a identidade visual de componentes essenciais, como os pop-ups de acerto e erro, que agora contam com mais espaço para texto e um tempo de exibição ajustado. Isso garante uma experiência de aprendizado mais profunda, evitando que o jogador avance rápido demais na tela sem absorver o conteúdo. Para melhorar a imersão e a acessibilidade, implementamos também uma tela de configurações indispensável, uma cena dedicada e sobreposta (modal) para as configurações globais do jogo. Através dela, o usuário pode gerenciar seu nome de perfil (via input HTML sobreposto ao canvas) e controlar o estado da trilha sonora e dos efeitos de áudio (preparando para a implementação final na próxima Sprint). Como destaque de acessibilidade, programamos filtros visuais aplicados diretamente na renderização do jogo para atender a jogadores com daltonismo (modos de deuteranopia, protanopia e tritanopia).
 
@@ -773,13 +771,13 @@ Por fim, embora o projeto já atue como um MVP sólido, nosso objetivo para a pr
 
 <img src="../documents/assets/prints_tela_jogo_gdd4_4.png">
 
-## 4.5. Revisão do MVP (sprint 5)
+## 4.5. Revisão do MVP
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Casos de Teste (sprints 2 a 4)
+## 5.1. Casos de Teste 
 
 Nesta seção estão registrados os casos de teste que podem ser executados a qualquer momento para verificar o funcionamento e a integração das cenas do jogo. Cada teste é descrito em termos de pré-condição (estado em que o jogo deve estar para que o teste seja realizado), descrição passo a passo das ações a serem executadas, e pós-condição (estado esperado do jogo após o teste, que determina seu sucesso ou falha).
 
@@ -834,7 +832,7 @@ Nesta seção estão registrados os casos de teste que podem ser executados a qu
 47 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente a última pergunta da última pergunta da última fase do nível intermediário com pontuação igual ou acima de 100 pontos | O jogo deve exibir a tela de parabéns do intermediário (telaParabens2) e o nível avançado deve ser desbloqueado na tela de dificuldades (telaDificuldade).
 48 | Posicionar o jogo na parte das perguntas (cenaPergunta) | Responder corretamente a última pergunta da última pergunta da última fase do nível avançado com pontuação igual ou acima de 100 pontos | O jogo deve exibir a tela de parabéns final (telaParabens3), indicando a conclusão completa do Masterclass.
 
-## 5.2. Testes de jogabilidade (playtests) (sprint 5)
+## 5.2. Testes de jogabilidade (playtests)
 
 ### 5.2.1 Registros de testes
 
@@ -1040,7 +1038,7 @@ Testadores mais experientes (Hardcore e Casuais) acharam a percepção de progre
 - **Inclusão de Áudio:** Implementar uma trilha sonora de fundo e efeitos sonoros (SFX) para acertos, erros e cliques nos botões, melhorando o *game feel*.
 - **Novas Dinâmicas:** Estudar a inclusão de mecânicas adicionais além de perguntas e respostas para diversificar a interação e aumentar a retenção.
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+# <a name="c6"></a>6. Conclusões e trabalhos futuros
 
 **Conclusões:**
 
@@ -1058,7 +1056,7 @@ O Wink, na sua versão atual, exibe uma dica definida para cada pergunta, além 
 
 Ademais, como mencionado na seção 3.2.3, a ausência de personagem fixo é uma decisão inclusiva coerente com o estágio atual do projeto. Em versões futuras, seria implementado um sistema de criação de avatar opcional, acessível na tela de inserção de nome. Assim, o jogador pode personalizar, por exemplo, traços faciais, cabelo e acessórios, tornando sua representação no jogo visualmente próxima de sua identidade real, sem que nenhum padrão seja imposto como default. Esse sistema manteria o caráter inclusivo da experiência ao mesmo tempo em que adicionaria uma camada de expressão individual e pertencimento. Essa opção junto com as perguntas personalizadas pelo banco de dados aproximaria o jogo da vida real, garantindo impactos maiores na saúde financeira de usuários. 
 
-# <a name="c7"></a>7. Referências (sprint 5)
+# <a name="c7"></a>7. Referências
 
 ABRIL. Colaboradores precisam abraçar as mudanças e se juntar a elas, diz RH da Mastercard sobre o uso de IA. Você S/A, São Paulo, 17 fev. 2026. Disponível em: https://vocesa.abril.com.br/sociedade/colaboradores-precisam-abracar-as-mudancas-e-se-juntar-a-elas-diz-rh-da-mastercard-sobre-o-uso-de-ia/. Acesso em: 17 fev. 2026.
 
