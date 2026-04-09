@@ -13,9 +13,6 @@ class TelaTrilha extends Phaser.Scene {
         this.load.image('voltar', 'assets/navegacao/voltar.png'); // Botão de voltar
         this.load.image('retangulo_2', 'assets/identidade_de_marca/retangulo_2.png'); // Barra decorativa do topo da tela
 
-        // Mantendo o circulo para os níveis temporários, se precisar
-        this.load.image('circulo', 'assets/icones_gerais/circulo.png');
-
         // Assets visuais de cada nível da trilha
         this.load.image('part_01', 'assets/icones_trilha/part_01.png'); // Ícone calculadora
         this.load.image('part_02', 'assets/icones_trilha/part_02.png'); // Ícone banco
@@ -57,7 +54,12 @@ class TelaTrilha extends Phaser.Scene {
                 this.scene.launch('configuracao')
             });
 
-        // Botão de voltar > retorna à tela de seleção de dificuldade
+        // Círculo branco semi-transparente atrás do botão melhora o contraste com o fundo da trilha.
+        this.add.circle(315, 560, 28, 0xffffff, 0.7)
+            .setDepth(11)
+            .setScale(0.85);
+
+        // Botão de voltar permanece acima do círculo para ficar legível e clicável.
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
             this.scene.start('telaDificuldade');
         }).setDepth(12);
