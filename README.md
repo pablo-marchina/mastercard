@@ -39,6 +39,7 @@ A mecânica principal baseia-se na simulação de causa e consequência através
 
 
 https://graduacao.pages.git.inteli.edu.br/2026-1a/t24/g04
+(Link para o jogo funcionando na web)
 
 
 ## 📁 Estrutura de pastas
