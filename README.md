@@ -48,45 +48,45 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ```
 /
-├── documents/                  # Documentos e assets internos do projeto
-│   ├── assets/                 # Imagens e recursos visuais usados na documentação
-│   └── other/                  # Arquivos adicionais (concept art, prints, PDFs)
+├── documents/                            # Documentos e assets internos do projeto
+│   ├── assets/                           # Imagens e recursos visuais usados na documentação
+│   ├── other/                            # Arquivos adicionais (concept art, prints, PDFs)
+│   └── gdd.md                            # Game Design Document do projeto
 │
-├── public/                     # Arquivos públicos servidos diretamente
-│   └── assets/
-│       ├── cartoes_dificuldade/        # Imagens dos cartões de dificuldade (fácil, médio, difícil)
-│       ├── icones_gerais/              # Ícones gerais da interface (acessibilidade, menu, edição etc.)
-│       ├── icones_trilha/              # Ícones das partes da trilha 
-│       ├── identidade_de_marca/        # Assets de identidade visual (logo, telas, wink, fundo etc.)
-│       ├── navegacao/                  # Ícones de navegação (voltar, fechar, seta, ok etc.)
-│       ├── perguntas/                  # Imagens das perguntas organizadas por dificuldade e índice
-│       └── sons/                       # Arquivos de áudio (.mp3) do jogo
+├── public/                               # Arquivos públicos servidos diretamente
+│   ├── assets/
+│   │   ├── cartoes_dificuldade/          # Imagens dos cartões de dificuldade (fácil, médio, difícil)
+│   │   ├── icones_gerais/                # Ícones gerais da interface (acessibilidade, menu, edição etc.)
+│   │   ├── icones_trilha/                # Ícones das partes da trilha
+│   │   ├── identidade_de_marca/          # Assets de identidade visual (logo, telas, wink, fundo etc.)
+│   │   ├── navegacao/                    # Ícones de navegação (voltar, fechar, seta, ok etc.)
+│   │   ├── perguntas/                    # Imagens das perguntas organizadas por dificuldade e índice
+│   │   └── sons/                         # Arquivos de áudio (.mp3) do jogo
+│   │
+│   └── src/                              # Código-fonte da aplicação
+│       ├── cena-pergunta.js              # Lógica da cena de perguntas
+│       ├── configPhaser.js               # Configuração do Phaser
+│       ├── configuracao.js               # Configurações gerais do jogo
+│       ├── contexto-avancado.js          # Contexto narrativo da trilha avançada
+│       ├── contexto-facil.js             # Contexto narrativo da trilha fácil
+│       ├── contexto-intermediario.js     # Contexto narrativo da trilha intermediária
+│       ├── perguntas.js                  # Banco de perguntas do jogo
+│       ├── phaser.js                     # Entrada principal do Phaser
+│       ├── tela_carregamento.js          # Tela de carregamento
+│       ├── tela_creditos.js              # Tela de créditos
+│       ├── tela_dificuldade.js           # Tela de seleção de dificuldade
+│       ├── tela_inicial.js               # Tela inicial do jogo
+│       ├── tela_nome.js                  # Tela de inserção de nome do jogador
+│       ├── tela_parabens1.js             # Tela de parabéns (variante 1)
+│       ├── tela_parabens2.js             # Tela de parabéns (variante 2)
+│       ├── tela_trilha_avancada.js       # Tela da trilha avançada
+│       ├── tela_trilha_intermediaria.js  # Tela da trilha intermediária
+│       ├── tela_trilha.js                # Tela principal da trilha
+│       ├── tela_tutorial.js              # Tela de tutorial
+│       └── index.html                    # Ponto de entrada da aplicação web
 │
-├── src/                        # Código-fonte da aplicação
-│   ├── cena-pergunta.js        # Lógica da cena de perguntas
-│   ├── configPhaser.js         # Configuração do Phaser
-│   ├── configuracao.js         # Configurações gerais do jogo
-│   ├── contexto-avancado.js    # Contexto narrativo da trilha avançada
-│   ├── contexto-facil.js       # Contexto narrativo da trilha fácil
-│   ├── contexto-intermediario.js # Contexto narrativo da trilha intermediária
-│   ├── perguntas.js            # Banco de perguntas do jogo
-│   ├── phaser.js               # Entrada principal do Phaser
-│   ├── tela_carregamento.js    # Tela de carregamento
-│   ├── tela_creditos.js        # Tela de créditos
-│   ├── tela_dificuldade.js     # Tela de seleção de dificuldade
-│   ├── tela_inicial.js         # Tela inicial do jogo
-│   ├── tela_nome.js            # Tela de inserção de nome do jogador
-│   ├── tela_parabens1.js       # Tela de parabéns (variante 1)
-│   ├── tela_parabens2.js       # Tela de parabéns (variante 2)
-│   ├── tela_trilha_avancada.js # Tela da trilha avançada
-│   ├── tela_trilha_intermediaria.js # Tela da trilha intermediária
-│   ├── tela_trilha.js          # Tela principal da trilha
-│   └── tela_tutorial.js        # Tela de tutorial
-│
-├── index.html                  # Ponto de entrada da aplicação web
-├── gdd.md                      # Game Design Document do projeto
-├── .gitlab-ci.yml              # Pipeline de CI/CD no GitLab
-└── README.md                   # Documentação principal do projeto
+├── .gitlab-ci.yml                        # Pipeline de CI/CD no GitLab
+└── README.md                             # Documentação principal do projeto
 ```
 
 
