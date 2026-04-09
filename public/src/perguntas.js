@@ -473,28 +473,28 @@ const perguntas = {
     // Ilha 1: Gestão de Projetos e Riscos (Pré-pago)
     ilha1: [
         { 
-            fundo: 'avancado_i1_q1', 
+            fundo: 'dificil_i1_q1', 
             alternativas: ['Ele permite que os anúncios rodem mesmo sem saldo, gerando uma dívida posterior.', 'Ele limita o gasto ao valor da recarga, impedindo que erros de configuração consumam todo o seu dinheiro.', 'Ele oferece rendimento automático de 200% do CDI sobre o saldo parado na recarga.'], 
             correta: 1, 
             dica: 'Trate seu cartão pré-pago como um "cofre de guerra" para projetos específicos.', 
             feedback: ['Risco Controlado! No pré-pago, você blinda seu patrimônio contra gastos inesperados.', 'O pré-pago não gera dívida; ele funciona como um disjuntor para seu orçamento.'] 
         },
         { 
-            fundo: 'avancado_i1_q2', 
+            fundo: 'dificil_i1_q2', 
             alternativas: ['Entregar seu cartão pessoal e confiar que ele gastará apenas o necessário.', 'Fornecer um cartão pré-pago com carga específica para a tarefa, monitorando tudo pelo app.', 'Pedir que ele use o próprio dinheiro e prometer pagar de volta no mês seguinte.'], 
             correta: 1, 
             dica: 'Use o extrato em tempo real do app para validar os custos sem precisar de relatórios manuais.', 
             feedback: ['Delegar com Segurança! O pré-pago permite autonomia para terceiros com controle total.', 'Confiar o cartão pessoal é um risco desnecessário à sua segurança financeira principal.'] 
         },
         { 
-            fundo: 'avancado_i1_q3', 
+            fundo: 'dificil_i1_q3', 
             alternativas: ['O IOF não existe para cartões pré-pagos, apenas para cartões de crédito.', 'Você deve somar o percentual do IOF ao valor da compra para definir o valor da recarga.', 'O site estrangeiro devolve o valor do IOF como desconto na próxima compra.'], 
             correta: 1, 
             dica: 'Em compras internacionais, o saldo deve ser sempre "Valor do Produto + IOF + Spread".', 
             feedback: ['Cálculo de Custo Real! Considerar impostos evita que a transação falhe por centavos.', 'O IOF é um imposto federal obrigatório e incide sim sobre o pré-pago internacional.'] 
         },
         { 
-            fundo: 'avancado_i1_q4', 
+            fundo: 'dificil_i1_q4', 
             alternativas: ['Porque ele impede cobranças automáticas abusivas caso você esqueça de configurar limites.', 'Porque ele garante acesso vitalício aos serviços mesmo se você ficar sem saldo.', 'Porque ele esconde sua identidade real de todos os sites de tecnologia.'], 
             correta: 0, 
             dica: 'Erros de código podem gerar cobranças exponenciais em APIs; o pré-pago limita esse prejuízo.', 
@@ -505,28 +505,28 @@ const perguntas = {
     // Ilha 2: Fluxo de Caixa Avançado (Débito)
     ilha2: [
         { 
-            fundo: 'avancado_i2_q1', 
+            fundo: 'dificil_i2_q1', 
             alternativas: ['O desconto à vista deve ser maior do que o rendimento que esse dinheiro geraria investido.', 'Não existe custo invisível, pagar no débito é sempre a melhor opção financeira.', 'O banco cobra uma taxa obrigatória por compras de alto valor no débito.'], 
             correta: 0, 
             dica: 'Se o desconto for menor que o rendimento mensal, o parcelamento sem juros pode ser melhor.', 
             feedback: ['Pensamento de Investidor! O custo de oportunidade é o que você deixa de ganhar ao desinvestir.', 'Dinheiro parado é custo; avalie sempre se o desconto à vista compensa a perda de liquidez.'] 
         },
         { 
-            fundo: 'avancado_i2_q2', 
+            fundo: 'dificil_i2_q2', 
             alternativas: ['No débito o dinheiro saiu da conta na hora; o processo de disputa é mais complexo.', 'Não existe estorno para compras no débito em nenhuma hipótese legal.', 'O banco é obrigado a te devolver o dinheiro em 24h, independente do motivo.'], 
             correta: 0, 
             dica: 'Para compras grandes com entrega futura, o crédito é seu seguro jurídico.', 
             feedback: ['Proteção de Caixa! No débito a liquidez é imediata, dificultando o bloqueio do valor.', 'O estorno existe, mas como o dinheiro já saiu da sua conta, você fica descapitalizado durante a disputa.'] 
         },
         { 
-            fundo: 'avancado_i2_q3', 
+            fundo: 'dificil_i2_q3', 
             alternativas: ['Elas impedem que o usuário gaste o próprio dinheiro em situações de lazer.', 'Elas limitam a perda financeira imediata, dando tempo para o bloqueio do cartão.', 'Elas aumentam o rendimento da conta automaticamente toda vez que são ativadas.'], 
             correta: 1, 
             dica: 'Mantenha um limite diário compatível com seu gasto comum e altere apenas quando necessário.', 
             feedback: ['Segurança Inteligente! Configurar limites baixos é uma camada extra de proteção física.', 'Limites são ferramentas de segurança, não têm impacto direto no rendimento do CDI.'] 
         },
         { 
-            fundo: 'avancado_i2_q4', 
+            fundo: 'dificil_i2_q4', 
             alternativas: ['É um bônus de cashback que o banco oferece por usar o cartão fora do país.', 'É a diferença entre a cotação oficial da moeda e o valor efetivamente cobrado pelo banco.', 'É o nome do seguro saúde obrigatório que vem incluso em toda compra.'], 
             correta: 1, 
             dica: 'Compare sempre o spread do seu banco com casas de câmbio para otimizar conversões.', 
@@ -537,28 +537,28 @@ const perguntas = {
     // Ilha 3: Alavancagem e Patrimônio (Crédito)
     ilha3: [
         { 
-            fundo: 'avancado_i3_q1', 
+            fundo: 'dificil_i3_q1', 
             alternativas: ['Para poder gastar os R$ 12.000 em uma viagem de férias imediata.', 'Para manter os R$ 12.000 investidos rendendo, usando o lucro para ajudar nas parcelas.', 'Porque o banco perdoa as últimas parcelas se você pagar as primeiras em dia.'], 
             correta: 1, 
             dica: 'O segredo da riqueza é usar o dinheiro do banco enquanto o seu trabalha para você.', 
             feedback: ['Engenharia Financeira! Você lucra com os juros compostos do seu capital investido.', 'O banco nunca perdoa parcelas; o foco aqui é a arbitragem de juros.'] 
         },
         { 
-            fundo: 'avancado_i3_q2', 
+            fundo: 'dificil_i3_q2', 
             alternativas: ['Porque o banco cancela seu cartão e seu CPF para sempre se você usar o mínimo.', 'Porque os juros do rotativo criam uma dívida em bola de neve extremamente cara.', 'Porque o pagamento mínimo é considerado uma doação e não reduz o saldo devedor.'], 
             correta: 1, 
             dica: 'Um empréstimo pessoal ou consignado pode custar 10x menos que o atraso da fatura.', 
             feedback: ['Fuja do Rotativo! Os juros do cartão são os mais altos do mercado.', 'O pagamento mínimo reduz a dívida, mas os juros sobre o restante crescem exponencialmente.'] 
         },
         { 
-            fundo: 'avancado_i3_q3', 
+            fundo: 'dificil_i3_q3', 
             alternativas: ['O banco olha apenas seu saldo em conta, ignorando o uso do cartão.', 'O uso correto alimenta o Cadastro Positivo, provando que você é um tomador de baixo risco.', 'Quanto mais dívidas ativas você tiver no cartão, maior será seu score.'], 
             correta: 1, 
             dica: 'Ser um usuário pesado de crédito que nunca atrasa é o melhor currículo financeiro.', 
             feedback: ['Reputação é Dinheiro! Um bom histórico reduz taxas em grandes empréstimos futuros.', 'Ter dívidas não pagas baixa o score; o que conta é a pontualidade e o uso consciente.'] 
         },
         { 
-            fundo: 'avancado_i3_q4', 
+            fundo: 'dificil_i3_q4', 
             alternativas: ['Você solicita o chargeback por desacordo comercial e o banco retém o pagamento.', 'O banco te dá o valor de presente e você continua com o acesso ao curso.', 'No crédito, o dinheiro volta automaticamente em 5 minutos sem precisar de provas.'], 
             correta: 0, 
             dica: 'O chargeback é sua última linha de defesa; use-o apenas com provas de fraude ou quebra de contrato.', 
@@ -569,28 +569,28 @@ const perguntas = {
     // Ilha 4: Blindagem e Herança (Platinum/Black)
     ilha4: [
         { 
-            fundo: 'avancado_i4_q1', 
+            fundo: 'dificil_i4_q1', 
             alternativas: ['Passa os dados, pois a pessoa parece profissional.', 'Desliga e liga para o número oficial que está atrás do seu cartão físico.', 'Passa dados falsos apenas para tentar enganar o suposto golpista.'], 
             correta: 1, 
             dica: 'Bancos nunca pedem tokens por telefone. O golpista usa o senso de urgência para te cegar.', 
             feedback: ['Zero Confiança! Sempre use os canais oficiais iniciados por VOCÊ.', 'Tentar enganar o golpista ainda te mantém na linha e expõe seus padrões de comportamento.'] 
         },
         { 
-            fundo: 'avancado_i4_q2', 
+            fundo: 'dificil_i4_q2', 
             alternativas: ['Você exige o dinheiro de volta gritando com o gerente da loja original.', 'Você aciona o benefício de Proteção de Preço do cartão e recebe o reembolso.', 'O cartão cancela a primeira compra e refaz na loja mais barata automaticamente.'], 
             correta: 1, 
             dica: 'Guardar o print do anúncio com preço menor é essencial para o reembolso.', 
             feedback: ['Dinheiro de Volta! Esse benefício garante o menor preço do mercado retroativamente.', 'O processo é feito via seguradora do cartão, não diretamente no caixa da loja.'] 
         },
         { 
-            fundo: 'avancado_i4_q3', 
+            fundo: 'dificil_i4_q3', 
             alternativas: ['Não há diferença técnica; ambos funcionam da mesma forma.', 'O recorrente mantém a assinatura ativa e o único se "auto-destrói", evitando fraudes.', 'O cartão de uso único dá descontos maiores em sites de tecnologia.'], 
             correta: 1, 
             dica: 'O cartão virtual recorrente te poupa o trabalho de atualizar 20 sites se perder o físico.', 
             feedback: ['Arquitetura de Segurança! O uso específico blinda seu limite contra vazamentos.', 'Não há descontos por tipo de cartão virtual; a vantagem é puramente de segurança e gestão.'] 
         },
         { 
-            fundo: 'avancado_i4_q4', 
+            fundo: 'dificil_i4_q4', 
             alternativas: ['Ele terá acesso ilimitado ao seu dinheiro sem que você saiba onde gasta.', 'Você monitora o consumo dele em tempo real e define limites, preparando-o para a sucessão.', 'Cartões adicionais facilitam a ocultação de patrimônio em viagens.'], 
             correta: 1, 
             dica: 'Educação financeira se aprende na prática; analise os gastos do adicional junto com seu herdeiro.', 
@@ -601,28 +601,28 @@ const perguntas = {
     // Ilha 5: O Topo do Mundo (Black/Priceless)
     ilha5: [
         { 
-            fundo: 'avancado_i5_q1', 
+            fundo: 'dificil_i5_q1', 
             alternativas: ['Eles pagam a conta do jantar para você como uma cortesia do banco.', 'Eles funcionam como assistentes 24h para reservas, indicações e experiências.', 'O serviço apenas traduz o cardápio para você através de um sistema de voz.'], 
             correta: 1, 
             dica: 'Use o Concierge como um secretário executivo global para economizar seu tempo.', 
             feedback: ['Tempo é Dinheiro! O Concierge abre portas em lugares exclusivos no mundo todo.', 'O serviço organiza e reserva, mas os custos do jantar ainda são seus.'] 
         },
         { 
-            fundo: 'avancado_i5_q2', 
+            fundo: 'dificil_i5_q2', 
             alternativas: ['Você deve comprar um seguro à parte, pois o do cartão não é aceito.', 'Você emite o certificado gratuitamente pelo portal da Mastercard.', 'O seguro do cartão só cobre pequenos curativos, não internações.'], 
             correta: 1, 
             dica: 'Lembre-se de emitir a apólice no site da Mastercard ANTES do voo.', 
             feedback: ['Proteção Global! O seguro do cartão é robusto e aceito pela imigração europeia.', 'O seguro Black cobre valores altíssimos, incluindo repatriação e cirurgias.'] 
         },
         { 
-            fundo: 'avancado_i5_q3', 
+            fundo: 'dificil_i5_q3', 
             alternativas: ['Seus pontos viram 200.000 milhas, dobrando seu poder de viagem ou venda.', 'Os pontos perdem o valor comercial se você transferir durante uma promoção.', 'O banco cobra metade dos seus pontos acumulados como taxa de transferência.'], 
             correta: 0, 
             dica: 'Nunca transfira pontos sem uma promoção de bônus ativada para não perder dinheiro.', 
             feedback: ['Multiplicação de Ativos! Saber o momento certo de transferir é investir em lifestyle.', 'Promoções de bônus são a forma mais rápida de emitir passagens em executiva.'] 
         },
         { 
-            fundo: 'avancado_i5_q4', 
+            fundo: 'dificil_i5_q4', 
             alternativas: ['O banco te devolve o valor roubado e ainda dobra a quantia.', 'Você recebe o reembolso do valor sacado sob coação, dentro de um período específico.', 'O seguro só funciona se você conseguir filmar o assaltante com o celular.'], 
             correta: 1, 
             dica: 'Esse seguro geralmente vale por até 12h após o saque; guarde o comprovante.', 
