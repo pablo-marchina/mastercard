@@ -15,7 +15,7 @@
 - <a href="https://www.linkedin.com/in/lucas-daddazio/">Lucas D'Addazio</a>
 - <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
 - <a href="https://www.linkedin.com/in/enzo-c-a221b23b3/">Enzo Faria</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
+- <a href="https://www.linkedin.com/in/rafael-%C3%A2ngelo-7092b93aa/">Rafael Botelho</a>
 - <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Feitoza</a> 
 - <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
 
@@ -27,7 +27,7 @@
 - <a href="https://www.linkedin.com/in/profclaudioandre/">Claudio Andre</a> 
 - <a href="https://www.linkedin.com/in/crishna-irion-7b5aa311/">Crishna Irion</a> 
 - <a href="https://www.linkedin.com/in/diogo-martins-gonçalves-de-morais-96404732/">Diogo Martins</a>
-- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natália K.</a> 
+- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natália Kloeckner</a> 
 
 ## 📜 Descrição
 
@@ -155,6 +155,6 @@ Depois acesse o endereço exibido no terminal (normalmente `http://localhost:300
 
 ## 📋 Licença/License
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Intelihub/Template_M1">MODELO GIT INTELI</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Intelihub/Template_M1">Inteli, <a href="https://git.inteli.edu.br/davi.lopes ">Davi Lopes</a>, <a href="https://git.inteli.edu.br/lucas.daddazio ">Lucas D'Addazio</a>, <a href="https://git.inteli.edu.br/pablo.marchina ">Pablo Marchina</a>, <a href="https://git.inteli.edu.br/enzo.faria ">Enzo Faria</a>, <a href="https://git.inteli.edu.br/rafael.botelho">Rafael Botelho</a>, <a href="https://git.inteli.edu.br/pietra.feitoza ">Pietra Feitoza</a>, <a href="https://git.inteli.edu.br/raissa.guimaraes ">Raissa Guimaraes</a></a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Intelihub/Template_M1">MODELO GIT INTELI</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Intelihub/Template_M1">Inteli, <a href="https://git.inteli.edu.br/davi.lopes">Davi Lopes</a>, <a href="https://git.inteli.edu.br/lucas.daddazio">Lucas D'Addazio</a>, <a href="https://git.inteli.edu.br/pablo.marchina">Pablo Marchina</a>, <a href="https://git.inteli.edu.br/enzo.faria">Enzo Faria</a>, <a href="https://git.inteli.edu.br/rafael.botelho">Rafael Botelho</a>, <a href="https://git.inteli.edu.br/pietra.feitoza">Pietra Feitoza</a>, <a href="https://git.inteli.edu.br/raissa.guimaraes">Raissa Guimaraes</a></a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
 
 
