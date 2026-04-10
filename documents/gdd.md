@@ -690,74 +690,74 @@
 
 &emsp;**Velocidade constante no eixo x:**
 ```
-&emsp;	Vx = (xf - xi) / T
+Vx = (xf - xi) / T
 ```
 
 &emsp;	Sendo `Vx` constante, a posição em qualquer instante `t` é:
 
 &emsp;**Posição no eixo x em função do tempo:**
 ```
-&emsp;	x(t) = xi + Vx * t
+x(t) = xi + Vx * t
 ```
 
 &emsp;	Substituindo `Vx`:
 ```
-&emsp;	x(t) = xi + ((xf - xi) / T) * t
+x(t) = xi + ((xf - xi) / T) * t
 ```
 
 &emsp;**Aplicação numérica — `this.logoAnim1`:**
 ```
-&emsp;	Vx = (177,5 - (-110)) / 2 = 287,5 / 2 = 143,75 px/s
-&emsp;	x(t) = -110 + 143,75 * t
+Vx = (177,5 - (-110)) / 2 = 287,5 / 2 = 143,75 px/s
+x(t) = -110 + 143,75 * t
 ```
 
 &emsp;**Aplicação numérica — `this.logoAnim2`:**
 ```
-&emsp;	Vx = (177,5 - 475) / 2 = -297,5 / 2 = -148,75 px/s
-&emsp;	x(t) = 475 + (-148,75) * t
+Vx = (177,5 - 475) / 2 = -297,5 / 2 = -148,75 px/s
+x(t) = 475 + (-148,75) * t
 ```
 
 #### 3.8.3.2. Eixo y — Movimento Uniformemente Variado (MUV) com velocidade inicial nula
 
 &emsp;	No MUV com `v0 = 0`, o elemento parte do repouso e acelera uniformemente. Para encontrar a aceleração necessária, parte-se da equação geral do deslocamento:
 ```
-&emsp;	yf = yi + v0*T + (1/2) * a * T²
+yf = yi + v0*T + (1/2) * a * T²
 ```
 
 &emsp;	Como `v0 = 0`:
 ```
-&emsp;	yf - yi = (1/2) * a * T²
+yf - yi = (1/2) * a * T²
 ```
 
 &emsp;	Isolando `a`, obtém-se:
 
 &emsp;**Aceleração no eixo y:**
 ```
-&emsp;	a = 2 * (yf - yi) / T²
+a = 2 * (yf - yi) / T²
 ```
 
 &emsp;**Velocidade no eixo y em função do tempo** (partindo do repouso, `v0 = 0`):
 ```
-&emsp;	vy(t) = a * t
+vy(t) = a * t
 ```
 
 &emsp;**Posição no eixo y em função do tempo:**
 ```
-&emsp;	y(t) = yi + (1/2) * a * t²
+y(t) = yi + (1/2) * a * t²
 ```
 
 &emsp;**Aplicação numérica — `this.logoAnim1`:**
 ```
-&emsp;	a  = 2 * (254 - 450) / 2² = 2 * (-196) / 4 = -98 px/s²
-&emsp;	vy(t) = -98 * t
-&emsp;	y(t)  = 450 - 49 * t²
+a  = 2 * (254 - 450) / 2² = 2 * (-196) / 4 = -98 px/s²
+vy(t) = -98 * t
+y(t)  = 450 - 49 * t²
 ```
 
 &emsp;**Aplicação numérica — `this.logoAnim2`:**
 ```
-&emsp;	a  = 2 * (254 - 50) / 2² = 2 * 204 / 4 = 102 px/s²
-&emsp;	vy(t) = 102 * t
-&emsp;	y(t)  = 50 + 51 * t²
+a  = 2 * (254 - 50) / 2² = 2 * 204 / 4 = 102 px/s²
+vy(t) = 102 * t
+y(t)  = 50 + 51 * t²
 ```
 
 ### 3.8.4. Implementação em código e saídas do console
@@ -765,53 +765,53 @@
 &emsp;	A lógica de animação é executada no método `update()` a cada frame. O tempo acumulado é incrementado de forma fixa a **1/60 s por frame**, assumindo a taxa padrão de 60 FPS do Phaser — diferente de uma abordagem baseada em `delta`, esse método mantém a animação determinística independentemente de variações de framerate:
  
 ```js
-&emsp;	// Em update():
-&emsp;	if (this.movimento) {
-&emsp;	    this.tempo += 1 / 60;
+// Em update():
+if (this.movimento) {
+  this.tempo += 1 / 60;
  
-&emsp;	    this.movimentoLogo(this.logoAnim1, this.tempo);
-&emsp;	    this.movimentoLogo(this.logoAnim2, this.tempo);
+  this.movimentoLogo(this.logoAnim1, this.tempo);
+  this.movimentoLogo(this.logoAnim2, this.tempo);
  
-&emsp;	    if (this.tempo >= this.duracao) {
-&emsp;	        this.movimento = false;
-&emsp;	        this.tempo = 0;
-&emsp;	        this.logoAnim1.setVisible(false);
-&emsp;	        this.logoAnim2.setVisible(false);
-&emsp;	    }
-&emsp;	}
+  if (this.tempo >= this.duracao) {
+    this.movimento = false;
+    this.tempo = 0;
+    this.logoAnim1.setVisible(false);
+    this.logoAnim2.setVisible(false);
+  }
+}
 ```
  
 &emsp;	Dentro de `movimentoLogo(elemento, t)`, o trecho correspondente ao `this.logoAnim1`:
 ```js
-&emsp;	// Eixo x — MU: velocidade constante
-&emsp;	const vx = (xf - xi) / tempoTotal;
-&emsp;	const posX = xi + vx * t;
+// Eixo x — MU: velocidade constante
+const vx = (xf - xi) / tempoTotal;
+const posX = xi + vx * t;
  
-&emsp;	// Eixo y — MUV com v0 = 0: aceleração constante
-&emsp;	const ay = (2 * (yf - yi)) / (tempoTotal ** 2);
-&emsp;	const vy = ay * t;
-&emsp;	const posY = yi + (ay * (t ** 2)) / 2;
+// Eixo y — MUV com v0 = 0: aceleração constante
+const ay = (2 * (yf - yi)) / (tempoTotal ** 2);
+const vy = ay * t;
+const posY = yi + (ay * (t ** 2)) / 2;
  
-&emsp;	// Atualiza a posição do elemento gráfico na tela
-&emsp;	elemento.x = posX;
-&emsp;	elemento.y = posY;
+// Atualiza a posição do elemento gráfico na tela
+elemento.x = posX;
+elemento.y = posY;
  
-&emsp;	// Impressão a cada frame para verificação e validação da modelagem
-&emsp;	console.log("Logo animada inferior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
-&emsp;	console.log("Logo animada inferior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
+// Impressão a cada frame para verificação e validação da modelagem
+console.log("Logo animada inferior | Eixo x(MU) -> V = " + vx + " | Posição = " + posX);
+console.log("Logo animada inferior | Eixo y(MUV) -> A = " + ay + " | V = " + vy + " | Posição = " + posY);
 ```
  
 &emsp;	O mesmo padrão é aplicado ao `this.logoAnim2`, com o label `"Logo animada superior"`.
  
 &emsp;**Exemplo de saída esperada no console** (primeiros e último frames de `this.logoAnim1`):
 ```
-&emsp;	Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -107.604...
-&emsp;	Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -1.633... | Posição = 449.986...
-&emsp;	Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -105.208...
-&emsp;	Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -3.266... | Posição = 449.945...
-&emsp;	...
-&emsp;	Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = 177.5
-&emsp;	Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -107.604...
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -1.633... | Posição = 449.986...
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = -105.208...
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -3.266... | Posição = 449.945...
+...
+Logo animada inferior | Eixo x(MU) -> V = 143.75 | Posição = 177.5
+Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 ```
  
 &emsp;	Ao final da animação (`t = T = 2s`), os valores coincidem exatamente com as posições finais definidas (`xf = 177,5 px` e `yf = 254 px`), validando a modelagem implementada.
