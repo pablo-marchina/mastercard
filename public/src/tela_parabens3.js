@@ -77,7 +77,7 @@ class TelaParabens3 extends Phaser.Scene {
             color: '#B60000',
         }).setOrigin(0, 0.5);
 
-        const txtCartao = this.add.text(-100, miniCardY + 6, 'Cartão Black Mastercard', {
+        const txtCartao = this.add.text(-100, miniCardY + 6, 'Surpresa', {
             fontFamily: 'Inclusive Sans',
             fontSize: '13px',
             color: '#ffffff',
@@ -91,7 +91,7 @@ class TelaParabens3 extends Phaser.Scene {
         btnFundo.fillStyle(0xB60000, 1);
         btnFundo.fillRoundedRect(-100, btnY - 20, 200, 40, 20);
 
-        const txtContinuar = this.add.text(0, btnY, 'Voltar ao início →', {
+        const txtContinuar = this.add.text(0, btnY, 'Continuar →', {
             fontFamily: 'Inclusive Sans',
             fontSize: '18px',
             color: '#ffffff',
@@ -113,7 +113,7 @@ class TelaParabens3 extends Phaser.Scene {
                 onComplete: () => {
                     this.scene.stop();
                     this.scene.stop('telaTrilhaAvancada');
-                    this.scene.start('telaDificuldade');
+                    this.scene.start('telaSurpreendaPresente');
                 }
             });
         });
