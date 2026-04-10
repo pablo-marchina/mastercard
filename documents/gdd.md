@@ -589,7 +589,7 @@
 ## 3.5. Gameflow (Diagrama de cenas)
 
 <div align="center">
-  <img src="../documents/assets/gameflow.png">
+  <img src="../documents/assets/gameflow.jpg">
 </div>
 
 <div align="center">
