@@ -30,7 +30,7 @@ class CenaPergunta extends Phaser.Scene {
         // Carrega só as 5 imagens da ilha e modo atual, não todas as 75
         const numeroIlha = this.ilha.replace('ilha', 'i'); // converte 'ilha1' > 'i1'
 
-        for (let q = 1; q <= 5; q++) {
+        for (let q = 1; q <= 4; q++) {
             this.load.image(`${this.modo}_${numeroIlha}_q${q}`, `assets/perguntas/${this.modo}_${numeroIlha}_q${q}.jpg`);
         }
 
@@ -358,6 +358,7 @@ class CenaPergunta extends Phaser.Scene {
 
     // Exibe o feedback positivo, soma pontos e encaminha o fluxo para a próxima pergunta
     respostaCorreta(botaoAlternativaImage) {
+
         let permissaoSom = this.registry.get('sfx_ligado');
         if (permissaoSom !== false) {
             this.sound.play('som-correta', { volume: 0.8 });
@@ -473,6 +474,8 @@ class CenaPergunta extends Phaser.Scene {
             } else if (this.modo === 'avancado') {
                 telaMapa = 'telaTrilhaAvancada';
             }
+
+            const pontuacaoFinal = this.registry.get('pontuacao') || 0;
 
             if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
                 if (pontuacaoFinal >= 120) {
