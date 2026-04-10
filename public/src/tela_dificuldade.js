@@ -102,13 +102,19 @@ class TelaDificuldade extends Phaser.Scene {
             cartaoAvancado.disableInteractive();
 
             if (avancadoDesbloqueado) {
-                // Toca o som de clique (que antes só tinha no Iniciante)
                 let permissaoSom = this.registry.get('sfx_ligado');
                 if (permissaoSom !== false) {
                     this.sound.play('clique', { volume: 0.8 });
                 }
 
                 this.registry.set('modoDificuldade', 'avancado');
+
+                // Registra a pontuação atual como ponto de partida desta dificuldade.
+                // Usada em tela_falha.js para restaurar o saldo correto ao tentar novamente,
+                // sem zerar os pontos conquistados nas dificuldades anteriores.
+                const pontuacaoAtual = this.registry.get('pontuacao') || 0;
+                this.registry.set('pontuacao_inicio_avancado', pontuacaoAtual);
+                localStorage.setItem('pontuacao_inicio_avancado', String(pontuacaoAtual));
 
                 this.tweens.add({
                     targets: cartaoAvancado,
@@ -118,7 +124,6 @@ class TelaDificuldade extends Phaser.Scene {
                     onComplete: () => {
                         this.cameras.main.fadeOut(700);
                         this.cameras.main.once('camerafadeoutcomplete', () => {
-                            // Chama a cena sem o C-cedilha!
                             this.scene.start('telaTrilhaAvancada'); 
                         });
                     }
@@ -147,13 +152,17 @@ class TelaDificuldade extends Phaser.Scene {
             cartaoIntermediario.disableInteractive();
 
             if (intermediarioDesbloqueado) {
-                // Toca o som de clique
                 let permissaoSom = this.registry.get('sfx_ligado');
                 if (permissaoSom !== false) {
                     this.sound.play('clique', { volume: 0.8 });
                 }
 
-                this.registry.set('modoDificuldade', 'intermediario'); 
+                this.registry.set('modoDificuldade', 'intermediario');
+
+                // Registra a pontuação atual como ponto de partida desta dificuldade.
+                const pontuacaoAtual = this.registry.get('pontuacao') || 0;
+                this.registry.set('pontuacao_inicio_intermediario', pontuacaoAtual);
+                localStorage.setItem('pontuacao_inicio_intermediario', String(pontuacaoAtual));
 
                 this.tweens.add({
                     targets: cartaoIntermediario,
@@ -163,7 +172,6 @@ class TelaDificuldade extends Phaser.Scene {
                     onComplete: () => {
                         this.cameras.main.fadeOut(700);
                         this.cameras.main.once('camerafadeoutcomplete', () => {
-                            // Chama a cena correta
                             this.scene.start('telaTrilhaIntermediaria');
                         });
                     }
@@ -233,6 +241,13 @@ class TelaDificuldade extends Phaser.Scene {
             
             // Salva o modo escolhido no registry para ser usado pela cena de perguntas
             this.registry.set('modoDificuldade', 'iniciante');
+
+            // Registra a pontuação atual como ponto de partida desta dificuldade.
+            // Para o iniciante esse valor normalmente é 0, mas é salvo de forma
+            // consistente para que a lógica de tela_falha.js funcione igual em todos os modos.
+            const pontuacaoAtual = this.registry.get('pontuacao') || 0;
+            this.registry.set('pontuacao_inicio_iniciante', pontuacaoAtual);
+            localStorage.setItem('pontuacao_inicio_iniciante', String(pontuacaoAtual));
             
             // Animação de "pulso" > encolhe o card e volta ao tamanho original (yoyo)
             this.tweens.add({

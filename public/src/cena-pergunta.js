@@ -37,10 +37,17 @@ class CenaPergunta extends Phaser.Scene {
         // Isso evita requisições desnecessárias: cada cena carrega somente
         // o que precisa para a sessão corrente.
         for (let q = 1; q <= 4; q++) {
-            this.load.image(
-                `${this.modo}_${numeroIlha}_q${q}`,
-                `assets/perguntas/${this.modo}_${numeroIlha}_q${q}.jpg`
-            );
+            const chaveAsset = `${this.modo}_${numeroIlha}_q${q}`;
+            // Evita recarregar assets já presentes no cache do Phaser.
+            // Sem essa verificação, acessar a mesma ilha duas vezes gera
+            // um aviso de "already in cache" e pode causar falha silenciosa
+            // no nível avançado quando o jogador retorna ao mapa e reentra.
+            if (!this.textures.exists(chaveAsset)) {
+                this.load.image(
+                    chaveAsset,
+                    `assets/perguntas/${this.modo}_${numeroIlha}_q${q}.jpg`
+                );
+            }
         }
 
         this.load.image('lista', 'assets/icones_gerais/lista.png');
@@ -65,6 +72,14 @@ class CenaPergunta extends Phaser.Scene {
         this.montarQuestao();
     }
 
+    // Retorna a chave da cena de mapa correspondente ao modo atual.
+    // Centralizado aqui para evitar repetição do mesmo if/else em vários lugares.
+    _telaMapa() {
+        if (this.modo === 'intermediario') return 'telaTrilhaIntermediaria';
+        if (this.modo === 'avancado')      return 'telaTrilhaAvancada';
+        return 'telaTrilha';
+    }
+
     // Monta todos os elementos visuais e interativos da pergunta atual
     montarQuestao() {
         // Remove todos os elementos visuais da questão anterior antes de montar a nova
@@ -81,10 +96,12 @@ class CenaPergunta extends Phaser.Scene {
             this.timerBloqueioAlternativas = null;
         }
 
-        // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessá-los
+        // Verifica se o modo e a ilha existem no objeto de perguntas antes de acessá-los.
+        // O fallback agora navega para o mapa CORRETO do modo em vez de sempre ir para
+        // telaTrilha (iniciante), o que causava o bug visual no nível avançado.
         if (!perguntas[this.modo] || !perguntas[this.modo][this.ilha]) {
             console.error(`Modo "${this.modo}" ou ilha "${this.ilha}" não encontrados em perguntas.`);
-            this.scene.start('telaTrilha');
+            this.scene.start(this._telaMapa());
             return;
         }
 
@@ -94,7 +111,7 @@ class CenaPergunta extends Phaser.Scene {
         // Se não houver dados para o índice atual, interrompe a cena para evitar erro visual
         if (!dadosQuestao) {
             console.error(`Questão Índice ${this.indiceQuestao} não encontrada.`);
-            this.scene.start('telaTrilha');
+            this.scene.start(this._telaMapa());
             return;
         }
 
@@ -474,11 +491,6 @@ class CenaPergunta extends Phaser.Scene {
                     localStorage.setItem(chaveProgresso, String(numeroIlhaAtual));
                 }
 
-                // Determina o mapa de trilha correto para retornar após concluir a ilha
-                let telaMapa = 'telaTrilha'; // padrão: iniciante
-                if (this.modo === 'intermediario') telaMapa = 'telaTrilhaIntermediaria';
-                else if (this.modo === 'avancado') telaMapa = 'telaTrilhaAvancada';
-
                 const pontuacaoFinal = this.registry.get('pontuacao') || 0;
 
                 // PONTUACAO_MINIMA é a constante global definida em configPhaser.js
@@ -504,7 +516,7 @@ class CenaPergunta extends Phaser.Scene {
                     }
                 } else {
                     // Ainda há ilhas restantes na trilha: volta para o mapa sem verificar mínimo
-                    this.scene.start(telaMapa);
+                    this.scene.start(this._telaMapa());
                 }
             }
         });

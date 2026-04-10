@@ -36,10 +36,13 @@ class TelaFalha extends Phaser.Scene {
             }
         ).setOrigin(0.5);
 
-        // Botão "Tentar novamente": reseta toda a pontuação e o progresso de questões pontuadas,
-        // permitindo que o jogador ganhe pontos novamente ao responder as perguntas.
-        // O jogador retorna à última ilha — pode navegar para ilhas anteriores via mapa
-        // para acumular pontuação suficiente antes de chegar à última ilha novamente.
+        // Botão "Tentar novamente":
+        // - Restaura a pontuação ao valor salvo no início desta dificuldade
+        //   (não zera tudo — pontos de dificuldades anteriores são preservados).
+        // - Reinicia o progresso de ilhas do modo atual para obrigar o jogador
+        //   a recomeçar pela ilha1, acumulando pontos desde o início da trilha.
+        // - Remove apenas as questões pontuadas deste modo para que possam
+        //   valer pontos novamente na nova tentativa.
         const btnTentar = this.add.rectangle(182.5, 350, 200, 50, 0xEB001B)
             .setInteractive({ useHandCursor: true });
 
@@ -50,18 +53,36 @@ class TelaFalha extends Phaser.Scene {
         }).setOrigin(0.5);
 
         btnTentar.on('pointerdown', () => {
-            // Reseta a pontuação acumulada para zero
-            this.registry.set('pontuacao', 0);
-            localStorage.setItem('pontuacao', '0');
+            // 1. Restaura a pontuação ao ponto de partida desta dificuldade.
+            //    A chave 'pontuacao_inicio_<modo>' é gravada em tela_dificuldade.js
+            //    no momento em que o jogador seleciona a trilha.
+            const pontuacaoInicio = this.registry.get('pontuacao_inicio_' + this.modo) || 0;
+            this.registry.set('pontuacao', pontuacaoInicio);
+            localStorage.setItem('pontuacao', String(pontuacaoInicio));
 
-            // Reseta o mapa de questões pontuadas para que todas possam pontuar novamente
-            this.registry.set('questoesPontuadas', {});
-            localStorage.removeItem('questoesPontuadas');
+            // 2. Reinicia o progresso de ilhas do modo atual.
+            //    Isso força o mapa a mostrar apenas a ilha1 desbloqueada,
+            //    impedindo que o jogador pule direto para a última ilha.
+            this.registry.set('nivelDesbloqueado_' + this.modo, 0);
+            localStorage.setItem('nivelDesbloqueado_' + this.modo, '0');
 
-            // Volta para a última ilha do modo atual
+            // 3. Remove apenas as questões pontuadas dentro deste modo.
+            //    Questões de dificuldades anteriores já concluídas são mantidas
+            //    para que o jogador não perca pontos que já consolidou.
+            const questoesPontuadas = this.registry.get('questoesPontuadas') || {};
+            const questoesFiltradas = {};
+            Object.keys(questoesPontuadas).forEach(chave => {
+                if (!chave.startsWith(this.modo + ':')) {
+                    questoesFiltradas[chave] = questoesPontuadas[chave];
+                }
+            });
+            this.registry.set('questoesPontuadas', questoesFiltradas);
+            localStorage.setItem('questoesPontuadas', JSON.stringify(questoesFiltradas));
+
+            // 4. Sempre recomeça pela primeira ilha da dificuldade.
             this.scene.start('cenaPergunta', {
                 modo: this.modo,
-                ilha: this.ilha
+                ilha: 'ilha1'
             });
         });
 

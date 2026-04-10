@@ -54,13 +54,19 @@ window.onload = function () {
         game.scene.add('telaSurpreendaPresente', TelaSurpreendaPresente); // Caixa presente + info Surpreenda
         game.scene.add('telaSurpreendaCodigo', TelaSurpreendaCodigo);     // Código MASTER-MIND + link
         
-        // Chaves persistidas no localStorage que devem ser restauradas no registry ao iniciar
+        // Chaves persistidas no localStorage que devem ser restauradas no registry ao iniciar.
+        // As três chaves 'pontuacao_inicio_*' guardam o saldo no momento em que o jogador
+        // selecionou cada dificuldade; são usadas por tela_falha.js para restaurar o saldo
+        // correto ao tentar novamente, sem zerar pontos de dificuldades já concluídas.
         const chaves = [
             'intermediarioDesbloqueado',
             'avancadoDesbloqueado',
             'nivelDesbloqueado_iniciante',
             'nivelDesbloqueado_intermediario',
             'nivelDesbloqueado_avancado',
+            'pontuacao_inicio_iniciante',
+            'pontuacao_inicio_intermediario',
+            'pontuacao_inicio_avancado',
             'nomeJogador',
             'pontuacao',
             'musica_ligada',
