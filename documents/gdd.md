@@ -442,7 +442,7 @@
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-&emsp;	O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. 
+&emsp;	O único NPC do jogo é o Wink, um robô pedagógico que atua como o guia na jornada educacional do usuário. Ele possui uma estética inspirada na marca Mastercard (paleta de cores e formas circulares) e fornece feedbacks imediatos sobre acertos e erros. O Wink aparece, além no pop-up de correto ou errado, na tela de perguntas como um elemento clicável opcional, oferecendo dicas se clicado. Essa função, entretanto, reduz a pontuação total da questão. Isso permite valorizar os usuários que acertam as questões diretamente, porém não prejudica gravemente aqueles sem conhecimento prévio. Ele também dispõe frases aleatórias encorajando seu uso para o jogador. 
 
 <div align="center">
   <img src="../documents/assets/wink.png">
@@ -504,14 +504,15 @@
 &emsp;	A navegação e o desbloqueio das áreas seguem um fluxo linear e condicional, estruturado da seguinte forma:
 
 * **Acesso Inicial e Escolha de Trilha:**
-    * A partir do menu inicial, o jogador aperta "jogar", passa por uma tela de carregamento e insere seu nome.
-    * Em seguida, o jogador seleciona uma das três trilhas disponíveis (Iniciante, Intermediário ou Avançado) nos botões representados por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas.
+    * A partir do menu inicial, o jogador aperta "jogar", passa por uma tela de carregamento, insere seu nome e lê um breve tutorial.
+    * Em seguida, o jogador deve selecionar a trilha Iniciante, para depois avançar à Intermediário e Avançado, representadas por cartões da Mastercard. Essa escolha define o contexto das situações que serão apresentadas e complexidade das perguntas. 
 
 * **Progressão e Desbloqueio de Dificuldades (O Mapa):**
 &emsp;	    A navegação principal ocorre no mapa de "Ilhas da Vida", onde o jogador deve avançar obrigatoriamente pelas dificuldades na seguinte ordem:
     * **Nível Iniciante:** Desbloqueado por padrão. É o ponto de partida obrigatório para qualquer trilha escolhida.
-    * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante.
-    * **Nível Difícil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário.
+    * **Nível Intermediário:** Bloqueado no início. Para acessá-lo, o jogador precisa concluir todas as perguntas do nível Iniciante com uma pontuação mínima de 120 pontos. Se essa faixa não for atingida, ele deve repetir a trilha para maximizar os pontos. 
+    * **Nível Difícil:** Bloqueado no início. Só é liberado após a conclusão total do nível Intermediário com uma pontuação mínima de 300 pontos. Se essa faixa não for atingida, ele deve repetir a trilha intermediária ou Avançada para maximizar os pontos. 
+    * **Tela de Finalização:** Desbloqueada após a conclusão do Nível Avançado com pontuação mínima de 500. 
 
 * **Navegação Dentro das Fases (Ilhas):**
     * No mapa de ilhas, o jogador clica no botão correspondente a cada fase da vida (da pré-adolescência à aposentadoria).
@@ -619,8 +620,8 @@
 &emsp; Os limiares mínimos para a progressão são os seguintes:
  
 - **Trilha Iniciante:** pontuação mínima de 120 pontos para concluir (equivalente a 6 acertos diretos em cada 10 questões). Caso não seja atingida, o jogador pode tentar novamente; ao fazê-lo, a pontuação é restaurada ao valor que tinha ao entrar na trilha iniciante (normalmente zero), o progresso de ilhas desta trilha é reiniciado a partir da ilha 1, e apenas as questões desta dificuldade voltam a valer pontos. O jogador também pode optar por voltar ao mapa sem resetar nada, para visualizar o estado atual das ilhas.
-- **Trilha Intermediária:** pontuação acumulada mínima de 300 pontos para concluir (equivalente a 9 acertos diretos em cada 10 questões na Iniciante + 6 acertos diretos em cada 10 questões na Intermediária). Caso não seja atingida, ao tentar novamente a pontuação é restaurada ao valor registrado no momento em que o jogador selecionou a trilha intermediária — preservando os pontos conquistados na iniciante —, o progresso das ilhas intermediárias é reiniciado a partir da ilha 1, e apenas as questões desta dificuldade voltam a valer pontos. O jogador também pode voltar ao mapa sem resetar nada.
-- **Trilha Avançada:** pontuação acumulada mínima de 500 pontos para concluir o jogo integralmente (equivalente a 10 acertos diretos em cada 10 questões na Iniciante + 9 acertos diretos em cada 10 questões na Intermediária + 6 acertos diretos em cada 10 questões na Avançada). Caso não seja atingida, ao tentar novamente a pontuação é restaurada ao valor registrado no momento em que o jogador selecionou a trilha avançada — preservando os pontos das trilhas anteriores —, o progresso das ilhas avançadas é reiniciado a partir da ilha 1, e apenas as questões desta dificuldade voltam a valer pontos. O jogador também pode voltar ao mapa sem resetar nada.
+- **Trilha Intermediária:** pontuação acumulada mínima de 300 pontos para concluir (equivalente a um 9/10 na Iniciante + 6/10 na Intermediária). Caso não seja atingida, ao tentar novamente a pontuação é restaurada ao valor registrado no momento em que o jogador selecionou a trilha intermediária, preservando os pontos conquistados na iniciante, o progresso das ilhas intermediárias é reiniciado a partir da ilha 1, e apenas as questões desta dificuldade voltam a valer pontos. O jogador também pode voltar ao mapa sem resetar nada.
+- **Trilha Avançada:** pontuação acumulada mínima de 500 pontos para concluir o jogo integralmente (equivalente a um 10/10 na Iniciante + 9/10 na Intermediária + 6/10 na Avançada). Caso não seja atingida, ao tentar novamente a pontuação é restaurada ao valor registrado no momento em que o jogador selecionou a trilha avançada, preservando os pontos das trilhas anteriores, o progresso das ilhas avançadas é reiniciado a partir da ilha 1, e apenas as questões desta dificuldade voltam a valer pontos. O jogador também pode voltar ao mapa sem resetar nada.
  
 &emsp; A constante PONTUACAO_MINIMA que implementa esses limiares é definida globalmente em configPhaser.js e referenciada por cena-pergunta.js (verificação ao concluir a última ilha) e por tela_falha.js (exibição do valor mínimo na tela de pontuação insuficiente). O ponto de partida de pontuação de cada trilha é registrado em tela_dificuldade.js no momento do clique no cartão, sob as chaves pontuacao_inicio_iniciante, pontuacao_inicio_intermediario e pontuacao_inicio_avancado, persistidas tanto no registry do Phaser quanto no localStorage.
 
@@ -848,9 +849,9 @@ Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 
 &emsp;	O processo de criação começou com uma concept art simples, que definiu a identidade visual do projeto, a paleta de cores e a estrutura das telas. Nessa fase inicial, também foi concebido o personagem “Wink”, o “robôzinho” com a identidade visual inspirada na marca Mastercard, que atua como guia do jogador ao longo da experiência. O Wink foi pensado como um facilitador do aprendizado, oferecendo dicas, explicações e feedbacks após cada decisão tomada, reforçando o caráter educativo do jogo. 
 
-&emsp;	Em termos de jogo, a primeira versão entrega uma estrutura funcional composta por: tela inicial, seleção de modo de jogo e progressão por níveis de dificuldade. Na tela principal, o usuário pode escolher entre três modos representados por cartões visuais: “crédito”, “pré-pago” e “débito”. Essa escolha define o contexto das situações apresentadas ao longo da jornada. Após selecionar o modo, o jogador inicia obrigatoriamente no nível “iniciante”, sendo necessário concluir esse estágio para desbloquear os níveis “intermediário” e “expert”. Essa progressão foi implementada para garantir a construção gradual do conhecimento. 
+&emsp;	Em termos de jogo, a primeira versão entrega uma estrutura funcional composta por: tela inicial, seleção de modo de jogo e progressão por níveis de dificuldade. Na tela principal, o usuário pode escolher entre três modos representados por cartões visuais: “crédito”, “pré-pago” e “débito”. Essa escolha define o contexto das situações apresentadas ao longo da jornada. Após selecionar o modo, o jogador inicia obrigatoriamente no nível “Iniciante”, sendo necessário concluir esse estágio para desbloquear os níveis “Intermediário” e “Avançado”. Essa progressão foi implementada para garantir a construção gradual do conhecimento. 
 
-&emsp;	A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele fica com saldo negativo ou perde o saldo que tinha; e se acertou com a ajuda do Wink, ele não ganha nada.
+&emsp;	A jogabilidade se dá por meio de trilhas compostas por cards de perguntas e cenários práticos. Cada card apresenta uma situação contextualizada, acompanhada de múltiplas opções de resposta. Ao selecionar uma alternativa, o jogador recebe um feedback imediato: se ele acertou, ganha pontos no jogo (que são representados em forma de dinheiro); se errou, ele recebe feedback do porque aquela alternativa está errada e pode tentar novamente até acertar (demérito na pontuação total ganha de 70%), e se acertou com a ajuda do Wink, ele apenas ganha metade da pontuação total.
 
 <div align="center">
   <img src="../documents/assets/prints_tela_jogo_gdd4_1.jpeg">
@@ -877,7 +878,7 @@ Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 
 &emsp;	A versão intermediária do projeto Masterclass consolidou os pilares fundamentais da experiência através de uma trilha de aprendizado gamificada e uma mecânica de ilhas, garantindo uma imersão gradual que começa nas telas preliminares de perfil e seleção de dificuldade. O grande diferencial desta etapa é a introdução de telas de contexto dinâmicas, que funcionam como guias estratégicos ao situar o jogador acerca do contexto das perguntas, uma vez que o jogo simula uma jornada da vida. Por exemplo, ao clicar em iniciante, a tela de contexto descreve que o jogador acaba de completar 14 anos e terá acesso ao seu primeiro cartão pré-pago.
 
-&emsp;	A progressão ocorre por meio de ilhas temáticas com conjuntos de cinco perguntas, onde a narrativa evolui conforme o avanço do jogador, simulando o amadurecimento financeiro da vida adulta até a fase final. Tecnicamente, adotamos uma estrutura Data-Driven em que as perguntas estão isoladas em um objeto literal dentro de um arquivo .js dedicado, facilitando a manutenção e permitindo que o arquivo cena-pergunta.js monte a interface de forma dinâmica. Para otimizar a experiência do usuário, implementamos pop-ups de feedback com animação de scroll para visualização simultânea da questão e das opções e corrigimos um bug de interação com a implementação de um bloqueador de cliques na área externa ao pop-up.
+&emsp;	A progressão ocorre por meio de ilhas temáticas com conjuntos de quatro perguntas, onde a narrativa evolui conforme o avanço do jogador, simulando o amadurecimento financeiro da vida adulta até a fase final. Tecnicamente, adotamos uma estrutura Data-Driven em que as perguntas estão isoladas em um objeto literal dentro de um arquivo .js dedicado, facilitando a manutenção e permitindo que o arquivo cena-pergunta.js monte a interface de forma dinâmica. Para otimizar a experiência do usuário, implementamos pop-ups de feedback com animação de scroll para visualização simultânea da questão e das opções e corrigimos um bug de interação com a implementação de um bloqueador de cliques na área externa ao pop-up.
 
 &emsp;	Além disso, fizemos outras melhoras em telas já existentes e corrigimos alguns bugs: adicionamos uma nova tela de créditos no começo do jogo, acessível por um botão implementado na tela inicial, removemos o nome “Mastercard”, deixando a tela inicial com apenas a logo, conforme solicitação do parceiro. Outro ponto importante foi a correção da tela de inserção de nomes, limitando o número máximo de caracteres possíveis na caixa, além de ajustar o modo como o nome é posicionado na tela das dificuldades de acordo com o número de caracteres inseridos, evitando um posicionamento confuso dos textos. Uma outra tela que foi modificada é a tela da trilha, na qual mudamos a imagem de fundo, para melhor renderização, e a organização dos ícones das fases, deixando em destaque a fase atual do jogador, utilizando recursos como animação e sombreamento.
 
@@ -1043,7 +1044,7 @@ Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 &emsp;	Conseguiu progredir no jogo? | Sim, sem dificuldades
 &emsp;	Entendeu e utilizou o Wink? | Não percebeu que estava no canto e fornecia dicas
 &emsp;	Número de questões respondidas | 20
-&emsp;	Número de acertos | 20
+&emsp;	Número de acertos | 16
 &emsp;	Número de erros | 4
 &emsp;	Percepção da progressão do jogo | Ideal
 &emsp;	Pontuação final | 212
