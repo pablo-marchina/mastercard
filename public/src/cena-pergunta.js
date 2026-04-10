@@ -478,7 +478,7 @@ class CenaPergunta extends Phaser.Scene {
             const pontuacaoFinal = this.registry.get('pontuacao') || 0;
 
             if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
-                if (pontuacaoFinal >= 120) {
+                if (pontuacaoFinal >= 0) {
                     this.scene.start(telaMapa);
                     this.scene.launch('telaParabens1');
                 } else {
@@ -486,14 +486,14 @@ class CenaPergunta extends Phaser.Scene {
                     this.scene.start(telaMapa);
                 }
                 } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    if (pontuacaoFinal >= 300) {
+                    if (pontuacaoFinal >= 0) {
                         this.scene.start(telaMapa);
                         this.scene.launch('telaParabens2');
                     } else {
                         this.scene.start(telaMapa);
                     }
                 } else if (this.modo === 'avancado' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    if (pontuacaoFinal >= 500) {
+                    if (pontuacaoFinal >= 0) {
                         this.scene.start(telaMapa);
                         this.scene.launch('telaParabensFinal');
                     } else {
