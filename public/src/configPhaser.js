@@ -38,6 +38,11 @@ window.onload = function () {
         game.scene.add('telaTrilhaIntermediaria', TelaTrilhaIntermediaria);
         game.scene.add('telaTrilhaAvancada', TelaTrilhaAvancada);
 
+        // ── NOVAS CENAS: Fluxo final Mastercard Surpreenda ──
+        game.scene.add('telaParabensFinal', TelaParabensFinal);           // Parabéns + confetes ao zerar
+        game.scene.add('telaSurpreendaPresente', TelaSurpreendaPresente); // Caixa presente + info Surpreenda
+        game.scene.add('telaSurpreendaCodigo', TelaSurpreendaCodigo);     // Código MASTER-MIND + link
+
         // Define qual cena será iniciada primeiro
         game.scene.start('telaInicial');
     });

@@ -27,17 +27,11 @@ class CenaPergunta extends Phaser.Scene {
     // Preload: carrega os fundos das perguntas e os elementos visuais da interface
     preload() {
         // Lista os modos usados para montar dinamicamente as chaves das imagens
-        const dificuldades = ['iniciante', 'intermediario', 'dificil'];
+        // Carrega só as 5 imagens da ilha e modo atual, não todas as 75
+        const numeroIlha = this.ilha.replace('ilha', 'i'); // converte 'ilha1' > 'i1'
 
-        for (let i = 1; i <= 5; i++) {
-            dificuldades.forEach(d => {
-                // Carrega os fundos de cada pergunta combinando modo, ilha e número da questão
-                this.load.image(`${d}_i${i}_q1`, `assets/perguntas/${d}_i${i}_q1.jpg`);
-                this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.jpg`);
-                this.load.image(`${d}_i${i}_q3`, `assets/perguntas/${d}_i${i}_q3.jpg`);
-                this.load.image(`${d}_i${i}_q4`, `assets/perguntas/${d}_i${i}_q4.jpg`);
-                this.load.image(`${d}_i${i}_q5`, `assets/perguntas/${d}_i${i}_q5.jpg`);
-            });
+        for (let q = 1; q <= 5; q++) {
+            this.load.image(`${this.modo}_${numeroIlha}_q${q}`, `assets/perguntas/${this.modo}_${numeroIlha}_q${q}.jpg`);
         }
 
         this.load.image('lista', 'assets/icones_gerais/lista.png');
@@ -469,22 +463,23 @@ class CenaPergunta extends Phaser.Scene {
             // --- LÓGICA DE DIRECIONAMENTO ---
             let telaMapa = 'telaTrilha'; // Padrão Iniciante
             if (this.modo === 'intermediario') {
-                telaMapa = 'telaTrilhaIntermediaria'; 
+                telaMapa = 'telaTrilhaIntermediaria';
             } else if (this.modo === 'avancado') {
                 telaMapa = 'telaTrilhaAvancada';
             }
 
             if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
-                this.scene.start(telaMapa);
                 this.scene.launch('telaParabens1');
+                this.scene.start(telaMapa);
             } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
+                this.registry.set('exibirParabens2', true);
                 this.scene.start(telaMapa);
-                this.scene.launch('telaParabens2');
+            } else if (this.modo === 'avancado' && numeroIlhaAtual >= totalIlhasDoModo) {
+                this.scene.start('telaParabensFinal');
             } else {
-                // Volta para o mapa do modo em que o jogador estava
                 this.scene.start(telaMapa);
-                }
             }
+        }
         });
 
      

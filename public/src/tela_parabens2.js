@@ -141,7 +141,7 @@ class TelaParabens2 extends Phaser.Scene {
                     this.registry.set('avancadoDesbloqueado', true);
                     // Para esta cena e a trilha antes de iniciar a tela de dificuldade
                     this.scene.stop();
-                    this.scene.stop('telaTrilha');
+                    this.scene.stop('telaTrilhaIntermediaria');
                     this.scene.start('telaDificuldade');
                 }
             });
@@ -178,7 +178,7 @@ class TelaParabens2 extends Phaser.Scene {
         // Feedback de hover: diminui opacidade para indicar clicabilidade
         txtVoltar.on('pointerover', () => { txtVoltar.setAlpha(0.65); });
         txtVoltar.on('pointerout',  () => { txtVoltar.setAlpha(1); });
-        // Para apenas esta cena — a TelaTrilha continua ativa ao fundo
+        // Para apenas esta cena - a TelaTrilha continua ativa ao fundo
         txtVoltar.on('pointerdown', () => { this.scene.stop(); });
 
         // Animação de entrada do card
