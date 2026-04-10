@@ -170,46 +170,14 @@ class TelaParabens1 extends Phaser.Scene {
             btnHit,        // deve ser o último para ficar acima dos elementos visuais
         ]);
 
-        // Link secundário fora do container (em coordenadas de mundo) para "Voltar para a trilha"
-        // Fica fora do container para não herdar a animação de escala e ser imediatamente clicável
-        const txtVoltar = this.add.text(CX, CY + cardH / 2 + 22, 'Voltar para a trilha', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '14px',
-            color: '#ffffff',
-            align: 'center',
-        }).setOrigin(0.5)
-          .setAlpha(0)
-          .setInteractive({ useHandCursor: true });
-
-        // Feedback visual de hover
-        txtVoltar.on('pointerover', () => { txtVoltar.setAlpha(0.65); });
-        txtVoltar.on('pointerout',  () => { txtVoltar.setAlpha(1); });
-
-        // Para apenas esta cena sobreposição; a TelaTrilha ao fundo continua ativa
-        txtVoltar.on('pointerdown', () => {
-            // Persiste o desbloqueio mesmo ao voltar para a trilha sem clicar em "Continuar"
-            this.registry.set('intermediarioDesbloqueado', true);
-            localStorage.setItem('intermediarioDesbloqueado', 'true');
-            this.scene.stop();
-        });
-
-        // Animação de entrada do card: Back.easeOut cria efeito elástico suave,
-        // reforçando a sensação de conquista ao exibir o card na tela
+        // Animação de entrada do card
         this.tweens.add({
             targets: container,
             alpha: 1,
             scaleX: 1,
             scaleY: 1,
             duration: 350,
-            ease: 'Back.easeOut',
-            onComplete: () => {
-                // "Voltar" aparece com fade-in apenas após o card estar completamente visível
-                this.tweens.add({
-                    targets: txtVoltar,
-                    alpha: 1,
-                    duration: 200
-                });
-            }
+            ease: 'Back.easeOut'
         });
     }
 }

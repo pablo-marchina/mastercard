@@ -16,7 +16,7 @@ window.onload = function () {
         backgroundColor: '#000000',
         scale: {
             mode: Phaser.Scale.FIT, 
-            autoCenter: Phaser.Scale.NONE, 
+            autoCenter: Phaser.Scale.CENTER_HORIZONTALLY, 
             width: 365,
             height: 600,
         },
