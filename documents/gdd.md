@@ -1295,7 +1295,3 @@ Logo animada inferior | Eixo y(MUV) -> A = -98 | V = -196 | Posição = 254
 &emsp;	UNIVERSIDADE DE SÃO PAULO (USP). Falta de planejamento financeiro é o principal motivo de endividamento das novas gerações. São Paulo, [2022]. Disponível em: https://jornal.usp.br/atualidades/falta-de-planejamento-financeiro-e-o-principal-motivo-de-endividamento-das-novas-geracoes/. Acesso em: 20 fev. 2026.
 
 &emsp;	WAMALWA, Peter; RUGIRI, Irene W.; LAULER, Julienne. Digital credit, financial literacy and household indebtedness. KBA Centre for Research on Financial Markets and Policy Working Paper Series, n. 38. Nairobi, 2019. Disponível em: https://www.econstor.eu/handle/10419/249539. Acesso em: 20 fev. 2026.
-
-# <a name="c8"></a>Anexos
-
-&emsp;	*Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso)*
