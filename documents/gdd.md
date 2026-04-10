@@ -32,7 +32,6 @@
 
 &emsp;[7. Referências](#c7)
 
-&emsp;[Anexos](#c8)
 <br>
 
 # <a name="c1"></a>1. Introdução
