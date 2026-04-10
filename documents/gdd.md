@@ -570,6 +570,12 @@
 &emsp;	9 | Success Fanfare Trumpets | Conclusão total do jogo (todas as fases de todos os níveis concluídas) | SFX | freesound_community | https://pixabay.com/sound-effects/success-fanfare-trumpets-6185/
 &emsp;  10 | Inspiring Corporate - Short | Conclusão surpreenda | SFX | freesound_community | https://pixabay.com/pt/music/corporativo-inspiring-corporate-short-110359/
 
+### 3.3.5.1 Sistema de Controle de Áudio
+
+&emsp;  O jogo oferece ao jogador controle total sobre o áudio por meio da tela de configurações, acessível em qualquer momento durante a partida. São dois controles independentes: um para a trilha sonora de fundo (música) e outro para os efeitos sonoros (SFX). 
+
+&emsp;  O estado de cada controle é persistido via registry global do Phaser, garantindo que a preferência do jogador seja mantida ao navegar entre cenas. Os sons de acerto, erro e conclusão de ilha estão integrados diretamente ao fluxo da CenaPergunta e respeitam o estado do SFX definido pelo jogador. A música de fundo é gerenciada como uma instância única no registry, evitando duplicação ao retornar à tela inicial.
+
 ## 3.4. Inventário e Bestiário
 
 ### 3.4.1. Inventário
