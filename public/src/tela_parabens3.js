@@ -125,18 +125,7 @@ class TelaParabens3 extends Phaser.Scene {
             btnFundo, txtContinuar, btnZone,
         ]);
 
-        const txtVoltar = this.add.text(CX, CY + cardH / 2 + 22, 'Voltar para a trilha', {
-            fontFamily: 'Inclusive Sans',
-            fontSize: '14px',
-            color: '#ffffff',
-            align: 'center',
-        }).setOrigin(0.5)
-          .setAlpha(0)
-          .setInteractive({ useHandCursor: true });
-
-        txtVoltar.on('pointerover', () => { txtVoltar.setAlpha(0.65); });
-        txtVoltar.on('pointerout',  () => { txtVoltar.setAlpha(1); });
-        txtVoltar.on('pointerdown', () => { this.scene.stop(); });
+  
 
         this.tweens.add({
             targets: container,
