@@ -142,7 +142,7 @@ class TelaParabens2 extends Phaser.Scene {
                     localStorage.setItem('avancadoDesbloqueado', 'true');
                     // Para esta cena e a trilha antes de iniciar a tela de dificuldade
                     this.scene.stop();
-                    this.scene.stop('telaTrilha');
+                    this.scene.stop('telaTrilhaIntermediaria');
                     this.scene.start('telaDificuldade');
                 }
             });
