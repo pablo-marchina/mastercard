@@ -12,7 +12,7 @@
 - <a href="https://www.linkedin.com/in/lucas-daddazio/">Lucas D'Addazio</a>
 - <a href="https://www.linkedin.com/in/pablo-marchina/">Pablo Marchina</a> 
 - <a href="https://www.linkedin.com/in/enzo-c-a221b23b3/">Enzo Faria</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Rafael Botelho</a>
+- <a href="https://www.linkedin.com/in/rafael-ângelo-7092b93aa/">Rafael Botelho</a>
 - <a href="https://www.linkedin.com/in/pietra-feitoza/">Pietra Feitoza</a> 
 - <a href="https://www.linkedin.com/in/raissaguimaraes/">Raissa Guimaraes</a>
 
