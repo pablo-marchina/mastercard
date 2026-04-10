@@ -242,7 +242,10 @@ class TelaInicial extends Phaser.Scene {
                 yoyo: true,
                 onComplete: () => {
                     this.scene.start('telaCarregamento');
-                    this.sound.play('clique');
+                    let permissaoSom = this.registry.get('sfx_ligado');
+                    if (permissaoSom !== false) {
+                        this.sound.play('clique');
+                        }
                 }
             });
         });

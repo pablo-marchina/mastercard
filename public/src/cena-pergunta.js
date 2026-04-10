@@ -36,7 +36,6 @@ class CenaPergunta extends Phaser.Scene {
                 this.load.image(`${d}_i${i}_q2`, `assets/perguntas/${d}_i${i}_q2.jpg`);
                 this.load.image(`${d}_i${i}_q3`, `assets/perguntas/${d}_i${i}_q3.jpg`);
                 this.load.image(`${d}_i${i}_q4`, `assets/perguntas/${d}_i${i}_q4.jpg`);
-                this.load.image(`${d}_i${i}_q5`, `assets/perguntas/${d}_i${i}_q5.jpg`);
             });
         }
 
@@ -150,7 +149,10 @@ class CenaPergunta extends Phaser.Scene {
                 this.montarQuestao();
             } else {
                 // Passa ilha e modo para que contextoFacil.init() exiba o contexto correto
-                this.scene.start('contextoFacil', { ilha: this.ilha, modo: this.modo });
+                let cenaContexto = 'contextoFacil';
+                if (this.modo === 'intermediario') cenaContexto = 'contextoIntermediario';
+                if (this.modo === 'avancado') cenaContexto = 'contextoAvancado';
+                this.scene.start(cenaContexto, { ilha: this.ilha, modo: this.modo });
             }
         });
 

@@ -124,7 +124,7 @@ class ContextoAvancado extends Phaser.Scene {
 
         // Botão voltar: retorna ao mapa da trilha
         this.add.image(315, 560, 'voltar').setScale(0.8).setInteractive({ useHandCursor: true }).on('pointerdown', () => {
-            this.scene.start('telaTrilha');
+            this.scene.start('telaTrilhaAvancada');
         }).setDepth(12);
     }
 }
