@@ -29,8 +29,12 @@ class TelaCarregamento extends Phaser.Scene {
             duration: 1.5 // Por quanto tempo ele vai TOCAR (ex: vai tocar por 4s e depois parar)
         });
 
-        somCarregamento.play('meu_corte');
-
+      
+        let permissaoSom = this.registry.get('sfx_ligado');
+        if (permissaoSom !== false) {
+            somCarregamento.play('meu_corte');
+        }
+        
         // Texto com pontos animados
         const textoCarregando = this.add.text(182.5, 380, 'Carregando possibilidades', { 
             fontFamily: 'Inclusive Sans',
