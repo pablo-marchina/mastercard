@@ -859,6 +859,7 @@
 &emsp;	Assim, até o momento, já cumprimos os requisitos de desenvolvimento para mobile, criação do menu inicial completo, implementação da tela de carregamento com transição automática, criação da tela de nome e desenvolvimento do menu de seleção de dificuldade, além da estrutura inicial da tela de fases com organização temática.
 
 ## 4.3. Desenvolvimento intermediário do jogo 
+
 &emsp;	A versão intermediária do projeto Masterclass consolidou os pilares fundamentais da experiência através de uma trilha de aprendizado gamificada e uma mecânica de ilhas, garantindo uma imersão gradual que começa nas telas preliminares de perfil e seleção de dificuldade. O grande diferencial desta etapa é a introdução de telas de contexto dinâmicas, que funcionam como guias estratégicos ao situar o jogador acerca do contexto das perguntas, uma vez que o jogo simula uma jornada da vida. Por exemplo, ao clicar em iniciante, a tela de contexto descreve que o jogador acaba de completar 14 anos e terá acesso ao seu primeiro cartão pré-pago.
 
 &emsp;	A progressão ocorre por meio de ilhas temáticas com conjuntos de cinco perguntas, onde a narrativa evolui conforme o avanço do jogador, simulando o amadurecimento financeiro da vida adulta até a fase final. Tecnicamente, adotamos uma estrutura Data-Driven em que as perguntas estão isoladas em um objeto literal dentro de um arquivo .js dedicado, facilitando a manutenção e permitindo que o arquivo cena-pergunta.js monte a interface de forma dinâmica. Para otimizar a experiência do usuário, implementamos pop-ups de feedback com animação de scroll para visualização simultânea da questão e das opções e corrigimos um bug de interação com a implementação de um bloqueador de cliques na área externa ao pop-up.
@@ -899,7 +900,19 @@
 
 ## 4.5. Revisão do MVP
 
-&emsp;	*Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
+&emsp;	A versão finalizada do MVP "Masterclass" consolida o universo completo do jogo, integrando o banco integral de perguntas, uma identidade sonora imersiva, refinamentos visuais e o fluxo conclusivo da experiência. Como pilar fundamental, implementamos uma biblioteca de áudio com mais de 10 efeitos sonoros, que variam de trilhas ambientais a Sound Effects (SFX) para feedbacks de interface. Todos esses recursos foram categorizados e vinculados a um menu de configurações, permitindo que o usuário gerencie o volume ou silencie o áudio de acordo com sua preferência.
+
+&emsp;  No âmbito visual, o foco concentrou-se no polimento estético de ícones e botões, além da criação de backgrounds exclusivos que sinalizam a progressão do jogador entre as trilhas de dificuldade intermediária e avançada. Para otimizar a experiência do usuário (UX), introduzimos um tutorial dinâmico acionado imediatamente após a tela de identificação (tela_nome.js). Esta seção utiliza animações fluidas para explicar as mecânicas: a cada interação no comando "continuar", uma nova instrução surge de forma orgânica, simulando uma transição de cena.
+
+&emsp;  A jornada culmina na entrega da recompensa do código Surpreenda, revelado após o término do jogo por meio de uma cena. Alinhado ao feedback do parceiro, o banco de questões foi revisado sob a ótica da acessibilidade e inclusão, garantindo uma linguagem democrática. Tecnicamente, a aplicação recebeu ajustes críticos de estabilidade, como o bloqueio de múltiplos cliques, a implementação de travas temporárias em animações de cartões para evitar falhas visuais e a correção da responsividade da barra HTML, assegurando sua centralização em diversos dispositivos. Por fim, garantimos a persistência de dados através da sincronização em tempo real entre o Registry e o LocalStorage; dessa forma, qualquer atualização no estado do jogo é salva instantaneamente e recuperada de forma automática ao iniciar uma nova sessão, preservando o progresso do usuário.
+
+<div align="center">
+  <img src="../documents/assets/prints_tela_jogo_gdd4_5.png">
+</div>
+
+<div align="center">
+  <strong>Figura 13 — Captura de tela da revisão final do MVP.</strong><br><em>Fonte: elaboração própria.</em>
+</div>
 
 # <a name="c5"></a>5. Testes
 
