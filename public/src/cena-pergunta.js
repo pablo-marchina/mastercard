@@ -43,7 +43,7 @@ class CenaPergunta extends Phaser.Scene {
         }
 
         for (let q = 1; q <= 4; q++) {
-            this.load.image(`intemediario_${numeroIlha}_q${q}`, `assets/perguntas/intemediario_${numeroIlha}_q${q}.jpg`);
+            this.load.image(`intermediario_${numeroIlha}_q${q}`, `assets/perguntas/intermediario_${numeroIlha}_q${q}.jpg`);
         }
 
         for (let q = 1; q <= 4; q++) {
