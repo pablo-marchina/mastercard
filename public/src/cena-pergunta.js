@@ -26,6 +26,13 @@ class CenaPergunta extends Phaser.Scene {
 
     // Preload: carrega os fundos das perguntas e os elementos visuais da interface
     preload() {
+
+        const PONTUACAO_MINIMA = {
+            iniciante: 100,
+            intermediario: 300,
+            avancado: 500
+        };
+        
         // Lista os modos usados para montar dinamicamente as chaves das imagens
         // Carrega só as 5 imagens da ilha e modo atual, não todas as 75
         const numeroIlha = this.ilha.replace('ilha', 'i'); // converte 'ilha1' > 'i1'
