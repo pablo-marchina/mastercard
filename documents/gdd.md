@@ -105,7 +105,7 @@
 &emsp;	Como o setor financeiro está em constante transformação digital, as empresas precisam investir continuamente em novas soluções, como pagamentos por aproximação, tokenização e inteligência artificial. A alta rivalidade exige diferenciação estratégica constante e forte investimento em tecnologia para manter participação de mercado.
 
 
-### 1.1.2. Análise SWOT
+### 1.1.3. Análise SWOT
 
 <div align="center">
   <img src="/documents/assets/matriz_analise_swot.png">
@@ -166,7 +166,7 @@
 - Barreira de Engajamento Cognitivo e Competição por Atenção: O Masterclass exige do jogador esforço mental para resolver dilemas financeiros reais. No mercado de apps, ele compete diretamente por atenção com jogos puramente casuais (hiper-casuais) e redes sociais, o que exige um balanceamento de gamificação extremamente refinado para evitar o abandono por fadiga cognitiva.
 
 
-### 1.1.3. Missão / Visão / Valores
+### 1.1.4. Missão / Visão / Valores
 
 &emsp;**Missão:** 
 
@@ -193,7 +193,7 @@
 - Gamificação Ética e Consciente: O ensino acessível não busca o vício no jogo, mas o engajamento no aprendizado. Utilizamos mecânicas de recompensa para celebrar o progresso intelectual e a saúde financeira, nunca o consumo impulsivo.
 
 
-### 1.1.4. Proposta de Valor
+### 1.1.5. Proposta de Valor
 
 &emsp;	O Canvas de Proposta de Valor demonstra o alinhamento estratégico entre o problema estrutural de baixa educação financeira no Brasil e a solução gamificada Masterclass, que foi desenvolvida em parceria com a Mastercard. Esta análise evidencia o fit entre o problema e a solução, justificando o investimento em educação financeira preventiva como um verdadeiro diferencial competitivo para a bandeira. O referencial teórico baseia-se nos estudos de Lusardi e Mitchell (2014), que mostram que baixos níveis de letramento financeiro estão associados ao endividamento crônico, algo que é corroborado pelos dados nacionais do Mapa da Inadimplência da Serasa (2026) e da Pesquisa TIC Domicílios do CETIC.br (2026).
 
@@ -235,7 +235,7 @@
 
 
 
-### 1.1.5. Descrição da Solução Desenvolvida
+### 1.1.6. Descrição da Solução Desenvolvida
 
 &emsp;	O desenvolvimento do Masterclass parte do reconhecimento de um déficit estrutural crônico: a ausência de educação financeira acessível e prática para o público brasileiro. O problema central que o nosso projeto ataca é o ciclo de endividamento gerado pela tomada de decisões impulsivas e pelo uso inadequado de linhas de crédito de alto custo. Esse diagnóstico é drasticamente sustentado pelos dados mais recentes: conforme o Mapa da Inadimplência da Serasa (Fev/2026), o Brasil atingiu o recorde histórico de 81,7 milhões de inadimplentes. A raiz deste sufocamento reflete-se nos índices da FEBRABAN, que apontam que 40% da população possui baixo letramento financeiro, um comportamento que leva a erros críticos de gestão. Para a Mastercard, que detém cerca de 60% de participação de mercado no país (NORBR), essa assimetria de informação representa não apenas um risco reputacional, mas uma oportunidade estratégica de intervir de forma pedagógica através do Game-Based Learning.
 
@@ -245,7 +245,7 @@
 
 &emsp;	Os impactos gerados pela solução distribuem-se de forma tridimensional. Para o usuário final, o benefício é a construção de autonomia e a redução drástica de erros cotidianos, refletindo na melhoria do seu score de crédito a longo prazo. Para a Mastercard, a plataforma atua como branding institucional e captadora de dados comportamentais sobre as reais dificuldades do mercado, gerando ativos estratégicos para a diferenciação competitiva. Por fim, para a sociedade, o projeto gera impacto real em inclusão financeira, dialogando com os Objetivos de Desenvolvimento Sustentável (ODS) da Agenda 2030 para a promoção do crescimento econômico sustentável e consciente.
 
-### 1.1.6. Matriz de Riscos
+### 1.1.7. Matriz de Riscos
 
 <div align="center">
   <img src="../documents/assets/matriz_de_riscos_masterclass_heatmap.png">
@@ -274,7 +274,7 @@
 
 &emsp;	A análise de oportunidades evidencia que o Masterclass dialoga com uma demanda real de mercado por educação financeira aplicada e acessível. Há lacunas relevantes de alfabetização financeira no Brasil, ao mesmo tempo em que o endividamento e as dificuldades de pagamento permanecem presentes no cotidiano de muitas famílias. Nesse contexto, a oportunidade O1, demanda por educação, apresenta probabilidade muito alta e impacto alto, pois a necessidade por conteúdos financeiros práticos é recorrente e socialmente relevante. A oportunidade O2, gamificação na educação, apresenta probabilidade alta e impacto muito alto, já que a gamificação tende a ampliar engajamento, retenção e aprendizagem. A oportunidade O3, diferenciação no mercado, possui probabilidade moderada e impacto alto, uma vez que a proposta visual e pedagógica pode destacar o jogo frente a soluções mais lineares. Já a oportunidade O4, parcerias com escolas, apresenta probabilidade baixa e impacto moderado, mas com potencial de crescimento futuro, especialmente se a solução for validada em contextos educacionais. Em conjunto, essas oportunidades permitem posicionar o jogo não apenas como produto de entretenimento, mas como ferramenta de aprendizagem com potencial de uso educacional, institucional e promocional.
 
-### 1.1.7. Objetivos, Metas e Indicadores
+### 1.1.8. Objetivos, Metas e Indicadores
 
 &emsp;	O desenvolvimento do Masterclass nasce de uma urgência latente e muito real: a falta de planejamento financeiro é, hoje, o principal motor de endividamento das novas gerações (USP, 2026). Diante desse cenário complexo, nosso objetivo estratégico primário é democratizar a educação financeira para o público brasileiro, transformando conceitos até então abstratos e distantes em vivências práticas. Em total alinhamento com a visão e o TAPI da Mastercard, utilizamos a gamificação não apenas como um mero recurso de engajamento, mas como a ferramenta pedagógica central para promover o uso consciente do crédito e dos meios de pagamento. Mais do que entregar um MVP funcional ao final das 10 semanas de desenvolvimento, o projeto busca validar uma hipótese crítica: atestar que uma trivia narrativa consegue, de fato, alterar a percepção do jogador e construir um repertório que o ajude a tomar decisões mais seguras no mundo real.
 
