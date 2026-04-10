@@ -1,4 +1,4 @@
-class telaParabens3 extends Phaser.Scene {
+class TelaParabens3 extends Phaser.Scene {
     constructor() {
         super({ key: 'telaParabens3' });
     }
