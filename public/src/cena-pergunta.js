@@ -476,34 +476,29 @@ class CenaPergunta extends Phaser.Scene {
             }
 
             const pontuacaoFinal = this.registry.get('pontuacao') || 0;
+            const pontuacaoMinima = PONTUACAO_MINIMA[this.modo] || 100;
 
-            if (this.modo === 'iniciante' && numeroIlhaAtual >= totalIlhasDoModo) {
-                if (pontuacaoFinal >= 0) {
+            if (numeroIlhaAtual >= totalIlhasDoModo) {
+
+                if (pontuacaoFinal >= pontuacaoMinima) {
                     this.scene.start(telaMapa);
-                    this.scene.launch('telaParabens1');
+
+                if (this.modo === 'iniciante') this.scene.launch('telaParabens1');
+                     else if (this.modo === 'intermediario') this.scene.launch('telaParabens2');
+                    else if (this.modo === 'avancado') this.scene.launch('telaParabens3');
+
                 } else {
-                // Pontuação insuficiente: retorna ao mapa sem desbloquear
-                    this.scene.start(telaMapa);
+                    this.scene.start('telaFalha', {
+                        modo: this.modo,
+                        ilha: this.ilha,
+                        pontuacao: pontuacaoFinal
+                    });
                 }
-                } else if (this.modo === 'intermediario' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    if (pontuacaoFinal >= 0) {
-                        this.scene.start(telaMapa);
-                        this.scene.launch('telaParabens2');
-                    } else {
-                        this.scene.start(telaMapa);
-                    }
-                } else if (this.modo === 'avancado' && numeroIlhaAtual >= totalIlhasDoModo) {
-                    if (pontuacaoFinal >= 0) {
-                        this.scene.start(telaMapa);
-                        this.scene.launch('telaParabensFinal');
-                    } else {
-                    this.scene.start(telaMapa);
-                    }
-                } else {
-                    this.scene.start(telaMapa);
-                }
-            }});
-    }
+
+            } else {
+                this.scene.start(telaMapa);
+            }
+        }})}
 
     // Exibe o feedback negativo e mantém o jogador na mesma pergunta para tentar novamente
     respostaErrada(botaoAlternativaImage) {
