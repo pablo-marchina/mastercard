@@ -1,3 +1,13 @@
+# Masterclass — Financial Literacy Game
+
+Narrative educational game developed by the Masterminds team in the Inteli/Mastercard academic context, introducing everyday financial decisions through interactive scenarios.
+
+**Engineering focus:** JavaScript, HTML and Phaser game development, interactive design and team-based product development.
+
+**Explore:** [game design document](documents/gdd.md) and the original academic project documentation below. The full team and institutional attribution are retained; individual ownership of specific features is not claimed here.
+
+---
+
     # Inteli - Instituto de Tecnologia e Liderança 
 
 <p align="center">
