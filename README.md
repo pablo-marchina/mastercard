@@ -6,6 +6,28 @@ Narrative educational game developed by the Masterminds team in the Inteli/Maste
 
 **Explore:** [game design document](documents/gdd.md) and the original academic project documentation below. The full team and institutional attribution are retained; individual ownership of specific features is not claimed here.
 
+## Game design and user feedback
+
+The WebMobile MVP uses five themed islands, three difficulty levels, symbolic scoring, the guide NPC Wink, question-level feedback and visual accessibility modes.
+
+```mermaid
+flowchart LR
+ A[Life-stage scenario] --> B[Financial choice]
+ B --> C[Feedback and symbolic score]
+ C --> D[Progression to next scenario]
+```
+
+| User study reported in the GDD | Result |
+| --- | ---: |
+| General reception, target audience | Approximately 9.1 / 10 |
+| Maximum ratings | 6 / 11 participants |
+| Playability rating | 8.7 / 10 |
+
+These are small-sample team-reported evaluations, not evidence of long-term learning or a causal improvement in financial behavior. See the [complete GDD](documents/gdd.md) for the method, results and team context.
+
+[Technical case study](https://pablo-marchina.github.io/case-studies.html#masterclass).
+
+
 ---
 
     # Inteli - Instituto de Tecnologia e Liderança 
